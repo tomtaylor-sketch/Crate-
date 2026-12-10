@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:09:31Z",
+ "generated": "2026-12-10T23:47:58Z",
  "currency": "GBP",
  "targets": [
   {
@@ -48,17 +48,17 @@
    },
    "market": {
     "release_id": 16060788,
-    "taken_at": "2026-12-09T22:09:10Z",
+    "taken_at": "2026-12-10T23:47:36Z",
     "want": 11,
     "have": 6,
     "num_for_sale": 2,
-    "lowest_price": 7.08,
+    "lowest_price": 7.13,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 1,
-    "days": 54
+    "days": 55
    },
    "gem_score": 1.144,
    "tier": "buy"
@@ -105,7 +105,7 @@
    },
    "market": {
     "release_id": 1147508,
-    "taken_at": "2026-12-09T22:08:47Z",
+    "taken_at": "2026-12-10T23:47:13Z",
     "want": 48,
     "have": 509,
     "num_for_sale": 53,
@@ -115,7 +115,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 94
+    "days": 95
    },
    "gem_score": 0.854,
    "tier": "buy"
@@ -176,7 +176,7 @@
    },
    "market": {
     "release_id": 200097,
-    "taken_at": "2026-12-09T22:08:38Z",
+    "taken_at": "2026-12-10T23:47:04Z",
     "want": 155,
     "have": 295,
     "num_for_sale": 12,
@@ -186,7 +186,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.784,
    "tier": "buy"
@@ -242,7 +242,7 @@
    },
    "market": {
     "release_id": 98481,
-    "taken_at": "2026-12-09T22:08:31Z",
+    "taken_at": "2026-12-10T23:46:57Z",
     "want": 346,
     "have": 503,
     "num_for_sale": 13,
@@ -252,7 +252,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.693,
    "tier": "buy"
@@ -295,7 +295,7 @@
    },
    "market": {
     "release_id": 105706,
-    "taken_at": "2026-12-09T22:08:32Z",
+    "taken_at": "2026-12-10T23:46:58Z",
     "want": 123,
     "have": 240,
     "num_for_sale": 10,
@@ -305,9 +305,119 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.685,
+   "tier": "buy"
+  },
+  {
+   "artist": "DJ Ali",
+   "title": "Cocktail (feat. Clair Bay)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 17764483,
+    "master_id": 0,
+    "title": "Hard Dance",
+    "artists": "DJ Ali (10)",
+    "year": 2021,
+    "country": "Germany",
+    "labels": "falling apart",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
+    "styles": "Techno, Trance, Hard Trance",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=KV4iULqxCAM",
+     "https://www.youtube.com/watch?v=RGK31_loW3U",
+     "https://www.youtube.com/watch?v=NILBHTxr8B4",
+     "https://www.youtube.com/watch?v=8so-U-kp9-U"
+    ],
+    "fetched_at": "2026-10-16T12:10:38Z"
+   },
+   "market": {
+    "release_id": 17764483,
+    "taken_at": "2026-12-10T23:47:37Z",
+    "want": 131,
+    "have": 211,
+    "num_for_sale": 10,
+    "lowest_price": 10.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 5,
+    "days": 55
+   },
+   "gem_score": 0.672,
+   "tier": "buy"
+  },
+  {
+   "artist": "Dj Ali",
+   "title": "Cocktail",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 17764483,
+    "master_id": 0,
+    "title": "Hard Dance",
+    "artists": "DJ Ali (10)",
+    "year": 2021,
+    "country": "Germany",
+    "labels": "falling apart",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
+    "styles": "Techno, Trance, Hard Trance",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=KV4iULqxCAM",
+     "https://www.youtube.com/watch?v=RGK31_loW3U",
+     "https://www.youtube.com/watch?v=NILBHTxr8B4",
+     "https://www.youtube.com/watch?v=8so-U-kp9-U"
+    ],
+    "fetched_at": "2026-10-16T12:10:38Z"
+   },
+   "market": {
+    "release_id": 17764483,
+    "taken_at": "2026-12-10T23:47:37Z",
+    "want": 131,
+    "have": 211,
+    "num_for_sale": 10,
+    "lowest_price": 10.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 5,
+    "days": 55
+   },
+   "gem_score": 0.672,
    "tier": "buy"
   },
   {
@@ -345,17 +455,17 @@
    },
    "market": {
     "release_id": 9741465,
-    "taken_at": "2026-12-09T22:08:59Z",
+    "taken_at": "2026-12-10T23:47:25Z",
     "want": 8,
     "have": 64,
-    "num_for_sale": 12,
+    "num_for_sale": 13,
     "lowest_price": 2.3,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 0,
-    "days": 94
+    "days": 95
    },
    "gem_score": 0.66,
    "tier": "buy"
@@ -399,7 +509,7 @@
    },
    "market": {
     "release_id": 226979,
-    "taken_at": "2026-12-09T22:08:40Z",
+    "taken_at": "2026-12-10T23:47:05Z",
     "want": 118,
     "have": 358,
     "num_for_sale": 6,
@@ -409,119 +519,9 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.657,
-   "tier": "buy"
-  },
-  {
-   "artist": "DJ Ali",
-   "title": "Cocktail (feat. Clair Bay)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 17764483,
-    "master_id": 0,
-    "title": "Hard Dance",
-    "artists": "DJ Ali (10)",
-    "year": 2021,
-    "country": "Germany",
-    "labels": "falling apart",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
-    "styles": "Techno, Trance, Hard Trance",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=KV4iULqxCAM",
-     "https://www.youtube.com/watch?v=RGK31_loW3U",
-     "https://www.youtube.com/watch?v=NILBHTxr8B4",
-     "https://www.youtube.com/watch?v=8so-U-kp9-U"
-    ],
-    "fetched_at": "2026-10-16T12:10:38Z"
-   },
-   "market": {
-    "release_id": 17764483,
-    "taken_at": "2026-12-09T22:09:11Z",
-    "want": 130,
-    "have": 211,
-    "num_for_sale": 10,
-    "lowest_price": 10.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 4,
-    "days": 54
-   },
-   "gem_score": 0.646,
-   "tier": "buy"
-  },
-  {
-   "artist": "Dj Ali",
-   "title": "Cocktail",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.65,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.65
-    }
-   ],
-   "release": {
-    "release_id": 17764483,
-    "master_id": 0,
-    "title": "Hard Dance",
-    "artists": "DJ Ali (10)",
-    "year": 2021,
-    "country": "Germany",
-    "labels": "falling apart",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
-    "styles": "Techno, Trance, Hard Trance",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=KV4iULqxCAM",
-     "https://www.youtube.com/watch?v=RGK31_loW3U",
-     "https://www.youtube.com/watch?v=NILBHTxr8B4",
-     "https://www.youtube.com/watch?v=8so-U-kp9-U"
-    ],
-    "fetched_at": "2026-10-16T12:10:38Z"
-   },
-   "market": {
-    "release_id": 17764483,
-    "taken_at": "2026-12-09T22:09:11Z",
-    "want": 130,
-    "have": 211,
-    "num_for_sale": 10,
-    "lowest_price": 10.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 4,
-    "days": 54
-   },
-   "gem_score": 0.646,
    "tier": "buy"
   },
   {
@@ -559,9 +559,9 @@
    },
    "market": {
     "release_id": 835523,
-    "taken_at": "2026-12-09T22:08:46Z",
+    "taken_at": "2026-12-10T23:47:12Z",
     "want": 49,
-    "have": 229,
+    "have": 230,
     "num_for_sale": 10,
     "lowest_price": 0.64,
     "currency": "GBP",
@@ -569,7 +569,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 87
+    "days": 88
    },
    "gem_score": 0.644,
    "tier": "buy"
@@ -612,7 +612,7 @@
    },
    "market": {
     "release_id": 166858,
-    "taken_at": "2026-12-09T22:08:36Z",
+    "taken_at": "2026-12-10T23:47:02Z",
     "want": 64,
     "have": 189,
     "num_for_sale": 4,
@@ -622,7 +622,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.538,
    "tier": "buy"
@@ -666,8 +666,8 @@
    },
    "market": {
     "release_id": 15353,
-    "taken_at": "2026-12-09T22:08:26Z",
-    "want": 1045,
+    "taken_at": "2026-12-10T23:46:52Z",
+    "want": 1046,
     "have": 1019,
     "num_for_sale": 22,
     "lowest_price": 14.95,
@@ -675,10 +675,10 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 6,
-    "days": 54
+    "want_delta": 7,
+    "days": 55
    },
-   "gem_score": 0.517,
+   "gem_score": 0.537,
    "tier": "buy"
   },
   {
@@ -718,7 +718,7 @@
    },
    "market": {
     "release_id": 44476,
-    "taken_at": "2026-12-09T22:08:29Z",
+    "taken_at": "2026-12-10T23:46:54Z",
     "want": 105,
     "have": 190,
     "num_for_sale": 4,
@@ -728,7 +728,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.492,
    "tier": "buy"
@@ -770,7 +770,7 @@
    },
    "market": {
     "release_id": 44476,
-    "taken_at": "2026-12-09T22:08:29Z",
+    "taken_at": "2026-12-10T23:46:54Z",
     "want": 105,
     "have": 190,
     "num_for_sale": 4,
@@ -780,7 +780,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.492,
    "tier": "buy"
@@ -823,17 +823,17 @@
    },
    "market": {
     "release_id": 5562936,
-    "taken_at": "2026-12-09T22:08:55Z",
+    "taken_at": "2026-12-10T23:47:22Z",
     "want": 22,
     "have": 161,
-    "num_for_sale": 15,
+    "num_for_sale": 16,
     "lowest_price": 1.84,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": -1,
-    "days": 94
+    "days": 95
    },
    "gem_score": 0.484,
    "tier": "buy"
@@ -876,7 +876,7 @@
    },
    "market": {
     "release_id": 250375,
-    "taken_at": "2026-12-09T22:08:41Z",
+    "taken_at": "2026-12-10T23:47:07Z",
     "want": 68,
     "have": 81,
     "num_for_sale": 4,
@@ -886,7 +886,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.484,
    "tier": "buy"
@@ -935,8 +935,8 @@
    },
    "market": {
     "release_id": 35301913,
-    "taken_at": "2026-12-09T22:09:25Z",
-    "want": 61,
+    "taken_at": "2026-12-10T23:47:52Z",
+    "want": 62,
     "have": 101,
     "num_for_sale": 6,
     "lowest_price": 17.92,
@@ -944,10 +944,10 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 8,
-    "days": 54
+    "want_delta": 9,
+    "days": 55
    },
-   "gem_score": 0.864,
+   "gem_score": 0.892,
    "tier": "pricey"
   },
   {
@@ -985,7 +985,7 @@
    },
    "market": {
     "release_id": 33602817,
-    "taken_at": "2026-12-09T22:09:23Z",
+    "taken_at": "2026-12-10T23:47:50Z",
     "want": 79,
     "have": 66,
     "num_for_sale": 4,
@@ -995,7 +995,7 @@
    },
    "trend": {
     "want_delta": 8,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.823,
    "tier": "pricey"
@@ -1045,7 +1045,7 @@
    },
    "market": {
     "release_id": 25713682,
-    "taken_at": "2026-12-09T22:09:16Z",
+    "taken_at": "2026-12-10T23:47:42Z",
     "want": 47,
     "have": 69,
     "num_for_sale": 5,
@@ -1055,7 +1055,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 94
+    "days": 95
    },
    "gem_score": 0.714,
    "tier": "pricey"
@@ -1099,17 +1099,17 @@
    },
    "market": {
     "release_id": 35915272,
-    "taken_at": "2026-12-09T22:09:28Z",
-    "want": 384,
+    "taken_at": "2026-12-10T23:47:55Z",
+    "want": 385,
     "have": 1900,
-    "num_for_sale": 44,
+    "num_for_sale": 45,
     "lowest_price": 29.0,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 43,
-    "days": 54
+    "want_delta": 44,
+    "days": 55
    },
    "gem_score": 0.682,
    "tier": "pricey"
@@ -1149,7 +1149,7 @@
    },
    "market": {
     "release_id": 653251,
-    "taken_at": "2026-12-09T22:08:45Z",
+    "taken_at": "2026-12-10T23:47:10Z",
     "want": 210,
     "have": 130,
     "num_for_sale": 1,
@@ -1159,7 +1159,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.628,
    "tier": "pricey"
@@ -1202,7 +1202,7 @@
    },
    "market": {
     "release_id": 350498,
-    "taken_at": "2026-12-09T22:08:42Z",
+    "taken_at": "2026-12-10T23:47:08Z",
     "want": 113,
     "have": 450,
     "num_for_sale": 4,
@@ -1212,7 +1212,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.552,
    "tier": "pricey"
@@ -1256,7 +1256,7 @@
    },
    "market": {
     "release_id": 122837,
-    "taken_at": "2026-12-09T22:08:35Z",
+    "taken_at": "2026-12-10T23:47:00Z",
     "want": 386,
     "have": 700,
     "num_for_sale": 6,
@@ -1266,7 +1266,7 @@
    },
    "trend": {
     "want_delta": 10,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.546,
    "tier": "pricey"
@@ -1309,7 +1309,7 @@
    },
    "market": {
     "release_id": 12677359,
-    "taken_at": "2026-12-09T22:09:04Z",
+    "taken_at": "2026-12-10T23:47:30Z",
     "want": 71,
     "have": 15,
     "num_for_sale": 3,
@@ -1319,7 +1319,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.504,
    "tier": "pricey"
@@ -1359,7 +1359,7 @@
    },
    "market": {
     "release_id": 12382635,
-    "taken_at": "2026-12-09T22:09:02Z",
+    "taken_at": "2026-12-10T23:47:29Z",
     "want": 24,
     "have": 18,
     "num_for_sale": 1,
@@ -1369,7 +1369,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.5,
    "tier": "pricey"
@@ -1414,8 +1414,8 @@
    },
    "market": {
     "release_id": 1396749,
-    "taken_at": "2026-12-09T22:08:49Z",
-    "want": 890,
+    "taken_at": "2026-12-10T23:47:15Z",
+    "want": 891,
     "have": 906,
     "num_for_sale": 7,
     "lowest_price": 50.0,
@@ -1423,8 +1423,8 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 13,
-    "days": 54
+    "want_delta": 14,
+    "days": 55
    },
    "gem_score": 0.487,
    "tier": "pricey"
@@ -1496,7 +1496,7 @@
    },
    "market": {
     "release_id": 2510436,
-    "taken_at": "2026-12-09T22:08:52Z",
+    "taken_at": "2026-12-10T23:47:18Z",
     "want": 1392,
     "have": 1549,
     "num_for_sale": 1,
@@ -1506,7 +1506,7 @@
    },
    "trend": {
     "want_delta": 18,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.461,
    "tier": "pricey"
@@ -1548,7 +1548,7 @@
    },
    "market": {
     "release_id": 1196026,
-    "taken_at": "2026-12-09T22:08:48Z",
+    "taken_at": "2026-12-10T23:47:14Z",
     "want": 92,
     "have": 117,
     "num_for_sale": 11,
@@ -1558,7 +1558,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 94
+    "days": 95
    },
    "gem_score": 0.457,
    "tier": "pricey"
@@ -1603,7 +1603,7 @@
    },
    "market": {
     "release_id": 376202,
-    "taken_at": "2026-12-09T22:08:43Z",
+    "taken_at": "2026-12-10T23:47:09Z",
     "want": 246,
     "have": 408,
     "num_for_sale": 9,
@@ -1613,7 +1613,7 @@
    },
    "trend": {
     "want_delta": 3,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.447,
    "tier": "pricey"
@@ -1658,7 +1658,7 @@
    },
    "market": {
     "release_id": 376202,
-    "taken_at": "2026-12-09T22:08:43Z",
+    "taken_at": "2026-12-10T23:47:09Z",
     "want": 246,
     "have": 408,
     "num_for_sale": 9,
@@ -1668,7 +1668,7 @@
    },
    "trend": {
     "want_delta": 3,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.447,
    "tier": "pricey"
@@ -1715,7 +1715,7 @@
    },
    "market": {
     "release_id": 24382,
-    "taken_at": "2026-12-09T22:08:27Z",
+    "taken_at": "2026-12-10T23:46:53Z",
     "want": 744,
     "have": 842,
     "num_for_sale": 4,
@@ -1725,7 +1725,7 @@
    },
    "trend": {
     "want_delta": 6,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.432,
    "tier": "pricey"
@@ -1770,7 +1770,7 @@
    },
    "market": {
     "release_id": 114985,
-    "taken_at": "2026-12-09T22:08:33Z",
+    "taken_at": "2026-12-10T23:46:59Z",
     "want": 345,
     "have": 625,
     "num_for_sale": 7,
@@ -1780,7 +1780,7 @@
    },
    "trend": {
     "want_delta": 3,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.425,
    "tier": "pricey"
@@ -1823,8 +1823,8 @@
    },
    "market": {
     "release_id": 12749503,
-    "taken_at": "2026-12-09T22:09:05Z",
-    "want": 219,
+    "taken_at": "2026-12-10T23:47:31Z",
+    "want": 220,
     "have": 247,
     "num_for_sale": 3,
     "lowest_price": 17.0,
@@ -1832,10 +1832,10 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 4,
-    "days": 54
+    "want_delta": 5,
+    "days": 55
    },
-   "gem_score": 0.396,
+   "gem_score": 0.412,
    "tier": "pricey"
   },
   {
@@ -1877,9 +1877,9 @@
    },
    "market": {
     "release_id": 60296,
-    "taken_at": "2026-12-09T22:08:30Z",
+    "taken_at": "2026-12-10T23:46:56Z",
     "want": 242,
-    "have": 1052,
+    "have": 1053,
     "num_for_sale": 7,
     "lowest_price": 19.49,
     "currency": "GBP",
@@ -1887,7 +1887,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.39,
    "tier": "pricey"
@@ -1940,9 +1940,9 @@
    },
    "market": {
     "release_id": 22460704,
-    "taken_at": "2026-12-09T22:09:13Z",
+    "taken_at": "2026-12-10T23:47:40Z",
     "want": 1976,
-    "have": 2696,
+    "have": 2697,
     "num_for_sale": 19,
     "lowest_price": 59.8,
     "currency": "GBP",
@@ -1950,7 +1950,7 @@
    },
    "trend": {
     "want_delta": 28,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.368,
    "tier": "pricey"
@@ -2006,7 +2006,7 @@
    },
    "market": {
     "release_id": 13743351,
-    "taken_at": "2026-12-09T22:09:06Z",
+    "taken_at": "2026-12-10T23:47:33Z",
     "want": 456,
     "have": 123,
     "num_for_sale": 1,
@@ -2016,7 +2016,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.296,
    "tier": "pricey"
@@ -2061,7 +2061,7 @@
    },
    "market": {
     "release_id": 33445883,
-    "taken_at": "2026-12-09T22:09:20Z",
+    "taken_at": "2026-12-10T23:47:47Z",
     "want": 0,
     "have": 13,
     "num_for_sale": 0,
@@ -2071,7 +2071,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -2116,7 +2116,7 @@
    },
    "market": {
     "release_id": 35809126,
-    "taken_at": "2026-12-09T22:09:26Z",
+    "taken_at": "2026-12-10T23:47:53Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -2126,7 +2126,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -2166,7 +2166,7 @@
    },
    "market": {
     "release_id": 33509897,
-    "taken_at": "2026-12-09T22:09:22Z",
+    "taken_at": "2026-12-10T23:47:49Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -2176,7 +2176,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -2219,7 +2219,7 @@
    },
    "market": {
     "release_id": 34147819,
-    "taken_at": "2026-12-09T22:09:24Z",
+    "taken_at": "2026-12-10T23:47:51Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -2229,7 +2229,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -2271,7 +2271,7 @@
    },
    "market": {
     "release_id": 32888304,
-    "taken_at": "2026-12-09T22:09:19Z",
+    "taken_at": "2026-12-10T23:47:46Z",
     "want": 1,
     "have": 0,
     "num_for_sale": 0,
@@ -2281,7 +2281,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 1.495,
    "tier": "watch"
@@ -2321,7 +2321,7 @@
    },
    "market": {
     "release_id": 15080548,
-    "taken_at": "2026-12-09T22:09:08Z",
+    "taken_at": "2026-12-10T23:47:35Z",
     "want": 1,
     "have": 2,
     "num_for_sale": 0,
@@ -2331,7 +2331,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 1.246,
    "tier": "watch"
@@ -2371,7 +2371,7 @@
    },
    "market": {
     "release_id": 8612286,
-    "taken_at": "2026-12-09T22:08:58Z",
+    "taken_at": "2026-12-10T23:47:24Z",
     "want": 3,
     "have": 11,
     "num_for_sale": 0,
@@ -2381,7 +2381,7 @@
    },
    "trend": {
     "want_delta": -1,
-    "days": 54
+    "days": 55
    },
    "gem_score": 1.008,
    "tier": "watch"
@@ -2421,7 +2421,7 @@
    },
    "market": {
     "release_id": 27776160,
-    "taken_at": "2026-12-09T22:09:17Z",
+    "taken_at": "2026-12-10T23:47:44Z",
     "want": 3,
     "have": 2,
     "num_for_sale": 0,
@@ -2431,7 +2431,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.928,
    "tier": "watch"
@@ -2482,7 +2482,7 @@
    },
    "market": {
     "release_id": 37424217,
-    "taken_at": "2026-12-09T22:09:31Z",
+    "taken_at": "2026-12-10T23:47:58Z",
     "want": 7,
     "have": 1,
     "num_for_sale": 0,
@@ -2492,7 +2492,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.863,
    "tier": "watch"
@@ -2532,7 +2532,7 @@
    },
    "market": {
     "release_id": 32394792,
-    "taken_at": "2026-12-09T22:09:18Z",
+    "taken_at": "2026-12-10T23:47:45Z",
     "want": 4,
     "have": 5,
     "num_for_sale": 0,
@@ -2542,7 +2542,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.849,
    "tier": "watch"
@@ -2582,7 +2582,7 @@
    },
    "market": {
     "release_id": 5598316,
-    "taken_at": "2026-12-09T22:08:57Z",
+    "taken_at": "2026-12-10T23:47:23Z",
     "want": 4,
     "have": 8,
     "num_for_sale": 0,
@@ -2592,7 +2592,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.808,
    "tier": "watch"
@@ -2640,7 +2640,7 @@
    },
    "market": {
     "release_id": 12016716,
-    "taken_at": "2026-12-09T22:09:01Z",
+    "taken_at": "2026-12-10T23:47:28Z",
     "want": 17,
     "have": 12,
     "num_for_sale": 0,
@@ -2650,7 +2650,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.683,
    "tier": "watch"
@@ -2699,7 +2699,7 @@
    },
    "market": {
     "release_id": 10651856,
-    "taken_at": "2026-12-09T22:09:00Z",
+    "taken_at": "2026-12-10T23:47:26Z",
     "want": 8,
     "have": 22,
     "num_for_sale": 0,
@@ -2709,7 +2709,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.66,
    "tier": "watch"
@@ -2758,7 +2758,7 @@
    },
    "market": {
     "release_id": 35920804,
-    "taken_at": "2026-12-09T22:09:29Z",
+    "taken_at": "2026-12-10T23:47:56Z",
     "want": 129,
     "have": 20,
     "num_for_sale": 0,
@@ -2768,7 +2768,7 @@
    },
    "trend": {
     "want_delta": 21,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.643,
    "tier": "watch"
@@ -2827,7 +2827,7 @@
    },
    "market": {
     "release_id": 14746402,
-    "taken_at": "2026-12-09T22:09:07Z",
+    "taken_at": "2026-12-10T23:47:34Z",
     "want": 28,
     "have": 14,
     "num_for_sale": 0,
@@ -2837,7 +2837,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.579,
    "tier": "watch"
@@ -2896,7 +2896,7 @@
    },
    "market": {
     "release_id": 14746402,
-    "taken_at": "2026-12-09T22:09:07Z",
+    "taken_at": "2026-12-10T23:47:34Z",
     "want": 28,
     "have": 14,
     "num_for_sale": 0,
@@ -2906,7 +2906,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.579,
    "tier": "watch"
@@ -2992,7 +2992,7 @@
    },
    "market": {
     "release_id": 3533809,
-    "taken_at": "2026-12-09T22:08:53Z",
+    "taken_at": "2026-12-10T23:47:19Z",
     "want": 1492,
     "have": 94,
     "num_for_sale": 0,
@@ -3002,7 +3002,7 @@
    },
    "trend": {
     "want_delta": 12,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.545,
    "tier": "watch"
@@ -3042,7 +3042,7 @@
    },
    "market": {
     "release_id": 4816530,
-    "taken_at": "2026-12-09T22:08:54Z",
+    "taken_at": "2026-12-10T23:47:20Z",
     "want": 20,
     "have": 59,
     "num_for_sale": 0,
@@ -3052,7 +3052,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.521,
    "tier": "watch"
@@ -3095,7 +3095,7 @@
    },
    "market": {
     "release_id": 24032066,
-    "taken_at": "2026-12-09T22:09:14Z",
+    "taken_at": "2026-12-10T23:47:41Z",
     "want": 114,
     "have": 95,
     "num_for_sale": 0,
@@ -3105,7 +3105,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 94
+    "days": 95
    },
    "gem_score": 0.459,
    "tier": "watch"
@@ -3147,7 +3147,7 @@
    },
    "market": {
     "release_id": 2253021,
-    "taken_at": "2026-12-09T22:08:50Z",
+    "taken_at": "2026-12-10T23:47:17Z",
     "want": 90,
     "have": 39,
     "num_for_sale": 0,
@@ -3157,7 +3157,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.459,
    "tier": "watch"
@@ -3197,7 +3197,7 @@
    },
    "market": {
     "release_id": 36553150,
-    "taken_at": "2026-12-09T22:09:30Z",
+    "taken_at": "2026-12-10T23:47:57Z",
     "want": 56,
     "have": 135,
     "num_for_sale": 0,
@@ -3207,7 +3207,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 6
+    "days": 7
    },
    "gem_score": 0.418,
    "tier": "watch"
@@ -3253,7 +3253,7 @@
    },
    "market": {
     "release_id": 168851,
-    "taken_at": "2026-12-09T22:08:37Z",
+    "taken_at": "2026-12-10T23:47:03Z",
     "want": 210,
     "have": 108,
     "num_for_sale": 0,
@@ -3263,7 +3263,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 54
+    "days": 55
    },
    "gem_score": 0.398,
    "tier": "watch"
@@ -3317,7 +3317,7 @@
    },
    "market": {
     "release_id": 21167047,
-    "taken_at": "2026-12-09T22:09:12Z",
+    "taken_at": "2026-12-10T23:47:39Z",
     "want": 384,
     "have": 166,
     "num_for_sale": 0,
@@ -3327,7 +3327,7 @@
    },
    "trend": {
     "want_delta": 4,
-    "days": 42
+    "days": 43
    },
    "gem_score": 0.364,
    "tier": "watch"
