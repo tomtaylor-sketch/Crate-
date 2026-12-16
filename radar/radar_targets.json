@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T03:20:02Z",
+ "generated": "2026-12-16T02:49:47Z",
  "currency": "GBP",
  "targets": [
   {
@@ -3826,6 +3826,52 @@
    "tier": "watch"
   },
   {
+   "artist": "BIllain",
+   "title": "bigboi",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: KISHDEAD | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=sx8SO2D5a7g",
+     "position": "21:21",
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 39082458,
+    "master_id": 0,
+    "title": "Fafo",
+    "artists": "Billain",
+    "year": 2026,
+    "country": "US",
+    "labels": "CYBE",
+    "formats": "File WAV EP",
+    "styles": "Drum n Bass, Dubstep, Breakbeat",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/3vQ0B4Dj14qPxO9s973Ic7W1tlRfj80sC08hpPasBys/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDgy/NDU4LTE3OTUxMjI0/MjYtMjU4NC5qcGVn.jpeg",
+    "videos": [],
+    "fetched_at": "2026-12-16T02:49:47Z"
+   },
+   "market": {
+    "release_id": 39082458,
+    "taken_at": "2026-12-16T02:49:47Z",
+    "want": 0,
+    "have": 0,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "gem_score": 2.109,
+   "tier": "watch"
+  },
+  {
    "artist": "Ruff Sqwad",
    "title": "Functions On The Low (Atmos & XTC Bootleg)",
    "label_hint": null,
@@ -7042,6 +7088,27 @@
      "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
      "position": "16:07",
      "confidence": 0.65
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "My favorite part",
+   "title": "I'm cried a little, not gonna lie <3",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Bug | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=Iu02OE5arvk",
+     "position": "56:58",
+     "confidence": 0.7
     }
    ],
    "tier": "unresolved",
