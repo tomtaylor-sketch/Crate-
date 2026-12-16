@@ -1,112 +1,7 @@
 {
- "generated": "2026-12-16T02:49:47Z",
+ "generated": "2026-12-16T17:50:52Z",
  "currency": "GBP",
  "targets": [
-  {
-   "artist": "Remix of jumpstyle classic: Dj Isaac",
-   "title": "Face down, ss up",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "18:37",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 3559424,
-    "master_id": 0,
-    "title": "Jump Classics Top 100",
-    "artists": "Various",
-    "year": 2008,
-    "country": "Belgium",
-    "labels": "Start Stop Records, Various Tunes",
-    "formats": "CD Compilation",
-    "styles": "Jumpstyle, Hard Trance",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/biqzAT-ilupEiYfXM6dPtLbXDp4XHkDLQVtZ6CHE9Xs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTk0/MjQtMTY2OTM4NjE5/NC03NTIyLmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=-VfxMj-CMxI",
-     "https://www.youtube.com/watch?v=U6nmpnVcdws",
-     "https://www.youtube.com/watch?v=V1s2R1YV1yU",
-     "https://www.youtube.com/watch?v=yTAoYKnVtfg",
-     "https://www.youtube.com/watch?v=CWG-BDVm9iE",
-     "https://www.youtube.com/watch?v=lpKfr03xCeY",
-     "https://www.youtube.com/watch?v=7wQroXbNaQM",
-     "https://www.youtube.com/watch?v=A84t4HjXSmE",
-     "https://www.youtube.com/watch?v=3-kE9Ds7SIM",
-     "https://www.youtube.com/watch?v=NyTnVt8rUWA"
-    ],
-    "fetched_at": "2026-12-15T03:18:38Z"
-   },
-   "market": {
-    "release_id": 3559424,
-    "taken_at": "2026-12-15T03:18:38Z",
-    "want": 14,
-    "have": 27,
-    "num_for_sale": 16,
-    "lowest_price": 2.64,
-    "currency": "GBP",
-    "yt_views": 633847
-   },
-   "gem_score": 1.518,
-   "tier": "buy"
-  },
-  {
-   "artist": "Frans Bauer",
-   "title": "heb je even voor mij?",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.65,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "38:30",
-     "confidence": 0.65
-    }
-   ],
-   "release": {
-    "release_id": 23273822,
-    "master_id": 280092,
-    "title": "Heb Je Even Voor Mij",
-    "artists": "Frans Bauer",
-    "year": 2022,
-    "country": "Netherlands",
-    "labels": "Mooifeessie.nl",
-    "formats": "Vinyl 7\" 45 RPM Stereo",
-    "styles": "",
-    "genres": "Folk, World, & Country",
-    "thumb": "https://i.discogs.com/LvWjMZdmctAc89q-5Cuc8_8mysaDRL6hu3AtXcX1d5M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjcz/ODIyLTE2NTI5MDg3/NDgtODEyOC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=xR-hWde2YsY"
-    ],
-    "fetched_at": "2026-12-15T03:18:48Z"
-   },
-   "market": {
-    "release_id": 23273822,
-    "taken_at": "2026-12-15T03:18:48Z",
-    "want": 30,
-    "have": 114,
-    "num_for_sale": 4,
-    "lowest_price": 13.99,
-    "currency": "GBP",
-    "yt_views": 6293759
-   },
-   "gem_score": 1.265,
-   "tier": "buy"
-  },
   {
    "artist": "Culture Shock",
    "title": "Feel Again",
@@ -142,13 +37,17 @@
    },
    "market": {
     "release_id": 2648748,
-    "taken_at": "2026-12-15T03:17:10Z",
+    "taken_at": "2026-12-16T17:49:33Z",
     "want": 2,
     "have": 15,
     "num_for_sale": 2,
-    "lowest_price": 6.08,
+    "lowest_price": 6.0,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 1.206,
    "tier": "buy"
@@ -199,8 +98,8 @@
    },
    "market": {
     "release_id": 16060788,
-    "taken_at": "2026-12-15T03:19:40Z",
-    "want": 11,
+    "taken_at": "2026-12-16T17:50:02Z",
+    "want": 10,
     "have": 6,
     "num_for_sale": 2,
     "lowest_price": 7.1,
@@ -208,10 +107,10 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 1,
-    "days": 59
+    "want_delta": 0,
+    "days": 61
    },
-   "gem_score": 1.144,
+   "gem_score": 1.117,
    "tier": "buy"
   },
   {
@@ -251,75 +150,19 @@
    },
    "market": {
     "release_id": 143327,
-    "taken_at": "2026-12-15T03:16:56Z",
+    "taken_at": "2026-12-16T17:49:08Z",
     "want": 15,
     "have": 23,
     "num_for_sale": 12,
     "lowest_price": 1.92,
     "currency": "GBP",
-    "yt_views": 808
+    "yt_views": null
    },
-   "gem_score": 1.119,
-   "tier": "buy"
-  },
-  {
-   "artist": "Mary J. Blige",
-   "title": "Family Affair (Culture Shock Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "35:10",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 554928,
-    "master_id": 78604,
-    "title": "Family Affair",
-    "artists": "Mary J. Blige",
-    "year": 2001,
-    "country": "US",
-    "labels": "MCA Records",
-    "formats": "Vinyl 12\" Single",
-    "styles": "Contemporary R&B",
-    "genres": "Funk / Soul",
-    "thumb": "https://i.discogs.com/i0xyLXyVpdFQ31LqTfDAGls3sh9lY8OGMeXYX1YsubE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDky/OC0xNDQ0OTMxMTc1/LTExMDIuanBlZw.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=5hZAvB4KHKI",
-     "https://www.youtube.com/watch?v=Qib1eei9r40",
-     "https://www.youtube.com/watch?v=XPqg74xDU_4",
-     "https://www.youtube.com/watch?v=Tj3TjqE4JWc",
-     "https://www.youtube.com/watch?v=4y5dImUX6cw",
-     "https://www.youtube.com/watch?v=vSSr5wCaoKI",
-     "https://www.youtube.com/watch?v=D4SzOwMX5s8",
-     "https://www.youtube.com/watch?v=zyk8ViyOy40",
-     "https://www.youtube.com/watch?v=RO0cw7xLZik",
-     "https://www.youtube.com/watch?v=vD2gnVqacE0",
-     "https://www.youtube.com/watch?v=N-3zmw8gK_c",
-     "https://www.youtube.com/watch?v=jAeMMAnCQMM",
-     "https://www.youtube.com/watch?v=tGjipF-6oHw"
-    ],
-    "fetched_at": "2026-12-15T03:17:26Z"
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
-   "market": {
-    "release_id": 554928,
-    "taken_at": "2026-12-15T03:17:26Z",
-    "want": 802,
-    "have": 2198,
-    "num_for_sale": 50,
-    "lowest_price": 4.63,
-    "currency": "GBP",
-    "yt_views": 102472515
-   },
-   "gem_score": 1.049,
+   "gem_score": 1.006,
    "tier": "buy"
   },
   {
@@ -364,9 +207,9 @@
    },
    "market": {
     "release_id": 1147508,
-    "taken_at": "2026-12-15T03:19:17Z",
+    "taken_at": "2026-12-16T17:49:25Z",
     "want": 48,
-    "have": 509,
+    "have": 510,
     "num_for_sale": 52,
     "lowest_price": 0.93,
     "currency": "GBP",
@@ -374,7 +217,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 99
+    "days": 101
    },
    "gem_score": 0.854,
    "tier": "buy"
@@ -435,7 +278,7 @@
    },
    "market": {
     "release_id": 200097,
-    "taken_at": "2026-12-15T03:19:08Z",
+    "taken_at": "2026-12-16T17:49:13Z",
     "want": 155,
     "have": 295,
     "num_for_sale": 12,
@@ -445,58 +288,9 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.784,
-   "tier": "buy"
-  },
-  {
-   "artist": "Sub Focus",
-   "title": "On & On",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "53:45",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 229361,
-    "master_id": 48426,
-    "title": "Acid Test / Get On Up",
-    "artists": "Sub Focus",
-    "year": 2004,
-    "country": "UK",
-    "labels": "Frequency",
-    "formats": "Vinyl 12\" 45 RPM",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/TFj4RnyZzUY3l_HWGAGK2aJ2M-H19cHeaUgfTK8rIOk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTM2/MS0xMjE0NTAzOTMy/LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=HPD-PY8OkOg",
-     "https://www.youtube.com/watch?v=oBtnUbpaV2E"
-    ],
-    "fetched_at": "2026-12-15T03:18:03Z"
-   },
-   "market": {
-    "release_id": 229361,
-    "taken_at": "2026-12-15T03:18:03Z",
-    "want": 184,
-    "have": 698,
-    "num_for_sale": 13,
-    "lowest_price": 3.02,
-    "currency": "GBP",
-    "yt_views": 56475
-   },
-   "gem_score": 0.719,
    "tier": "buy"
   },
   {
@@ -537,7 +331,7 @@
    },
    "market": {
     "release_id": 105706,
-    "taken_at": "2026-12-15T03:19:02Z",
+    "taken_at": "2026-12-16T17:49:04Z",
     "want": 124,
     "have": 240,
     "num_for_sale": 11,
@@ -547,9 +341,70 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.716,
+   "tier": "buy"
+  },
+  {
+   "artist": "Remix of jumpstyle classic: Dj Isaac",
+   "title": "Face down, ss up",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "18:37",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 3559424,
+    "master_id": 0,
+    "title": "Jump Classics Top 100",
+    "artists": "Various",
+    "year": 2008,
+    "country": "Belgium",
+    "labels": "Start Stop Records, Various Tunes",
+    "formats": "CD Compilation",
+    "styles": "Jumpstyle, Hard Trance",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/biqzAT-ilupEiYfXM6dPtLbXDp4XHkDLQVtZ6CHE9Xs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NTk0/MjQtMTY2OTM4NjE5/NC03NTIyLmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=-VfxMj-CMxI",
+     "https://www.youtube.com/watch?v=U6nmpnVcdws",
+     "https://www.youtube.com/watch?v=V1s2R1YV1yU",
+     "https://www.youtube.com/watch?v=yTAoYKnVtfg",
+     "https://www.youtube.com/watch?v=CWG-BDVm9iE",
+     "https://www.youtube.com/watch?v=lpKfr03xCeY",
+     "https://www.youtube.com/watch?v=7wQroXbNaQM",
+     "https://www.youtube.com/watch?v=A84t4HjXSmE",
+     "https://www.youtube.com/watch?v=3-kE9Ds7SIM",
+     "https://www.youtube.com/watch?v=NyTnVt8rUWA"
+    ],
+    "fetched_at": "2026-12-15T03:18:38Z"
+   },
+   "market": {
+    "release_id": 3559424,
+    "taken_at": "2026-12-16T17:49:36Z",
+    "want": 14,
+    "have": 27,
+    "num_for_sale": 16,
+    "lowest_price": 2.64,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.683,
    "tier": "buy"
   },
   {
@@ -592,7 +447,7 @@
    },
    "market": {
     "release_id": 17764483,
-    "taken_at": "2026-12-15T03:19:41Z",
+    "taken_at": "2026-12-16T17:50:06Z",
     "want": 131,
     "have": 211,
     "num_for_sale": 10,
@@ -602,7 +457,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.672,
    "tier": "buy"
@@ -647,7 +502,7 @@
    },
    "market": {
     "release_id": 17764483,
-    "taken_at": "2026-12-15T03:19:41Z",
+    "taken_at": "2026-12-16T17:50:06Z",
     "want": 131,
     "have": 211,
     "num_for_sale": 10,
@@ -657,7 +512,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.672,
    "tier": "buy"
@@ -713,7 +568,7 @@
    },
    "market": {
     "release_id": 98481,
-    "taken_at": "2026-12-15T03:19:00Z",
+    "taken_at": "2026-12-16T17:49:03Z",
     "want": 345,
     "have": 504,
     "num_for_sale": 13,
@@ -723,7 +578,7 @@
    },
    "trend": {
     "want_delta": 4,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.665,
    "tier": "buy"
@@ -763,7 +618,7 @@
    },
    "market": {
     "release_id": 9741465,
-    "taken_at": "2026-12-15T03:19:29Z",
+    "taken_at": "2026-12-16T17:49:46Z",
     "want": 8,
     "have": 64,
     "num_for_sale": 13,
@@ -773,7 +628,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 99
+    "days": 101
    },
    "gem_score": 0.66,
    "tier": "buy"
@@ -817,9 +672,9 @@
    },
    "market": {
     "release_id": 226979,
-    "taken_at": "2026-12-15T03:19:09Z",
+    "taken_at": "2026-12-16T17:49:15Z",
     "want": 118,
-    "have": 358,
+    "have": 359,
     "num_for_sale": 6,
     "lowest_price": 6.5,
     "currency": "GBP",
@@ -827,7 +682,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.657,
    "tier": "buy"
@@ -867,7 +722,7 @@
    },
    "market": {
     "release_id": 835523,
-    "taken_at": "2026-12-15T03:19:15Z",
+    "taken_at": "2026-12-16T17:49:24Z",
     "want": 49,
     "have": 232,
     "num_for_sale": 10,
@@ -877,7 +732,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 92
+    "days": 94
    },
    "gem_score": 0.644,
    "tier": "buy"
@@ -921,7 +776,7 @@
    },
    "market": {
     "release_id": 15353,
-    "taken_at": "2026-12-15T03:18:55Z",
+    "taken_at": "2026-12-16T17:48:58Z",
     "want": 1047,
     "have": 1019,
     "num_for_sale": 22,
@@ -931,7 +786,7 @@
    },
    "trend": {
     "want_delta": 8,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.557,
    "tier": "buy"
@@ -974,7 +829,7 @@
    },
    "market": {
     "release_id": 166858,
-    "taken_at": "2026-12-15T03:19:05Z",
+    "taken_at": "2026-12-16T17:49:10Z",
     "want": 64,
     "have": 189,
     "num_for_sale": 4,
@@ -984,7 +839,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.538,
    "tier": "buy"
@@ -1024,13 +879,17 @@
    },
    "market": {
     "release_id": 3919680,
-    "taken_at": "2026-12-15T03:18:30Z",
+    "taken_at": "2026-12-16T17:49:38Z",
     "want": 18,
     "have": 78,
     "num_for_sale": 4,
     "lowest_price": 12.08,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 0.535,
    "tier": "buy"
@@ -1072,7 +931,7 @@
    },
    "market": {
     "release_id": 44476,
-    "taken_at": "2026-12-15T03:18:58Z",
+    "taken_at": "2026-12-16T17:49:01Z",
     "want": 105,
     "have": 190,
     "num_for_sale": 4,
@@ -1082,7 +941,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.492,
    "tier": "buy"
@@ -1124,7 +983,7 @@
    },
    "market": {
     "release_id": 44476,
-    "taken_at": "2026-12-15T03:18:58Z",
+    "taken_at": "2026-12-16T17:49:01Z",
     "want": 105,
     "have": 190,
     "num_for_sale": 4,
@@ -1134,7 +993,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.492,
    "tier": "buy"
@@ -1177,9 +1036,9 @@
    },
    "market": {
     "release_id": 5562936,
-    "taken_at": "2026-12-15T03:19:25Z",
+    "taken_at": "2026-12-16T17:49:41Z",
     "want": 22,
-    "have": 161,
+    "have": 162,
     "num_for_sale": 16,
     "lowest_price": 1.86,
     "currency": "GBP",
@@ -1187,7 +1046,7 @@
    },
    "trend": {
     "want_delta": -1,
-    "days": 99
+    "days": 101
    },
    "gem_score": 0.484,
    "tier": "buy"
@@ -1230,7 +1089,7 @@
    },
    "market": {
     "release_id": 250375,
-    "taken_at": "2026-12-15T03:19:10Z",
+    "taken_at": "2026-12-16T17:49:18Z",
     "want": 68,
     "have": 81,
     "num_for_sale": 4,
@@ -1240,14 +1099,119 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.484,
    "tier": "buy"
   },
   {
-   "artist": "Faithless",
-   "title": "Insomnia (Culture Shock Bootleg)",
+   "artist": "Frans Bauer",
+   "title": "heb je even voor mij?",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "38:30",
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 23273822,
+    "master_id": 280092,
+    "title": "Heb Je Even Voor Mij",
+    "artists": "Frans Bauer",
+    "year": 2022,
+    "country": "Netherlands",
+    "labels": "Mooifeessie.nl",
+    "formats": "Vinyl 7\" 45 RPM Stereo",
+    "styles": "",
+    "genres": "Folk, World, & Country",
+    "thumb": "https://i.discogs.com/LvWjMZdmctAc89q-5Cuc8_8mysaDRL6hu3AtXcX1d5M/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzMjcz/ODIyLTE2NTI5MDg3/NDgtODEyOC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=xR-hWde2YsY"
+    ],
+    "fetched_at": "2026-12-15T03:18:48Z"
+   },
+   "market": {
+    "release_id": 23273822,
+    "taken_at": "2026-12-16T17:50:13Z",
+    "want": 30,
+    "have": 114,
+    "num_for_sale": 4,
+    "lowest_price": 13.99,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.476,
+   "tier": "buy"
+  },
+  {
+   "artist": "Sub Focus",
+   "title": "On & On",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "53:45",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 229361,
+    "master_id": 48426,
+    "title": "Acid Test / Get On Up",
+    "artists": "Sub Focus",
+    "year": 2004,
+    "country": "UK",
+    "labels": "Frequency",
+    "formats": "Vinyl 12\" 45 RPM",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/TFj4RnyZzUY3l_HWGAGK2aJ2M-H19cHeaUgfTK8rIOk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIyOTM2/MS0xMjE0NTAzOTMy/LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=HPD-PY8OkOg",
+     "https://www.youtube.com/watch?v=oBtnUbpaV2E"
+    ],
+    "fetched_at": "2026-12-15T03:18:03Z"
+   },
+   "market": {
+    "release_id": 229361,
+    "taken_at": "2026-12-16T17:49:17Z",
+    "want": 184,
+    "have": 698,
+    "num_for_sale": 13,
+    "lowest_price": 2.98,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.407,
+   "tier": "buy"
+  },
+  {
+   "artist": "Mary J. Blige",
+   "title": "Family Affair (Culture Shock Bootleg)",
    "label_hint": null,
    "mentions": 1,
    "sources": 1,
@@ -1259,59 +1223,489 @@
      "source_type": "yt_comment",
      "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
      "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "31:35",
+     "position": "35:10",
      "confidence": 0.7
     }
    ],
    "release": {
-    "release_id": 165850,
-    "master_id": 55716,
-    "title": "Insomnia",
-    "artists": "Faithless",
-    "year": 1995,
-    "country": "UK",
-    "labels": "Cheeky Records",
-    "formats": "Vinyl 12\" 33 \u2153 RPM Promo",
-    "styles": "House, Trance",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/HCXASyrWHZjabAMqyKBDIap5_tp9l052yya0IgXI1as/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTg1/MC0xNjQzMDI0MDM4/LTY2NDMuanBlZw.jpeg",
+    "release_id": 554928,
+    "master_id": 78604,
+    "title": "Family Affair",
+    "artists": "Mary J. Blige",
+    "year": 2001,
+    "country": "US",
+    "labels": "MCA Records",
+    "formats": "Vinyl 12\" Single",
+    "styles": "Contemporary R&B",
+    "genres": "Funk / Soul",
+    "thumb": "https://i.discogs.com/i0xyLXyVpdFQ31LqTfDAGls3sh9lY8OGMeXYX1YsubE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1NDky/OC0xNDQ0OTMxMTc1/LTExMDIuanBlZw.jpeg",
     "videos": [
-     "https://www.youtube.com/watch?v=l_4XWN7sa48",
-     "https://www.youtube.com/watch?v=P8JEm4d6Wu4",
-     "https://www.youtube.com/watch?v=RerWRWlQyRM",
-     "https://www.youtube.com/watch?v=tFHT10X-a5E",
-     "https://www.youtube.com/watch?v=CwWWmtRxu_I",
-     "https://www.youtube.com/watch?v=pR0HjW_axMc",
-     "https://www.youtube.com/watch?v=m_9OuxUrHUw",
-     "https://www.youtube.com/watch?v=IsrccoDsnOI",
-     "https://www.youtube.com/watch?v=4pCMI43aQZc",
-     "https://www.youtube.com/watch?v=d2yefkmXv4o",
-     "https://www.youtube.com/watch?v=wmWi9hXydu4",
-     "https://www.youtube.com/watch?v=8-tztm3WgDY",
-     "https://www.youtube.com/watch?v=X0Ggi6aUdHM",
-     "https://www.youtube.com/watch?v=zBk6wmF8_vI",
-     "https://www.youtube.com/watch?v=R8ajFZcfYgo",
-     "https://www.youtube.com/watch?v=tQWN4eTioHw",
-     "https://www.youtube.com/watch?v=xfakqxcmz50",
-     "https://www.youtube.com/watch?v=GhP6PldKWhY",
-     "https://www.youtube.com/watch?v=1FHQM293myA",
-     "https://www.youtube.com/watch?v=4o7Rz2D6Y_o",
-     "https://www.youtube.com/watch?v=EiMVkvuQNLg",
-     "https://www.youtube.com/watch?v=zFnKn3qqy60"
+     "https://www.youtube.com/watch?v=5hZAvB4KHKI",
+     "https://www.youtube.com/watch?v=Qib1eei9r40",
+     "https://www.youtube.com/watch?v=XPqg74xDU_4",
+     "https://www.youtube.com/watch?v=Tj3TjqE4JWc",
+     "https://www.youtube.com/watch?v=4y5dImUX6cw",
+     "https://www.youtube.com/watch?v=vSSr5wCaoKI",
+     "https://www.youtube.com/watch?v=D4SzOwMX5s8",
+     "https://www.youtube.com/watch?v=zyk8ViyOy40",
+     "https://www.youtube.com/watch?v=RO0cw7xLZik",
+     "https://www.youtube.com/watch?v=vD2gnVqacE0",
+     "https://www.youtube.com/watch?v=N-3zmw8gK_c",
+     "https://www.youtube.com/watch?v=jAeMMAnCQMM",
+     "https://www.youtube.com/watch?v=tGjipF-6oHw"
     ],
-    "fetched_at": "2026-12-15T03:17:23Z"
+    "fetched_at": "2026-12-15T03:17:26Z"
    },
    "market": {
-    "release_id": 165850,
-    "taken_at": "2026-12-15T03:17:23Z",
-    "want": 1089,
-    "have": 431,
-    "num_for_sale": 9,
-    "lowest_price": 48.3,
+    "release_id": 554928,
+    "taken_at": "2026-12-16T17:49:21Z",
+    "want": 802,
+    "have": 2198,
+    "num_for_sale": 50,
+    "lowest_price": 4.63,
     "currency": "GBP",
-    "yt_views": 207491223
+    "yt_views": null
    },
-   "gem_score": 1.578,
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.329,
+   "tier": "buy"
+  },
+  {
+   "artist": "Dennis Quin",
+   "title": "Be There (Bushbaby remix??)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Diffrent | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=l-VHXfda5J0",
+     "position": "5:29",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 35301913,
+    "master_id": 4015555,
+    "title": "Rock & Rule EP",
+    "artists": "Dennis Quin",
+    "year": 2025,
+    "country": "Netherlands",
+    "labels": "EARDRUMS",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP Stereo",
+    "styles": "House, UK Garage, Tech House",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/O5mGPZ7dfYSEkIYNTb9UvDm5ztc6zxU8kdQIOqbq0f8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzAx/OTEzLTE3NTk3NjQz/NDYtNTUwNi5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=5cywYseTel0",
+     "https://www.youtube.com/watch?v=Wq_7o219Y8s",
+     "https://www.youtube.com/watch?v=i3gvWsenjlY",
+     "https://www.youtube.com/watch?v=65uiaZVue2M",
+     "https://www.youtube.com/watch?v=5cywYseTel0",
+     "https://www.youtube.com/watch?v=Wq_7o219Y8s",
+     "https://www.youtube.com/watch?v=i3gvWsenjlY",
+     "https://www.youtube.com/watch?v=65uiaZVue2M"
+    ],
+    "fetched_at": "2026-10-16T12:08:02Z"
+   },
+   "market": {
+    "release_id": 35301913,
+    "taken_at": "2026-12-16T17:50:33Z",
+    "want": 62,
+    "have": 101,
+    "num_for_sale": 6,
+    "lowest_price": 17.88,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 9,
+    "days": 61
+   },
+   "gem_score": 0.892,
+   "tier": "pricey"
+  },
+  {
+   "artist": "In Verruf",
+   "title": "Drown",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": "33:52",
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 33602817,
+    "master_id": 3802209,
+    "title": "44012",
+    "artists": "In verruf",
+    "year": 2025,
+    "country": "Germany",
+    "labels": "44 Label Group",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
+    "styles": "Techno, Schranz",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/G8QtgRB-HObbL40FdkemM6ubpt8qveCj0wg5N8yzH7E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAy/ODE3LTE3NDM4Njg3/NzktOTI2NC5qcGVn.jpeg",
+    "videos": [],
+    "fetched_at": "2026-10-16T12:08:48Z"
+   },
+   "market": {
+    "release_id": 33602817,
+    "taken_at": "2026-12-16T17:50:29Z",
+    "want": 80,
+    "have": 67,
+    "num_for_sale": 4,
+    "lowest_price": 110.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 9,
+    "days": 61
+   },
+   "gem_score": 0.85,
+   "tier": "pricey"
+  },
+  {
+   "artist": "chlo\u00eb robinson + dj adhd",
+   "title": "redbull",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Chlo\u00eb Robinson | Boiler Room: Nottingham",
+     "source_url": "https://www.youtube.com/watch?v=LthSHee0sMc",
+     "position": "21:52",
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 25713682,
+    "master_id": 2990927,
+    "title": "Steamin EP",
+    "artists": "DJ ADHD (2), Chlo\u00e9 Robinson",
+    "year": 2022,
+    "country": "UK",
+    "labels": "Pretty Weird Records",
+    "formats": "Vinyl 12\"",
+    "styles": "House, Techno",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/UCkFw36m6SPkmZdtw2XocW0sTJBwu0cTQfoKs2wqpzg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzEz/NjgyLTE2NzMyNjYx/MTMtNzUwNS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=E1CbA_lqyN0",
+     "https://www.youtube.com/watch?v=_UzlIa0Mq8M",
+     "https://www.youtube.com/watch?v=cu-1W8es7BY",
+     "https://www.youtube.com/watch?v=E1CbA_lqyN0",
+     "https://www.youtube.com/watch?v=_UzlIa0Mq8M",
+     "https://www.youtube.com/watch?v=cu-1W8es7BY",
+     "https://www.youtube.com/watch?v=E1CbA_lqyN0",
+     "https://www.youtube.com/watch?v=_UzlIa0Mq8M",
+     "https://www.youtube.com/watch?v=cu-1W8es7BY"
+    ],
+    "fetched_at": "2026-09-06T04:31:12Z"
+   },
+   "market": {
+    "release_id": 25713682,
+    "taken_at": "2026-12-16T17:50:17Z",
+    "want": 47,
+    "have": 70,
+    "num_for_sale": 5,
+    "lowest_price": 18.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 2,
+    "days": 101
+   },
+   "gem_score": 0.714,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Fred again",
+   "title": "Victory Lap (ID remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Diffrent | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=l-VHXfda5J0",
+     "position": "9:12",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 35915272,
+    "master_id": 4066780,
+    "title": "USB002",
+    "artists": "Fred again..",
+    "year": 2025,
+    "country": "Europe",
+    "labels": "Atlantic",
+    "formats": "Vinyl LP Album",
+    "styles": "UK Garage, House, Dubstep, Techno, Breakbeat, Grime",
+    "genres": "Electronic, Hip Hop",
+    "thumb": "https://i.discogs.com/O047mm49qpTCijYxbc1xJPcVNApNAfrKZJRAlrPOR4U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTE1/MjcyLTE3NjU2MzAy/NjEtMzc1OS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=LHJvY1aB2rY",
+     "https://www.youtube.com/watch?v=uc5NSUrnF70",
+     "https://www.youtube.com/watch?v=LHJvY1aB2rY"
+    ],
+    "fetched_at": "2026-10-16T12:08:06Z"
+   },
+   "market": {
+    "release_id": 35915272,
+    "taken_at": "2026-12-16T17:50:39Z",
+    "want": 393,
+    "have": 1917,
+    "num_for_sale": 44,
+    "lowest_price": 29.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 52,
+    "days": 61
+   },
+   "gem_score": 0.68,
+   "tier": "pricey"
+  },
+  {
+   "artist": "10 Miro",
+   "title": "Final Signal",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 653251,
+    "master_id": 22674,
+    "title": "Thunderdome - The Box",
+    "artists": "Various",
+    "year": 1999,
+    "country": "Netherlands",
+    "labels": "ID&T",
+    "formats": "Box Set Limited Edition, CD Compilation Mixed, VHS Mixed PAL",
+    "styles": "Hardcore, Gabber, Happy Hardcore, Acid, Hard Trance, Techno, Field Recording, Interview",
+    "genres": "Electronic, Non-Music",
+    "thumb": "https://i.discogs.com/t7DhUc5YqPTiyvEOFYiSQjHVNRsB8nqFTHNkKtnD_sk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MzI1/MS0xMTU0MDgyMzUx/LmpwZWc.jpeg",
+    "videos": [],
+    "fetched_at": "2026-10-16T12:09:34Z"
+   },
+   "market": {
+    "release_id": 653251,
+    "taken_at": "2026-12-16T17:49:23Z",
+    "want": 210,
+    "have": 131,
+    "num_for_sale": 1,
+    "lowest_price": 50.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 1,
+    "days": 61
+   },
+   "gem_score": 0.628,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Culture Shock",
+   "title": "U & I",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "20:59",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 1809852,
+    "master_id": 207038,
+    "title": "Culture Shock",
+    "artists": "Culture Shock (4)",
+    "year": 1993,
+    "country": "Australia",
+    "labels": "Footprintz Productionz",
+    "formats": "CD Album",
+    "styles": "Euro House",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/HkfOljsJJKp8HSo4YWKoCLkwZf4fDSZYMaK3TxpwbL4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDk4/NTItMTMyNDkwMjYy/OC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=LOBoxthuZks",
+     "https://www.youtube.com/watch?v=hI5xIcBo1zQ",
+     "https://www.youtube.com/watch?v=3aqRbaMDqjE",
+     "https://www.youtube.com/watch?v=IEpFE1c6tW0"
+    ],
+    "fetched_at": "2026-12-15T03:17:04Z"
+   },
+   "market": {
+    "release_id": 1809852,
+    "taken_at": "2026-12-16T17:49:29Z",
+    "want": 24,
+    "have": 16,
+    "num_for_sale": 3,
+    "lowest_price": 24.95,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.6,
+   "tier": "pricey"
+  },
+  {
+   "artist": "09 DJ Niel",
+   "title": "Under My Skin",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 350498,
+    "master_id": 260547,
+    "title": "Under My Skin",
+    "artists": "DJ Niel",
+    "year": 2005,
+    "country": "Netherlands",
+    "labels": "Zero Tolerance",
+    "formats": "Vinyl 12\" 45 RPM 33 \u2153 RPM",
+    "styles": "Hardcore, Gabber",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/reu5sx7QleBdRH1wEDOBGld0rhZM_UEdOTD8YwsCHt4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDQ5/OC0xMTI5MjgxODMw/LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=qAbQMM3oRZ0",
+     "https://www.youtube.com/watch?v=qAbQMM3oRZ0"
+    ],
+    "fetched_at": "2026-10-16T12:09:30Z"
+   },
+   "market": {
+    "release_id": 350498,
+    "taken_at": "2026-12-16T17:49:19Z",
+    "want": 113,
+    "have": 452,
+    "num_for_sale": 4,
+    "lowest_price": 20.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 5,
+    "days": 61
+   },
+   "gem_score": 0.552,
+   "tier": "pricey"
+  },
+  {
+   "artist": "01 Marshall Masters",
+   "title": "Return to Zero",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 122837,
+    "master_id": 169602,
+    "title": "Return To Zero",
+    "artists": "Marshall Masters",
+    "year": 1998,
+    "country": "Netherlands",
+    "labels": "ID&T",
+    "formats": "Vinyl 12\" Single Sided 45 RPM",
+    "styles": "Hardcore",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/HC8fY7uwmy1w90Ul8c-fitm2_Qn-gM98io7ITbWUR40/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjgz/Ny0xNjQ0Nzc5NDMx/LTc5MTcuanBlZw.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=qyl7IqckJHo",
+     "https://www.youtube.com/watch?v=qyl7IqckJHo",
+     "https://www.youtube.com/watch?v=WmNbLFpBWUk"
+    ],
+    "fetched_at": "2026-10-16T12:08:59Z"
+   },
+   "market": {
+    "release_id": 122837,
+    "taken_at": "2026-12-16T17:49:07Z",
+    "want": 388,
+    "have": 700,
+    "num_for_sale": 7,
+    "lowest_price": 17.5,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 12,
+    "days": 61
+   },
+   "gem_score": 0.545,
    "tier": "pricey"
   },
   {
@@ -1384,15 +1778,19 @@
    },
    "market": {
     "release_id": 2210001,
-    "taken_at": "2026-12-15T03:17:14Z",
-    "want": 801,
+    "taken_at": "2026-12-16T17:49:30Z",
+    "want": 802,
     "have": 101,
     "num_for_sale": 3,
     "lowest_price": 55.8,
     "currency": "GBP",
-    "yt_views": 46986542
+    "yt_views": null
    },
-   "gem_score": 1.501,
+   "trend": {
+    "want_delta": 1,
+    "days": 1
+   },
+   "gem_score": 0.518,
    "tier": "pricey"
   },
   {
@@ -1437,882 +1835,19 @@
    },
    "market": {
     "release_id": 9135,
-    "taken_at": "2026-12-15T03:17:42Z",
+    "taken_at": "2026-12-16T17:48:57Z",
     "want": 612,
     "have": 1329,
     "num_for_sale": 15,
     "lowest_price": 15.81,
     "currency": "GBP",
-    "yt_views": 25133599
-   },
-   "gem_score": 1.495,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Underworld",
-   "title": "Born slippy is the original",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.65,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "27:00",
-     "confidence": 0.65
-    }
-   ],
-   "release": {
-    "release_id": 203979,
-    "master_id": 47234,
-    "title": "1992-2002",
-    "artists": "Underworld",
-    "year": 2003,
-    "country": "UK",
-    "labels": "JBO, Junior Boy's Own, V2",
-    "formats": "Box Set Compilation, Vinyl LP",
-    "styles": "Progressive House, House, Techno",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/zuaSqL0LhN8SexW_V01N7dcJB-2-K7j5ERW-6R6drUw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk3/OS0wMDEuanBn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=sHK9usHwxSs",
-     "https://www.youtube.com/watch?v=c3LYTVAulp8"
-    ],
-    "fetched_at": "2026-12-15T03:18:54Z"
-   },
-   "market": {
-    "release_id": 203979,
-    "taken_at": "2026-12-15T03:18:54Z",
-    "want": 1128,
-    "have": 1027,
-    "num_for_sale": 7,
-    "lowest_price": 149.99,
-    "currency": "GBP",
-    "yt_views": 1974546
-   },
-   "gem_score": 1.153,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Sub Focus & Subsonic",
-   "title": "Roll Too Deep",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "55:13",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 35721997,
-    "master_id": 4043551,
-    "title": "Contact",
-    "artists": "Sub Focus",
-    "year": 2025,
-    "country": "Europe",
-    "labels": "EMI, Positiva",
-    "formats": "Vinyl LP Album",
-    "styles": "Drum n Bass, Jungle",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/dX-4JasjyUhlzbAzZ9l7gfolf3vKax_zgAKkEt6N990/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzIx/OTk3LTE3NjM3MzEx/NjYtNzg1Mi5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=5pqsQW1ApCI",
-     "https://www.youtube.com/watch?v=H6DJlw0UhGE",
-     "https://www.youtube.com/watch?v=6-cUGj05OAc",
-     "https://www.youtube.com/watch?v=oEc859dsJ_o",
-     "https://www.youtube.com/watch?v=PNBIr-BeDZY",
-     "https://www.youtube.com/watch?v=H_SCr8iOTAo",
-     "https://www.youtube.com/watch?v=5TJM9OU9Zwg",
-     "https://www.youtube.com/watch?v=iFUkhmfuzeI",
-     "https://www.youtube.com/watch?v=fgBj0O3JyJw",
-     "https://www.youtube.com/watch?v=1YMEHvBfzOM",
-     "https://www.youtube.com/watch?v=PK1aLAn2tTY",
-     "https://www.youtube.com/watch?v=yRR9JkaGqFU",
-     "https://www.youtube.com/watch?v=10zs_PZ1OXI",
-     "https://www.youtube.com/watch?v=tVzZVQklJk4"
-    ],
-    "fetched_at": "2026-12-15T03:18:07Z"
-   },
-   "market": {
-    "release_id": 35721997,
-    "taken_at": "2026-12-15T03:18:07Z",
-    "want": 113,
-    "have": 369,
-    "num_for_sale": 6,
-    "lowest_price": 41.66,
-    "currency": "GBP",
-    "yt_views": 23237700
-   },
-   "gem_score": 1.069,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Culture Shock",
-   "title": "U & I",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "20:59",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 1809852,
-    "master_id": 207038,
-    "title": "Culture Shock",
-    "artists": "Culture Shock (4)",
-    "year": 1993,
-    "country": "Australia",
-    "labels": "Footprintz Productionz",
-    "formats": "CD Album",
-    "styles": "Euro House",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/HkfOljsJJKp8HSo4YWKoCLkwZf4fDSZYMaK3TxpwbL4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MDk4/NTItMTMyNDkwMjYy/OC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=LOBoxthuZks",
-     "https://www.youtube.com/watch?v=hI5xIcBo1zQ",
-     "https://www.youtube.com/watch?v=3aqRbaMDqjE",
-     "https://www.youtube.com/watch?v=IEpFE1c6tW0"
-    ],
-    "fetched_at": "2026-12-15T03:17:04Z"
-   },
-   "market": {
-    "release_id": 1809852,
-    "taken_at": "2026-12-15T03:17:04Z",
-    "want": 24,
-    "have": 16,
-    "num_for_sale": 3,
-    "lowest_price": 24.95,
-    "currency": "GBP",
-    "yt_views": 33237
-   },
-   "gem_score": 1.002,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Sub Focus",
-   "title": "Vibration (Pirapus Remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "1:03:39",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 27066726,
-    "master_id": 3093777,
-    "title": "Evolve",
-    "artists": "Sub Focus",
-    "year": 2023,
-    "country": "Europe",
-    "labels": "EMI",
-    "formats": "Vinyl LP 45 RPM Album",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/Yi6xlKazANTuOfE157PP-tK9aG6C6V5emWNkOaouLH0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDY2/NzI2LTE2ODM5OTQ0/MDMtODAzMC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=JB0CFw3Godg",
-     "https://www.youtube.com/watch?v=Y3LT-_qPoNo",
-     "https://www.youtube.com/watch?v=Xavhwu1iEzE"
-    ],
-    "fetched_at": "2026-12-15T03:18:22Z"
-   },
-   "market": {
-    "release_id": 27066726,
-    "taken_at": "2026-12-15T03:18:22Z",
-    "want": 242,
-    "have": 486,
-    "num_for_sale": 2,
-    "lowest_price": 69.5,
-    "currency": "GBP",
-    "yt_views": 40855259
-   },
-   "gem_score": 0.979,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Dennis Quin",
-   "title": "Be There (Bushbaby remix??)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Diffrent | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=l-VHXfda5J0",
-     "position": "5:29",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 35301913,
-    "master_id": 4015555,
-    "title": "Rock & Rule EP",
-    "artists": "Dennis Quin",
-    "year": 2025,
-    "country": "Netherlands",
-    "labels": "EARDRUMS",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP Stereo",
-    "styles": "House, UK Garage, Tech House",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/O5mGPZ7dfYSEkIYNTb9UvDm5ztc6zxU8kdQIOqbq0f8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MzAx/OTEzLTE3NTk3NjQz/NDYtNTUwNi5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=5cywYseTel0",
-     "https://www.youtube.com/watch?v=Wq_7o219Y8s",
-     "https://www.youtube.com/watch?v=i3gvWsenjlY",
-     "https://www.youtube.com/watch?v=65uiaZVue2M",
-     "https://www.youtube.com/watch?v=5cywYseTel0",
-     "https://www.youtube.com/watch?v=Wq_7o219Y8s",
-     "https://www.youtube.com/watch?v=i3gvWsenjlY",
-     "https://www.youtube.com/watch?v=65uiaZVue2M"
-    ],
-    "fetched_at": "2026-10-16T12:08:02Z"
-   },
-   "market": {
-    "release_id": 35301913,
-    "taken_at": "2026-12-15T03:19:56Z",
-    "want": 62,
-    "have": 101,
-    "num_for_sale": 6,
-    "lowest_price": 18.12,
-    "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 9,
-    "days": 59
+    "want_delta": 0,
+    "days": 1
    },
-   "gem_score": 0.892,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Bring Me The Horizon",
-   "title": "Teardrops (Metrik & Grafix Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "37:34",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 17204263,
-    "master_id": 1833288,
-    "title": "Post Human: Survival Horror",
-    "artists": "Bring Me The Horizon",
-    "year": 2021,
-    "country": "UK & Europe",
-    "labels": "RCA, Sony Music",
-    "formats": "Vinyl 12\" EP",
-    "styles": "Deathcore, Metalcore, Nu Metal, Industrial, Experimental, Pop Rock",
-    "genres": "Electronic, Rock",
-    "thumb": "https://i.discogs.com/ct2BkQR4B3FWM1Y7Njn3C269kIiqYuX8LR9Q6h2JYcc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjA0/MjYzLTE3MTM2NDE4/MTgtNzQ0MS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=KU74aPaS5F4",
-     "https://www.youtube.com/watch?v=racmy7Y9P4M",
-     "https://www.youtube.com/watch?v=-fZKiTXLPtA",
-     "https://www.youtube.com/watch?v=L5uV3gmOH9g",
-     "https://www.youtube.com/watch?v=AolstL1_MhE",
-     "https://www.youtube.com/watch?v=fKyXvNkGQKc",
-     "https://www.youtube.com/watch?v=dcGKVnEbi8E",
-     "https://www.youtube.com/watch?v=jN0aELsVQFA"
-    ],
-    "fetched_at": "2026-12-15T03:17:32Z"
-   },
-   "market": {
-    "release_id": 17204263,
-    "taken_at": "2026-12-15T03:17:32Z",
-    "want": 1080,
-    "have": 7741,
-    "num_for_sale": 56,
-    "lowest_price": 19.9,
-    "currency": "GBP",
-    "yt_views": 272184671
-   },
-   "gem_score": 0.891,
-   "tier": "pricey"
-  },
-  {
-   "artist": "In Verruf",
-   "title": "Drown",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.65,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": "33:52",
-     "confidence": 0.65
-    }
-   ],
-   "release": {
-    "release_id": 33602817,
-    "master_id": 3802209,
-    "title": "44012",
-    "artists": "In verruf",
-    "year": 2025,
-    "country": "Germany",
-    "labels": "44 Label Group",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
-    "styles": "Techno, Schranz",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/G8QtgRB-HObbL40FdkemM6ubpt8qveCj0wg5N8yzH7E/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMzNjAy/ODE3LTE3NDM4Njg3/NzktOTI2NC5qcGVn.jpeg",
-    "videos": [],
-    "fetched_at": "2026-10-16T12:08:48Z"
-   },
-   "market": {
-    "release_id": 33602817,
-    "taken_at": "2026-12-15T03:19:53Z",
-    "want": 80,
-    "have": 67,
-    "num_for_sale": 4,
-    "lowest_price": 110.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 9,
-    "days": 59
-   },
-   "gem_score": 0.85,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Dimension",
-   "title": "Offender",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "12:35",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 17697181,
-    "master_id": 2070697,
-    "title": "Organ",
-    "artists": "Dimension (12)",
-    "year": 2021,
-    "country": "UK",
-    "labels": "Dimension (15)",
-    "formats": "Vinyl LP Album Limited Edition",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/JtzBnsWChHSFND8woFHI6W-KBixj7-tTBVf-g_D1veA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njk3/MTgxLTE2NjE2MTI0/NDgtOTE5Mi5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=pUUrJH7jzAQ",
-     "https://www.youtube.com/watch?v=hNV8hn33JUU",
-     "https://www.youtube.com/watch?v=586xhT_0lok",
-     "https://www.youtube.com/watch?v=BPqXPY-2nMs",
-     "https://www.youtube.com/watch?v=qa8rkDKGbgs",
-     "https://www.youtube.com/watch?v=sObzaBqaBRQ",
-     "https://www.youtube.com/watch?v=hPN79KRAsQA",
-     "https://www.youtube.com/watch?v=GJQZrANyNJY",
-     "https://www.youtube.com/watch?v=6R-UHfc_ffw",
-     "https://www.youtube.com/watch?v=LgMS8aRR_pI",
-     "https://www.youtube.com/watch?v=7J1uqzuC7AE",
-     "https://www.youtube.com/watch?v=riauJmRJnG0",
-     "https://www.youtube.com/watch?v=heQbbgjXR4U",
-     "https://www.youtube.com/watch?v=r_56Tsiz41g",
-     "https://www.youtube.com/watch?v=JsZzt_RooY4",
-     "https://www.youtube.com/watch?v=nBw9hS6KRLY",
-     "https://www.youtube.com/watch?v=BsX0VVk47Oc"
-    ],
-    "fetched_at": "2026-12-15T03:16:50Z"
-   },
-   "market": {
-    "release_id": 17697181,
-    "taken_at": "2026-12-15T03:16:50Z",
-    "want": 248,
-    "have": 564,
-    "num_for_sale": 2,
-    "lowest_price": 102.3,
-    "currency": "GBP",
-    "yt_views": 2256433
-   },
-   "gem_score": 0.798,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Sub Focus & Wilkinson",
-   "title": "Illuminate (Sota & Kanine Remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "09:50",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 16052233,
-    "master_id": 1821175,
-    "title": "Portals",
-    "artists": "Sub Focus, Wilkinson (4)",
-    "year": 2020,
-    "country": "Europe",
-    "labels": "EMI",
-    "formats": "Vinyl LP Album",
-    "styles": "Drum n Bass, House, Breakbeat",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/gDtm2ZIjxzsgTkerX0Vpav79-qPiau8rG8sVExO4t-Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDUy/MjMzLTE2MDMxNjI1/NjYtNzM2NS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=4h2QzGEBbF0",
-     "https://www.youtube.com/watch?v=T3deOQPJ2H8",
-     "https://www.youtube.com/watch?v=ABJ3WtQrpXI",
-     "https://www.youtube.com/watch?v=a6Kmt_psx3o",
-     "https://www.youtube.com/watch?v=b7-MsYAnpv8",
-     "https://www.youtube.com/watch?v=c0RF797ceCU",
-     "https://www.youtube.com/watch?v=ZKWw0_XwCN4",
-     "https://www.youtube.com/watch?v=LClM1NtZS84",
-     "https://www.youtube.com/watch?v=8rj3owhq9qk",
-     "https://www.youtube.com/watch?v=4jf-x4udhIk"
-    ],
-    "fetched_at": "2026-12-15T03:16:36Z"
-   },
-   "market": {
-    "release_id": 16052233,
-    "taken_at": "2026-12-15T03:16:36Z",
-    "want": 619,
-    "have": 522,
-    "num_for_sale": 1,
-    "lowest_price": 290.0,
-    "currency": "GBP",
-    "yt_views": 13715730
-   },
-   "gem_score": 0.797,
-   "tier": "pricey"
-  },
-  {
-   "artist": "chlo\u00eb robinson + dj adhd",
-   "title": "redbull",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.65,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Chlo\u00eb Robinson | Boiler Room: Nottingham",
-     "source_url": "https://www.youtube.com/watch?v=LthSHee0sMc",
-     "position": "21:52",
-     "confidence": 0.65
-    }
-   ],
-   "release": {
-    "release_id": 25713682,
-    "master_id": 2990927,
-    "title": "Steamin EP",
-    "artists": "DJ ADHD (2), Chlo\u00e9 Robinson",
-    "year": 2022,
-    "country": "UK",
-    "labels": "Pretty Weird Records",
-    "formats": "Vinyl 12\"",
-    "styles": "House, Techno",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/UCkFw36m6SPkmZdtw2XocW0sTJBwu0cTQfoKs2wqpzg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzEz/NjgyLTE2NzMyNjYx/MTMtNzUwNS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=E1CbA_lqyN0",
-     "https://www.youtube.com/watch?v=_UzlIa0Mq8M",
-     "https://www.youtube.com/watch?v=cu-1W8es7BY",
-     "https://www.youtube.com/watch?v=E1CbA_lqyN0",
-     "https://www.youtube.com/watch?v=_UzlIa0Mq8M",
-     "https://www.youtube.com/watch?v=cu-1W8es7BY",
-     "https://www.youtube.com/watch?v=E1CbA_lqyN0",
-     "https://www.youtube.com/watch?v=_UzlIa0Mq8M",
-     "https://www.youtube.com/watch?v=cu-1W8es7BY"
-    ],
-    "fetched_at": "2026-09-06T04:31:12Z"
-   },
-   "market": {
-    "release_id": 25713682,
-    "taken_at": "2026-12-15T03:19:46Z",
-    "want": 47,
-    "have": 70,
-    "num_for_sale": 5,
-    "lowest_price": 18.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 2,
-    "days": 99
-   },
-   "gem_score": 0.714,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Culture Shock",
-   "title": "Bunker",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "11:45",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 13488299,
-    "master_id": 1275734,
-    "title": "Bunker / There For You",
-    "artists": "Culture Shock (2)",
-    "year": 2019,
-    "country": "UK",
-    "labels": "RAM Records",
-    "formats": "Vinyl 12\" 45 RPM Record Store Day Single Limited Edition Picture Disc Special Edition",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/UMGwRzjQaWfe5Kyjdgx_PPBNyk12IaI-PhI9OGsu6WU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDg4/Mjk5LTE1NTUxNjE4/MzgtNjU0NS5wbmc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=c-Djp5KhJpY",
-     "https://www.youtube.com/watch?v=xTBqf4sENhU"
-    ],
-    "fetched_at": "2026-12-15T03:16:42Z"
-   },
-   "market": {
-    "release_id": 13488299,
-    "taken_at": "2026-12-15T03:16:42Z",
-    "want": 158,
-    "have": 192,
-    "num_for_sale": 1,
-    "lowest_price": 108.7,
-    "currency": "GBP",
-    "yt_views": 197974
-   },
-   "gem_score": 0.696,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Fred again",
-   "title": "Victory Lap (ID remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Diffrent | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=l-VHXfda5J0",
-     "position": "9:12",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 35915272,
-    "master_id": 4066780,
-    "title": "USB002",
-    "artists": "Fred again..",
-    "year": 2025,
-    "country": "Europe",
-    "labels": "Atlantic",
-    "formats": "Vinyl LP Album",
-    "styles": "UK Garage, House, Dubstep, Techno, Breakbeat, Grime",
-    "genres": "Electronic, Hip Hop",
-    "thumb": "https://i.discogs.com/O047mm49qpTCijYxbc1xJPcVNApNAfrKZJRAlrPOR4U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1OTE1/MjcyLTE3NjU2MzAy/NjEtMzc1OS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=LHJvY1aB2rY",
-     "https://www.youtube.com/watch?v=uc5NSUrnF70",
-     "https://www.youtube.com/watch?v=LHJvY1aB2rY"
-    ],
-    "fetched_at": "2026-10-16T12:08:06Z"
-   },
-   "market": {
-    "release_id": 35915272,
-    "taken_at": "2026-12-15T03:19:58Z",
-    "want": 392,
-    "have": 1911,
-    "num_for_sale": 43,
-    "lowest_price": 29.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 51,
-    "days": 59
-   },
-   "gem_score": 0.68,
-   "tier": "pricey"
-  },
-  {
-   "artist": "10 Miro",
-   "title": "Final Signal",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 653251,
-    "master_id": 22674,
-    "title": "Thunderdome - The Box",
-    "artists": "Various",
-    "year": 1999,
-    "country": "Netherlands",
-    "labels": "ID&T",
-    "formats": "Box Set Limited Edition, CD Compilation Mixed, VHS Mixed PAL",
-    "styles": "Hardcore, Gabber, Happy Hardcore, Acid, Hard Trance, Techno, Field Recording, Interview",
-    "genres": "Electronic, Non-Music",
-    "thumb": "https://i.discogs.com/t7DhUc5YqPTiyvEOFYiSQjHVNRsB8nqFTHNkKtnD_sk/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MzI1/MS0xMTU0MDgyMzUx/LmpwZWc.jpeg",
-    "videos": [],
-    "fetched_at": "2026-10-16T12:09:34Z"
-   },
-   "market": {
-    "release_id": 653251,
-    "taken_at": "2026-12-15T03:19:14Z",
-    "want": 210,
-    "have": 131,
-    "num_for_sale": 1,
-    "lowest_price": 50.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 1,
-    "days": 59
-   },
-   "gem_score": 0.628,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Fatima Yamaha",
-   "title": "What's A Girl To Do (ID Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "51:17",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 7102377,
-    "master_id": 941521,
-    "title": "What's A Girl To Do?",
-    "artists": "Fatima Yamaha",
-    "year": 2015,
-    "country": "Netherlands",
-    "labels": "Dekmantel",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
-    "styles": "House, Electro, Ambient",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
-     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
-     "https://www.youtube.com/watch?v=92O5yaiGmqE",
-     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
-    ],
-    "fetched_at": "2026-12-15T03:17:57Z"
-   },
-   "market": {
-    "release_id": 7102377,
-    "taken_at": "2026-12-15T03:17:57Z",
-    "want": 5157,
-    "have": 3401,
-    "num_for_sale": 15,
-    "lowest_price": 80.0,
-    "currency": "GBP",
-    "yt_views": 3703585
-   },
-   "gem_score": 0.565,
-   "tier": "pricey"
-  },
-  {
-   "artist": "09 DJ Niel",
-   "title": "Under My Skin",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 350498,
-    "master_id": 260547,
-    "title": "Under My Skin",
-    "artists": "DJ Niel",
-    "year": 2005,
-    "country": "Netherlands",
-    "labels": "Zero Tolerance",
-    "formats": "Vinyl 12\" 45 RPM 33 \u2153 RPM",
-    "styles": "Hardcore, Gabber",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/reu5sx7QleBdRH1wEDOBGld0rhZM_UEdOTD8YwsCHt4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDQ5/OC0xMTI5MjgxODMw/LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=qAbQMM3oRZ0",
-     "https://www.youtube.com/watch?v=qAbQMM3oRZ0"
-    ],
-    "fetched_at": "2026-10-16T12:09:30Z"
-   },
-   "market": {
-    "release_id": 350498,
-    "taken_at": "2026-12-15T03:19:12Z",
-    "want": 113,
-    "have": 452,
-    "num_for_sale": 4,
-    "lowest_price": 20.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 5,
-    "days": 59
-   },
-   "gem_score": 0.552,
-   "tier": "pricey"
-  },
-  {
-   "artist": "01 Marshall Masters",
-   "title": "Return to Zero",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 122837,
-    "master_id": 169602,
-    "title": "Return To Zero",
-    "artists": "Marshall Masters",
-    "year": 1998,
-    "country": "Netherlands",
-    "labels": "ID&T",
-    "formats": "Vinyl 12\" Single Sided 45 RPM",
-    "styles": "Hardcore",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/HC8fY7uwmy1w90Ul8c-fitm2_Qn-gM98io7ITbWUR40/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyMjgz/Ny0xNjQ0Nzc5NDMx/LTc5MTcuanBlZw.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=qyl7IqckJHo",
-     "https://www.youtube.com/watch?v=qyl7IqckJHo",
-     "https://www.youtube.com/watch?v=WmNbLFpBWUk"
-    ],
-    "fetched_at": "2026-10-16T12:08:59Z"
-   },
-   "market": {
-    "release_id": 122837,
-    "taken_at": "2026-12-15T03:19:04Z",
-    "want": 388,
-    "have": 700,
-    "num_for_sale": 7,
-    "lowest_price": 17.5,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 12,
-    "days": 59
-   },
-   "gem_score": 0.545,
+   "gem_score": 0.512,
    "tier": "pricey"
   },
   {
@@ -2353,7 +1888,7 @@
    },
    "market": {
     "release_id": 12677359,
-    "taken_at": "2026-12-15T03:19:34Z",
+    "taken_at": "2026-12-16T17:49:53Z",
     "want": 71,
     "have": 15,
     "num_for_sale": 3,
@@ -2363,7 +1898,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.504,
    "tier": "pricey"
@@ -2403,7 +1938,7 @@
    },
    "market": {
     "release_id": 12382635,
-    "taken_at": "2026-12-15T03:19:33Z",
+    "taken_at": "2026-12-16T17:49:50Z",
     "want": 24,
     "have": 18,
     "num_for_sale": 1,
@@ -2413,7 +1948,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.5,
    "tier": "pricey"
@@ -2458,8 +1993,8 @@
    },
    "market": {
     "release_id": 1396749,
-    "taken_at": "2026-12-15T03:19:19Z",
-    "want": 891,
+    "taken_at": "2026-12-16T17:49:27Z",
+    "want": 890,
     "have": 906,
     "num_for_sale": 7,
     "lowest_price": 50.0,
@@ -2467,10 +2002,189 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 14,
-    "days": 59
+    "want_delta": 13,
+    "days": 61
    },
    "gem_score": 0.487,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Faithless",
+   "title": "Insomnia (Culture Shock Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "31:35",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 165850,
+    "master_id": 55716,
+    "title": "Insomnia",
+    "artists": "Faithless",
+    "year": 1995,
+    "country": "UK",
+    "labels": "Cheeky Records",
+    "formats": "Vinyl 12\" 33 \u2153 RPM Promo",
+    "styles": "House, Trance",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/HCXASyrWHZjabAMqyKBDIap5_tp9l052yya0IgXI1as/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTg1/MC0xNjQzMDI0MDM4/LTY2NDMuanBlZw.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=l_4XWN7sa48",
+     "https://www.youtube.com/watch?v=P8JEm4d6Wu4",
+     "https://www.youtube.com/watch?v=RerWRWlQyRM",
+     "https://www.youtube.com/watch?v=tFHT10X-a5E",
+     "https://www.youtube.com/watch?v=CwWWmtRxu_I",
+     "https://www.youtube.com/watch?v=pR0HjW_axMc",
+     "https://www.youtube.com/watch?v=m_9OuxUrHUw",
+     "https://www.youtube.com/watch?v=IsrccoDsnOI",
+     "https://www.youtube.com/watch?v=4pCMI43aQZc",
+     "https://www.youtube.com/watch?v=d2yefkmXv4o",
+     "https://www.youtube.com/watch?v=wmWi9hXydu4",
+     "https://www.youtube.com/watch?v=8-tztm3WgDY",
+     "https://www.youtube.com/watch?v=X0Ggi6aUdHM",
+     "https://www.youtube.com/watch?v=zBk6wmF8_vI",
+     "https://www.youtube.com/watch?v=R8ajFZcfYgo",
+     "https://www.youtube.com/watch?v=tQWN4eTioHw",
+     "https://www.youtube.com/watch?v=xfakqxcmz50",
+     "https://www.youtube.com/watch?v=GhP6PldKWhY",
+     "https://www.youtube.com/watch?v=1FHQM293myA",
+     "https://www.youtube.com/watch?v=4o7Rz2D6Y_o",
+     "https://www.youtube.com/watch?v=EiMVkvuQNLg",
+     "https://www.youtube.com/watch?v=zFnKn3qqy60"
+    ],
+    "fetched_at": "2026-12-15T03:17:23Z"
+   },
+   "market": {
+    "release_id": 165850,
+    "taken_at": "2026-12-16T17:49:09Z",
+    "want": 1089,
+    "have": 431,
+    "num_for_sale": 9,
+    "lowest_price": 47.68,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.475,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Underworld",
+   "title": "Born slippy is the original",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "27:00",
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 203979,
+    "master_id": 47234,
+    "title": "1992-2002",
+    "artists": "Underworld",
+    "year": 2003,
+    "country": "UK",
+    "labels": "JBO, Junior Boy's Own, V2",
+    "formats": "Box Set Compilation, Vinyl LP",
+    "styles": "Progressive House, House, Techno",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/zuaSqL0LhN8SexW_V01N7dcJB-2-K7j5ERW-6R6drUw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk3/OS0wMDEuanBn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=sHK9usHwxSs",
+     "https://www.youtube.com/watch?v=c3LYTVAulp8"
+    ],
+    "fetched_at": "2026-12-15T03:18:54Z"
+   },
+   "market": {
+    "release_id": 203979,
+    "taken_at": "2026-12-16T17:49:14Z",
+    "want": 1128,
+    "have": 1027,
+    "num_for_sale": 7,
+    "lowest_price": 149.99,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.473,
+   "tier": "pricey"
+  },
+  {
+   "artist": "17 Lunatic Asylum",
+   "title": "Chaos Effect",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 12749503,
+    "master_id": 655737,
+    "title": "Digital Cameleon",
+    "artists": "Lunatic Asylum",
+    "year": 2018,
+    "country": "UK",
+    "labels": "Underground Music",
+    "formats": "Vinyl 12\" 33 \u2153 RPM Reissue",
+    "styles": "Hardcore, Hard Trance",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/R_3j0fE_N8GW_W4stBvqOgHG7xJ3n1SDhbQsIZxce7o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzQ5/NTAzLTE1NDM0Nzk0/NDUtMTEwMy5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=VUzODQQqt2c",
+     "https://www.youtube.com/watch?v=VUzODQQqt2c"
+    ],
+    "fetched_at": "2026-10-16T12:09:57Z"
+   },
+   "market": {
+    "release_id": 12749503,
+    "taken_at": "2026-12-16T17:49:54Z",
+    "want": 223,
+    "have": 247,
+    "num_for_sale": 1,
+    "lowest_price": 26.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 8,
+    "days": 61
+   },
+   "gem_score": 0.461,
    "tier": "pricey"
   },
   {
@@ -2540,8 +2254,8 @@
    },
    "market": {
     "release_id": 2510436,
-    "taken_at": "2026-12-15T03:19:21Z",
-    "want": 1392,
+    "taken_at": "2026-12-16T17:49:32Z",
+    "want": 1394,
     "have": 1551,
     "num_for_sale": 1,
     "lowest_price": 185.99,
@@ -2549,8 +2263,8 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 18,
-    "days": 47
+    "want_delta": 20,
+    "days": 49
    },
    "gem_score": 0.461,
    "tier": "pricey"
@@ -2592,7 +2306,7 @@
    },
    "market": {
     "release_id": 1196026,
-    "taken_at": "2026-12-15T03:19:18Z",
+    "taken_at": "2026-12-16T17:49:26Z",
     "want": 92,
     "have": 117,
     "num_for_sale": 11,
@@ -2602,7 +2316,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 99
+    "days": 101
    },
    "gem_score": 0.457,
    "tier": "pricey"
@@ -2649,7 +2363,7 @@
    },
    "market": {
     "release_id": 24382,
-    "taken_at": "2026-12-15T03:18:57Z",
+    "taken_at": "2026-12-16T17:49:00Z",
     "want": 745,
     "have": 842,
     "num_for_sale": 4,
@@ -2659,7 +2373,7 @@
    },
    "trend": {
     "want_delta": 7,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.449,
    "tier": "pricey"
@@ -2704,17 +2418,17 @@
    },
    "market": {
     "release_id": 376202,
-    "taken_at": "2026-12-15T03:19:13Z",
+    "taken_at": "2026-12-16T17:49:20Z",
     "want": 246,
     "have": 408,
     "num_for_sale": 9,
-    "lowest_price": 42.27,
+    "lowest_price": 41.73,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 3,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.447,
    "tier": "pricey"
@@ -2759,72 +2473,19 @@
    },
    "market": {
     "release_id": 376202,
-    "taken_at": "2026-12-15T03:19:13Z",
+    "taken_at": "2026-12-16T17:49:20Z",
     "want": 246,
     "have": 408,
     "num_for_sale": 9,
-    "lowest_price": 42.27,
+    "lowest_price": 41.73,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 3,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.447,
-   "tier": "pricey"
-  },
-  {
-   "artist": "17 Lunatic Asylum",
-   "title": "Chaos Effect",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 12749503,
-    "master_id": 655737,
-    "title": "Digital Cameleon",
-    "artists": "Lunatic Asylum",
-    "year": 2018,
-    "country": "UK",
-    "labels": "Underground Music",
-    "formats": "Vinyl 12\" 33 \u2153 RPM Reissue",
-    "styles": "Hardcore, Hard Trance",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/R_3j0fE_N8GW_W4stBvqOgHG7xJ3n1SDhbQsIZxce7o/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzQ5/NTAzLTE1NDM0Nzk0/NDUtMTEwMy5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=VUzODQQqt2c",
-     "https://www.youtube.com/watch?v=VUzODQQqt2c"
-    ],
-    "fetched_at": "2026-10-16T12:09:57Z"
-   },
-   "market": {
-    "release_id": 12749503,
-    "taken_at": "2026-12-15T03:19:35Z",
-    "want": 222,
-    "have": 247,
-    "num_for_sale": 1,
-    "lowest_price": 26.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 7,
-    "days": 59
-   },
-   "gem_score": 0.444,
    "tier": "pricey"
   },
   {
@@ -2867,8 +2528,8 @@
    },
    "market": {
     "release_id": 114985,
-    "taken_at": "2026-12-15T03:19:03Z",
-    "want": 345,
+    "taken_at": "2026-12-16T17:49:06Z",
+    "want": 346,
     "have": 625,
     "num_for_sale": 7,
     "lowest_price": 49.95,
@@ -2876,10 +2537,10 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 3,
-    "days": 59
+    "want_delta": 4,
+    "days": 61
    },
-   "gem_score": 0.425,
+   "gem_score": 0.443,
    "tier": "pricey"
   },
   {
@@ -2921,7 +2582,7 @@
    },
    "market": {
     "release_id": 60296,
-    "taken_at": "2026-12-15T03:18:59Z",
+    "taken_at": "2026-12-16T17:49:02Z",
     "want": 243,
     "have": 1056,
     "num_for_sale": 7,
@@ -2931,7 +2592,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.409,
    "tier": "pricey"
@@ -2984,19 +2645,259 @@
    },
    "market": {
     "release_id": 22460704,
-    "taken_at": "2026-12-15T03:19:43Z",
-    "want": 1975,
-    "have": 2696,
+    "taken_at": "2026-12-16T17:50:12Z",
+    "want": 1977,
+    "have": 2697,
     "num_for_sale": 18,
     "lowest_price": 60.45,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 27,
-    "days": 47
+    "want_delta": 29,
+    "days": 49
    },
    "gem_score": 0.368,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Sub Focus & Subsonic",
+   "title": "Roll Too Deep",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "55:13",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 35721997,
+    "master_id": 4043551,
+    "title": "Contact",
+    "artists": "Sub Focus",
+    "year": 2025,
+    "country": "Europe",
+    "labels": "EMI, Positiva",
+    "formats": "Vinyl LP Album",
+    "styles": "Drum n Bass, Jungle",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/dX-4JasjyUhlzbAzZ9l7gfolf3vKax_zgAKkEt6N990/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzIx/OTk3LTE3NjM3MzEx/NjYtNzg1Mi5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=5pqsQW1ApCI",
+     "https://www.youtube.com/watch?v=H6DJlw0UhGE",
+     "https://www.youtube.com/watch?v=6-cUGj05OAc",
+     "https://www.youtube.com/watch?v=oEc859dsJ_o",
+     "https://www.youtube.com/watch?v=PNBIr-BeDZY",
+     "https://www.youtube.com/watch?v=H_SCr8iOTAo",
+     "https://www.youtube.com/watch?v=5TJM9OU9Zwg",
+     "https://www.youtube.com/watch?v=iFUkhmfuzeI",
+     "https://www.youtube.com/watch?v=fgBj0O3JyJw",
+     "https://www.youtube.com/watch?v=1YMEHvBfzOM",
+     "https://www.youtube.com/watch?v=PK1aLAn2tTY",
+     "https://www.youtube.com/watch?v=yRR9JkaGqFU",
+     "https://www.youtube.com/watch?v=10zs_PZ1OXI",
+     "https://www.youtube.com/watch?v=tVzZVQklJk4"
+    ],
+    "fetched_at": "2026-12-15T03:18:07Z"
+   },
+   "market": {
+    "release_id": 35721997,
+    "taken_at": "2026-12-16T17:50:35Z",
+    "want": 113,
+    "have": 369,
+    "num_for_sale": 7,
+    "lowest_price": 41.66,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.368,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Culture Shock",
+   "title": "Bunker",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "11:45",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 13488299,
+    "master_id": 1275734,
+    "title": "Bunker / There For You",
+    "artists": "Culture Shock (2)",
+    "year": 2019,
+    "country": "UK",
+    "labels": "RAM Records",
+    "formats": "Vinyl 12\" 45 RPM Record Store Day Single Limited Edition Picture Disc Special Edition",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/UMGwRzjQaWfe5Kyjdgx_PPBNyk12IaI-PhI9OGsu6WU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDg4/Mjk5LTE1NTUxNjE4/MzgtNjU0NS5wbmc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=c-Djp5KhJpY",
+     "https://www.youtube.com/watch?v=xTBqf4sENhU"
+    ],
+    "fetched_at": "2026-12-15T03:16:42Z"
+   },
+   "market": {
+    "release_id": 13488299,
+    "taken_at": "2026-12-16T17:49:55Z",
+    "want": 158,
+    "have": 192,
+    "num_for_sale": 1,
+    "lowest_price": 107.31,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.348,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Sub Focus",
+   "title": "Vibration (Pirapus Remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "1:03:39",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 27066726,
+    "master_id": 3093777,
+    "title": "Evolve",
+    "artists": "Sub Focus",
+    "year": 2023,
+    "country": "Europe",
+    "labels": "EMI",
+    "formats": "Vinyl LP 45 RPM Album",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/Yi6xlKazANTuOfE157PP-tK9aG6C6V5emWNkOaouLH0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MDY2/NzI2LTE2ODM5OTQ0/MDMtODAzMC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=JB0CFw3Godg",
+     "https://www.youtube.com/watch?v=Y3LT-_qPoNo",
+     "https://www.youtube.com/watch?v=Xavhwu1iEzE"
+    ],
+    "fetched_at": "2026-12-15T03:18:22Z"
+   },
+   "market": {
+    "release_id": 27066726,
+    "taken_at": "2026-12-16T17:50:18Z",
+    "want": 242,
+    "have": 487,
+    "num_for_sale": 3,
+    "lowest_price": 69.13,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.325,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Dimension",
+   "title": "Offender",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "12:35",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 17697181,
+    "master_id": 2070697,
+    "title": "Organ",
+    "artists": "Dimension (12)",
+    "year": 2021,
+    "country": "UK",
+    "labels": "Dimension (15)",
+    "formats": "Vinyl LP Album Limited Edition",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/JtzBnsWChHSFND8woFHI6W-KBixj7-tTBVf-g_D1veA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3Njk3/MTgxLTE2NjE2MTI0/NDgtOTE5Mi5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=pUUrJH7jzAQ",
+     "https://www.youtube.com/watch?v=hNV8hn33JUU",
+     "https://www.youtube.com/watch?v=586xhT_0lok",
+     "https://www.youtube.com/watch?v=BPqXPY-2nMs",
+     "https://www.youtube.com/watch?v=qa8rkDKGbgs",
+     "https://www.youtube.com/watch?v=sObzaBqaBRQ",
+     "https://www.youtube.com/watch?v=hPN79KRAsQA",
+     "https://www.youtube.com/watch?v=GJQZrANyNJY",
+     "https://www.youtube.com/watch?v=6R-UHfc_ffw",
+     "https://www.youtube.com/watch?v=LgMS8aRR_pI",
+     "https://www.youtube.com/watch?v=7J1uqzuC7AE",
+     "https://www.youtube.com/watch?v=riauJmRJnG0",
+     "https://www.youtube.com/watch?v=heQbbgjXR4U",
+     "https://www.youtube.com/watch?v=r_56Tsiz41g",
+     "https://www.youtube.com/watch?v=JsZzt_RooY4",
+     "https://www.youtube.com/watch?v=nBw9hS6KRLY",
+     "https://www.youtube.com/watch?v=BsX0VVk47Oc"
+    ],
+    "fetched_at": "2026-12-15T03:16:50Z"
+   },
+   "market": {
+    "release_id": 17697181,
+    "taken_at": "2026-12-16T17:50:05Z",
+    "want": 248,
+    "have": 565,
+    "num_for_sale": 2,
+    "lowest_price": 102.3,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.324,
    "tier": "pricey"
   },
   {
@@ -3034,13 +2935,17 @@
    },
    "market": {
     "release_id": 19111147,
-    "taken_at": "2026-12-15T03:16:18Z",
+    "taken_at": "2026-12-16T17:50:07Z",
     "want": 309,
     "have": 390,
-    "num_for_sale": 4,
-    "lowest_price": 96.62,
+    "num_for_sale": 3,
+    "lowest_price": 92.55,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 0.313,
    "tier": "pricey"
@@ -3096,7 +3001,7 @@
    },
    "market": {
     "release_id": 13743351,
-    "taken_at": "2026-12-15T03:19:36Z",
+    "taken_at": "2026-12-16T17:49:56Z",
     "want": 457,
     "have": 123,
     "num_for_sale": 1,
@@ -3106,9 +3011,184 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.311,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Bring Me The Horizon",
+   "title": "Teardrops (Metrik & Grafix Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "37:34",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 17204263,
+    "master_id": 1833288,
+    "title": "Post Human: Survival Horror",
+    "artists": "Bring Me The Horizon",
+    "year": 2021,
+    "country": "UK & Europe",
+    "labels": "RCA, Sony Music",
+    "formats": "Vinyl 12\" EP",
+    "styles": "Deathcore, Metalcore, Nu Metal, Industrial, Experimental, Pop Rock",
+    "genres": "Electronic, Rock",
+    "thumb": "https://i.discogs.com/ct2BkQR4B3FWM1Y7Njn3C269kIiqYuX8LR9Q6h2JYcc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjA0/MjYzLTE3MTM2NDE4/MTgtNzQ0MS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=KU74aPaS5F4",
+     "https://www.youtube.com/watch?v=racmy7Y9P4M",
+     "https://www.youtube.com/watch?v=-fZKiTXLPtA",
+     "https://www.youtube.com/watch?v=L5uV3gmOH9g",
+     "https://www.youtube.com/watch?v=AolstL1_MhE",
+     "https://www.youtube.com/watch?v=fKyXvNkGQKc",
+     "https://www.youtube.com/watch?v=dcGKVnEbi8E",
+     "https://www.youtube.com/watch?v=jN0aELsVQFA"
+    ],
+    "fetched_at": "2026-12-15T03:17:32Z"
+   },
+   "market": {
+    "release_id": 17204263,
+    "taken_at": "2026-12-16T17:50:04Z",
+    "want": 1081,
+    "have": 7742,
+    "num_for_sale": 56,
+    "lowest_price": 19.9,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 1,
+    "days": 1
+   },
+   "gem_score": 0.277,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Sub Focus & Wilkinson",
+   "title": "Illuminate (Sota & Kanine Remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "09:50",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 16052233,
+    "master_id": 1821175,
+    "title": "Portals",
+    "artists": "Sub Focus, Wilkinson (4)",
+    "year": 2020,
+    "country": "Europe",
+    "labels": "EMI",
+    "formats": "Vinyl LP Album",
+    "styles": "Drum n Bass, House, Breakbeat",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/gDtm2ZIjxzsgTkerX0Vpav79-qPiau8rG8sVExO4t-Q/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2MDUy/MjMzLTE2MDMxNjI1/NjYtNzM2NS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=4h2QzGEBbF0",
+     "https://www.youtube.com/watch?v=T3deOQPJ2H8",
+     "https://www.youtube.com/watch?v=ABJ3WtQrpXI",
+     "https://www.youtube.com/watch?v=a6Kmt_psx3o",
+     "https://www.youtube.com/watch?v=b7-MsYAnpv8",
+     "https://www.youtube.com/watch?v=c0RF797ceCU",
+     "https://www.youtube.com/watch?v=ZKWw0_XwCN4",
+     "https://www.youtube.com/watch?v=LClM1NtZS84",
+     "https://www.youtube.com/watch?v=8rj3owhq9qk",
+     "https://www.youtube.com/watch?v=4jf-x4udhIk"
+    ],
+    "fetched_at": "2026-12-15T03:16:36Z"
+   },
+   "market": {
+    "release_id": 16052233,
+    "taken_at": "2026-12-16T17:50:01Z",
+    "want": 618,
+    "have": 522,
+    "num_for_sale": 1,
+    "lowest_price": 290.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": -1,
+    "days": 1
+   },
+   "gem_score": 0.27,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Fatima Yamaha",
+   "title": "What's A Girl To Do (ID Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "51:17",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 7102377,
+    "master_id": 941521,
+    "title": "What's A Girl To Do?",
+    "artists": "Fatima Yamaha",
+    "year": 2015,
+    "country": "Netherlands",
+    "labels": "Dekmantel",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
+    "styles": "House, Electro, Ambient",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
+     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
+     "https://www.youtube.com/watch?v=92O5yaiGmqE",
+     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
+    ],
+    "fetched_at": "2026-12-15T03:17:57Z"
+   },
+   "market": {
+    "release_id": 7102377,
+    "taken_at": "2026-12-16T17:49:43Z",
+    "want": 5158,
+    "have": 3401,
+    "num_for_sale": 16,
+    "lowest_price": 80.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 1,
+    "days": 1
+   },
+   "gem_score": 0.232,
    "tier": "pricey"
   },
   {
@@ -3152,15 +3232,19 @@
    },
    "market": {
     "release_id": 38171343,
-    "taken_at": "2026-12-15T03:17:16Z",
+    "taken_at": "2026-12-16T17:50:50Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
-    "yt_views": 2986118
+    "yt_views": null
    },
-   "gem_score": 7.965,
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 3.164,
    "tier": "watch"
   },
   {
@@ -3207,317 +3291,19 @@
    },
    "market": {
     "release_id": 38732190,
-    "taken_at": "2026-12-15T03:16:09Z",
+    "taken_at": "2026-12-16T17:50:52Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
-    "yt_views": 150695
+    "yt_views": null
    },
-   "gem_score": 4.523,
-   "tier": "watch"
-  },
-  {
-   "artist": "Rova",
-   "title": "OneTwentyFive",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "30:40",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 38358855,
-    "master_id": 0,
-    "title": "Undisputed",
-    "artists": "Rova (3)",
-    "year": 2026,
-    "country": "UK",
-    "labels": "UKF Music",
-    "formats": "File MP3 EP",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/bcvPsP6Yl-aB2gyyI1VZpIH3Uw5jUBPPSCS5Tuv3IzA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzU4/ODU1LTE3ODg3NDQz/NDgtMjY1MS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=zsmPUX7x2X0",
-     "https://www.youtube.com/watch?v=qo5BnP7kfVg",
-     "https://www.youtube.com/watch?v=6iUtWupi4NA",
-     "https://www.youtube.com/watch?v=QXeHNBVpE1k",
-     "https://www.youtube.com/watch?v=bB4gYgVDR60",
-     "https://www.youtube.com/watch?v=8h-7a3hZ6RA"
-    ],
-    "fetched_at": "2026-12-15T03:17:19Z"
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
-   "market": {
-    "release_id": 38358855,
-    "taken_at": "2026-12-15T03:17:19Z",
-    "want": 0,
-    "have": 0,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 328442
-   },
-   "gem_score": 4.428,
-   "tier": "watch"
-  },
-  {
-   "artist": "Hannah Laing & Marlon Hoffstadt",
-   "title": "Stomp Your Feet (1991 Remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "08:53",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 37398180,
-    "master_id": 4231818,
-    "title": "Stomp Your Feet (1991 Remix)",
-    "artists": "Hannah Laing, Marlon Hoffstadt, Caroline Roxy",
-    "year": 2026,
-    "country": "UK",
-    "labels": "doof (2)",
-    "formats": "File MP3",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/9OQSf4eArq9b4lmY-CxI4skpPyf1leTRQxNrG_-zLgA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzk4/MTgwLTE3NzkzMTUy/NjgtMjE3MC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=zIoM17ojLHo",
-     "https://www.youtube.com/watch?v=_UxORC_OFsw",
-     "https://www.youtube.com/watch?v=RcaOYhh-DIk"
-    ],
-    "fetched_at": "2026-12-15T03:16:30Z"
-   },
-   "market": {
-    "release_id": 37398180,
-    "taken_at": "2026-12-15T03:16:30Z",
-    "want": 0,
-    "have": 0,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 317626
-   },
-   "gem_score": 4.415,
-   "tier": "watch"
-  },
-  {
-   "artist": "Sub Focus & Dimension",
-   "title": "Ready To Fly (Jungle VIP)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "48:22",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 24832487,
-    "master_id": 2833703,
-    "title": "Ready To Fly",
-    "artists": "Sub Focus, Dimension (12)",
-    "year": 2022,
-    "country": "Unknown",
-    "labels": "EMI",
-    "formats": "File AAC Single",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/nOG4HLH4CmfyHzF-uuwmj2ct3NUA4d_47ZsqPWuT2AU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODMy/NDg3LTE2NjU4NDcz/ODYtNTQzMS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=Y3LT-_qPoNo",
-     "https://www.youtube.com/watch?v=kemXV0m0GOM",
-     "https://www.youtube.com/watch?v=C5VOoK7ojRE",
-     "https://www.youtube.com/watch?v=s5aBRMYMRGQ"
-    ],
-    "fetched_at": "2026-12-15T03:17:50Z"
-   },
-   "market": {
-    "release_id": 24832487,
-    "taken_at": "2026-12-15T03:17:50Z",
-    "want": 1,
-    "have": 3,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 4904915
-   },
-   "gem_score": 3.253,
-   "tier": "watch"
-  },
-  {
-   "artist": "Marie Vaunt",
-   "title": "That Acid (Dimension & Subsonic Remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "43:39",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 37350912,
-    "master_id": 3924747,
-    "title": "That Acid (The Remixes)",
-    "artists": "Marie Vaunt",
-    "year": 2026,
-    "country": "Netherlands",
-    "labels": "Extatic Records (2)",
-    "formats": "File MP3 Single",
-    "styles": "Hard Techno, Hardcore, Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/dvPHXG4N6_F1sX-kAjtYf40rwn88aAvFQna9khK1O6Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzUw/OTEyLTE3Nzg4NzA0/ODktNDA2MS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=9BB58y-E_O8",
-     "https://www.youtube.com/watch?v=GEgTm0QrWdg",
-     "https://www.youtube.com/watch?v=HNCNVNrUtGY",
-     "https://www.youtube.com/watch?v=ud_Y_I1Jwag",
-     "https://www.youtube.com/watch?v=twOLk3Ziffo"
-    ],
-    "fetched_at": "2026-12-15T03:17:35Z"
-   },
-   "market": {
-    "release_id": 37350912,
-    "taken_at": "2026-12-15T03:17:35Z",
-    "want": 2,
-    "have": 2,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 5811881
-   },
-   "gem_score": 2.657,
-   "tier": "watch"
-  },
-  {
-   "artist": "Sub Focus & Culture Shock & Fragma",
-   "title": "Miracle",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "05:16",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 34477357,
-    "master_id": 0,
-    "title": "Miracle",
-    "artists": "Sub Focus, Culture Shock (2), Fragma",
-    "year": 2025,
-    "country": "UK",
-    "labels": "EMI, Positiva",
-    "formats": "File FLAC Single Stereo",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/bSkKEAwOLLWUALSbKID8uOhCJsga53E-A3BEQpZ0Bpg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDc3/MzU3LTE3NTE5MjEw/OTYtODkzMi5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=5HQCs82Q7us"
-    ],
-    "fetched_at": "2026-12-15T03:16:28Z"
-   },
-   "market": {
-    "release_id": 34477357,
-    "taken_at": "2026-12-15T03:16:28Z",
-    "want": 2,
-    "have": 2,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 4353081
-   },
-   "gem_score": 2.602,
-   "tier": "watch"
-  },
-  {
-   "artist": "Dimension",
-   "title": "DJ Turn It Up",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "15:24",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 27127881,
-    "master_id": 0,
-    "title": "DJ Turn It Up",
-    "artists": "Dimension (12)",
-    "year": 2023,
-    "country": "Unknown",
-    "labels": "Dimension (15)",
-    "formats": "File AAC Single",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/XksfZzBJVlcJ-DTVrDqrUufQdVrvPYom-jE0nkHoiX8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTI3/ODgxLTE2ODQ1MTMx/MzMtNjIwMS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=qj-1nprw12E"
-    ],
-    "fetched_at": "2026-12-15T03:16:52Z"
-   },
-   "market": {
-    "release_id": 27127881,
-    "taken_at": "2026-12-15T03:16:52Z",
-    "want": 4,
-    "have": 9,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 7052978
-   },
-   "gem_score": 2.167,
+   "gem_score": 2.515,
    "tier": "watch"
   },
   {
@@ -3560,7 +3346,7 @@
    },
    "market": {
     "release_id": 33445883,
-    "taken_at": "2026-12-15T03:19:51Z",
+    "taken_at": "2026-12-16T17:50:27Z",
     "want": 0,
     "have": 13,
     "num_for_sale": 0,
@@ -3570,7 +3356,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 59
+    "days": 61
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3615,7 +3401,7 @@
    },
    "market": {
     "release_id": 35809126,
-    "taken_at": "2026-12-15T03:19:57Z",
+    "taken_at": "2026-12-16T17:50:38Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -3625,7 +3411,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 59
+    "days": 61
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3665,7 +3451,7 @@
    },
    "market": {
     "release_id": 33509897,
-    "taken_at": "2026-12-15T03:19:52Z",
+    "taken_at": "2026-12-16T17:50:28Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -3675,7 +3461,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 47
+    "days": 49
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3718,7 +3504,7 @@
    },
    "market": {
     "release_id": 34147819,
-    "taken_at": "2026-12-15T03:19:55Z",
+    "taken_at": "2026-12-16T17:50:30Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -3728,7 +3514,61 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 47
+    "days": 49
+   },
+   "gem_score": 2.109,
+   "tier": "watch"
+  },
+  {
+   "artist": "Hannah Laing & Marlon Hoffstadt",
+   "title": "Stomp Your Feet (1991 Remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "08:53",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 37398180,
+    "master_id": 4231818,
+    "title": "Stomp Your Feet (1991 Remix)",
+    "artists": "Hannah Laing, Marlon Hoffstadt, Caroline Roxy",
+    "year": 2026,
+    "country": "UK",
+    "labels": "doof (2)",
+    "formats": "File MP3",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/9OQSf4eArq9b4lmY-CxI4skpPyf1leTRQxNrG_-zLgA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3Mzk4/MTgwLTE3NzkzMTUy/NjgtMjE3MC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=zIoM17ojLHo",
+     "https://www.youtube.com/watch?v=_UxORC_OFsw",
+     "https://www.youtube.com/watch?v=RcaOYhh-DIk"
+    ],
+    "fetched_at": "2026-12-15T03:16:30Z"
+   },
+   "market": {
+    "release_id": 37398180,
+    "taken_at": "2026-12-16T17:50:47Z",
+    "want": 0,
+    "have": 0,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3768,13 +3608,74 @@
    },
    "market": {
     "release_id": 14007672,
-    "taken_at": "2026-12-15T03:16:33Z",
+    "taken_at": "2026-12-16T17:49:58Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 2.109,
+   "tier": "watch"
+  },
+  {
+   "artist": "Rova",
+   "title": "OneTwentyFive",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "30:40",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 38358855,
+    "master_id": 0,
+    "title": "Undisputed",
+    "artists": "Rova (3)",
+    "year": 2026,
+    "country": "UK",
+    "labels": "UKF Music",
+    "formats": "File MP3 EP",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/bcvPsP6Yl-aB2gyyI1VZpIH3Uw5jUBPPSCS5Tuv3IzA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM4MzU4/ODU1LTE3ODg3NDQz/NDgtMjY1MS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=zsmPUX7x2X0",
+     "https://www.youtube.com/watch?v=qo5BnP7kfVg",
+     "https://www.youtube.com/watch?v=6iUtWupi4NA",
+     "https://www.youtube.com/watch?v=QXeHNBVpE1k",
+     "https://www.youtube.com/watch?v=bB4gYgVDR60",
+     "https://www.youtube.com/watch?v=8h-7a3hZ6RA"
+    ],
+    "fetched_at": "2026-12-15T03:17:19Z"
+   },
+   "market": {
+    "release_id": 38358855,
+    "taken_at": "2026-12-16T17:50:51Z",
+    "want": 0,
+    "have": 0,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3814,13 +3715,17 @@
    },
    "market": {
     "release_id": 35731552,
-    "taken_at": "2026-12-15T03:18:27Z",
+    "taken_at": "2026-12-16T17:50:36Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3872,178 +3777,6 @@
    "tier": "watch"
   },
   {
-   "artist": "Ruff Sqwad",
-   "title": "Functions On The Low (Atmos & XTC Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "49:55",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 32458980,
-    "master_id": 952883,
-    "title": "White Label Classics",
-    "artists": "Ruff Sqwad",
-    "year": 2012,
-    "country": "Worldwide",
-    "labels": "No Hats No Hoods",
-    "formats": "File ALAC Compilation",
-    "styles": "Grime, Instrumental",
-    "genres": "Electronic, Hip Hop",
-    "thumb": "https://i.discogs.com/eGTQOrLiDuVRlru9LrjK4VnlnUbGo78UbHnFnwYOakw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDU4/OTgwLTE3MzMxNjk4/ODQtNDQ5MC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=nnCC-YULV00",
-     "https://www.youtube.com/watch?v=Z0rVLRlCTOs",
-     "https://www.youtube.com/watch?v=A0yxnEnNuLo",
-     "https://www.youtube.com/watch?v=440o7zzbAFk",
-     "https://www.youtube.com/watch?v=9WG3sdmGKJI",
-     "https://www.youtube.com/watch?v=SH44u6Aw9ns",
-     "https://www.youtube.com/watch?v=d-8_rZMXhSc",
-     "https://www.youtube.com/watch?v=Pmtiwb9PRnE",
-     "https://www.youtube.com/watch?v=c8y7Cb88h4U",
-     "https://www.youtube.com/watch?v=6_wEqe6QqBA",
-     "https://www.youtube.com/watch?v=nHLPU66yLFY",
-     "https://www.youtube.com/watch?v=cXKCTPcF9xY"
-    ],
-    "fetched_at": "2026-12-15T03:17:53Z"
-   },
-   "market": {
-    "release_id": 32458980,
-    "taken_at": "2026-12-15T03:17:53Z",
-    "want": 6,
-    "have": 0,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 1996628
-   },
-   "gem_score": 2.097,
-   "tier": "watch"
-  },
-  {
-   "artist": "Sub Focus & Dimension",
-   "title": "Strange Places",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "04:11",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 35720488,
-    "master_id": 4043551,
-    "title": "Contact",
-    "artists": "Sub Focus",
-    "year": 2025,
-    "country": "UK",
-    "labels": "EMI, Positiva",
-    "formats": "File WAV Album Stereo, Memory Stick Limited Edition Special Edition",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/0gFHpBYdy7wl0inI671IlB7VnU62nN-70JklYELoFvg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzIw/NDg4LTE3NjM3MDkx/NjItODA5MC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=5pqsQW1ApCI",
-     "https://www.youtube.com/watch?v=H6DJlw0UhGE",
-     "https://www.youtube.com/watch?v=6-cUGj05OAc",
-     "https://www.youtube.com/watch?v=oEc859dsJ_o",
-     "https://www.youtube.com/watch?v=PNBIr-BeDZY",
-     "https://www.youtube.com/watch?v=H_SCr8iOTAo",
-     "https://www.youtube.com/watch?v=5TJM9OU9Zwg",
-     "https://www.youtube.com/watch?v=iFUkhmfuzeI",
-     "https://www.youtube.com/watch?v=fgBj0O3JyJw",
-     "https://www.youtube.com/watch?v=1YMEHvBfzOM",
-     "https://www.youtube.com/watch?v=PK1aLAn2tTY",
-     "https://www.youtube.com/watch?v=yRR9JkaGqFU",
-     "https://www.youtube.com/watch?v=10zs_PZ1OXI",
-     "https://www.youtube.com/watch?v=tVzZVQklJk4"
-    ],
-    "fetched_at": "2026-12-15T03:16:21Z"
-   },
-   "market": {
-    "release_id": 35720488,
-    "taken_at": "2026-12-15T03:16:21Z",
-    "want": 9,
-    "have": 26,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 23237723
-   },
-   "gem_score": 1.856,
-   "tier": "watch"
-  },
-  {
-   "artist": "Sub Focus",
-   "title": "Out The Blue (Andromedik Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "44:42",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 3568063,
-    "master_id": 431647,
-    "title": "Out The Blue (Remixes)",
-    "artists": "Sub Focus, Alice Gold",
-    "year": 2012,
-    "country": "UK",
-    "labels": "RAM Records",
-    "formats": "File MP3 EP",
-    "styles": "Dubstep, Electro, Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/peXMr7pzFrP0mneEIXU_h1qzD6xFbGRgqEptdwTsD48/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Njgw/NjMtMTMzNTYxNjU0/OS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=tQQVgZhGc2M",
-     "https://www.youtube.com/watch?v=NpZq3isFcKU",
-     "https://www.youtube.com/watch?v=SiVpOg42cao",
-     "https://www.youtube.com/watch?v=tBoRe3JTV5E",
-     "https://www.youtube.com/watch?v=kUH6I-VVD2A"
-    ],
-    "fetched_at": "2026-12-15T03:17:38Z"
-   },
-   "market": {
-    "release_id": 3568063,
-    "taken_at": "2026-12-15T03:17:39Z",
-    "want": 14,
-    "have": 27,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 6814674
-   },
-   "gem_score": 1.825,
-   "tier": "watch"
-  },
-  {
    "artist": "lil b",
    "title": "like a martian",
    "label_hint": null,
@@ -4080,7 +3813,7 @@
    },
    "market": {
     "release_id": 32888304,
-    "taken_at": "2026-12-15T03:19:50Z",
+    "taken_at": "2026-12-16T17:50:25Z",
     "want": 1,
     "have": 0,
     "num_for_sale": 0,
@@ -4090,105 +3823,9 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 47
+    "days": 49
    },
    "gem_score": 1.495,
-   "tier": "watch"
-  },
-  {
-   "artist": "Sub Focus & Dimension",
-   "title": "Desire (Acapella)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "48:02",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 12531111,
-    "master_id": 1429026,
-    "title": "Desire",
-    "artists": "Sub Focus, Dimension (12)",
-    "year": 2018,
-    "country": "Unknown",
-    "labels": "Virgin EMI Records",
-    "formats": "File MP3 Single",
-    "styles": "Drum n Bass",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/jk_GjnDj0YW5aU5CxLIU874SVxN-QPyJtfmnMTv2fVs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTMx/MTExLTE1MzcwOTEy/MjEtNjE5NC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=qFI71s_8T1o"
-    ],
-    "fetched_at": "2026-12-15T03:17:46Z"
-   },
-   "market": {
-    "release_id": 12531111,
-    "taken_at": "2026-12-15T03:17:46Z",
-    "want": 5,
-    "have": 8,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 129916
-   },
-   "gem_score": 1.454,
-   "tier": "watch"
-  },
-  {
-   "artist": "Dean Turnley",
-   "title": "Actin' Tough (Sub Focus Remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "57:08",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 37015752,
-    "master_id": 4190046,
-    "title": "Actin' Tough",
-    "artists": "Dean Turnley",
-    "year": 2026,
-    "country": "Worldwide",
-    "labels": "Homegrown (24)",
-    "formats": "File FLAC Single",
-    "styles": "House",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/uHwyiwjRsfWijAfbVK7J7w85wqBRguBUZGGYL-fFKcI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE1/NzUyLTE3NzU3MTI2/MzMtNjc1OC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=EzxJwbKnVFk"
-    ],
-    "fetched_at": "2026-12-15T03:18:11Z"
-   },
-   "market": {
-    "release_id": 37015752,
-    "taken_at": "2026-12-15T03:18:11Z",
-    "want": 6,
-    "have": 2,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": 80775
-   },
-   "gem_score": 1.314,
    "tier": "watch"
   },
   {
@@ -4226,7 +3863,7 @@
    },
    "market": {
     "release_id": 15080548,
-    "taken_at": "2026-12-15T03:19:39Z",
+    "taken_at": "2026-12-16T17:50:00Z",
     "want": 1,
     "have": 2,
     "num_for_sale": 0,
@@ -4236,7 +3873,62 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 47
+    "days": 49
+   },
+   "gem_score": 1.246,
+   "tier": "watch"
+  },
+  {
+   "artist": "Sub Focus & Dimension",
+   "title": "Ready To Fly (Jungle VIP)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "48:22",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 24832487,
+    "master_id": 2833703,
+    "title": "Ready To Fly",
+    "artists": "Sub Focus, Dimension (12)",
+    "year": 2022,
+    "country": "Unknown",
+    "labels": "EMI",
+    "formats": "File AAC Single",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/nOG4HLH4CmfyHzF-uuwmj2ct3NUA4d_47ZsqPWuT2AU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0ODMy/NDg3LTE2NjU4NDcz/ODYtNTQzMS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=Y3LT-_qPoNo",
+     "https://www.youtube.com/watch?v=kemXV0m0GOM",
+     "https://www.youtube.com/watch?v=C5VOoK7ojRE",
+     "https://www.youtube.com/watch?v=s5aBRMYMRGQ"
+    ],
+    "fetched_at": "2026-12-15T03:17:50Z"
+   },
+   "market": {
+    "release_id": 24832487,
+    "taken_at": "2026-12-16T17:50:16Z",
+    "want": 1,
+    "have": 3,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 1.246,
    "tier": "watch"
@@ -4276,13 +3968,17 @@
    },
    "market": {
     "release_id": 22128817,
-    "taken_at": "2026-12-15T03:18:13Z",
+    "taken_at": "2026-12-16T17:50:10Z",
     "want": 1,
     "have": 0,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 1.246,
    "tier": "watch"
@@ -4322,7 +4018,7 @@
    },
    "market": {
     "release_id": 8612286,
-    "taken_at": "2026-12-15T03:19:28Z",
+    "taken_at": "2026-12-16T17:49:44Z",
     "want": 3,
     "have": 11,
     "num_for_sale": 0,
@@ -4332,9 +4028,117 @@
    },
    "trend": {
     "want_delta": -1,
-    "days": 59
+    "days": 61
    },
    "gem_score": 1.008,
+   "tier": "watch"
+  },
+  {
+   "artist": "Sub Focus & Culture Shock & Fragma",
+   "title": "Miracle",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "05:16",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 34477357,
+    "master_id": 0,
+    "title": "Miracle",
+    "artists": "Sub Focus, Culture Shock (2), Fragma",
+    "year": 2025,
+    "country": "UK",
+    "labels": "EMI, Positiva",
+    "formats": "File FLAC Single Stereo",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/bSkKEAwOLLWUALSbKID8uOhCJsga53E-A3BEQpZ0Bpg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0NDc3/MzU3LTE3NTE5MjEw/OTYtODkzMi5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=5HQCs82Q7us"
+    ],
+    "fetched_at": "2026-12-15T03:16:28Z"
+   },
+   "market": {
+    "release_id": 34477357,
+    "taken_at": "2026-12-16T17:50:32Z",
+    "want": 2,
+    "have": 2,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 1.005,
+   "tier": "watch"
+  },
+  {
+   "artist": "Marie Vaunt",
+   "title": "That Acid (Dimension & Subsonic Remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "43:39",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 37350912,
+    "master_id": 3924747,
+    "title": "That Acid (The Remixes)",
+    "artists": "Marie Vaunt",
+    "year": 2026,
+    "country": "Netherlands",
+    "labels": "Extatic Records (2)",
+    "formats": "File MP3 Single",
+    "styles": "Hard Techno, Hardcore, Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/dvPHXG4N6_F1sX-kAjtYf40rwn88aAvFQna9khK1O6Y/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MzUw/OTEyLTE3Nzg4NzA0/ODktNDA2MS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=9BB58y-E_O8",
+     "https://www.youtube.com/watch?v=GEgTm0QrWdg",
+     "https://www.youtube.com/watch?v=HNCNVNrUtGY",
+     "https://www.youtube.com/watch?v=ud_Y_I1Jwag",
+     "https://www.youtube.com/watch?v=twOLk3Ziffo"
+    ],
+    "fetched_at": "2026-12-15T03:17:35Z"
+   },
+   "market": {
+    "release_id": 37350912,
+    "taken_at": "2026-12-16T17:50:46Z",
+    "want": 2,
+    "have": 2,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 1.005,
    "tier": "watch"
   },
   {
@@ -4372,13 +4176,17 @@
    },
    "market": {
     "release_id": 9853054,
-    "taken_at": "2026-12-15T03:18:34Z",
+    "taken_at": "2026-12-16T17:49:47Z",
     "want": 2,
     "have": 8,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 1.005,
    "tier": "watch"
@@ -4418,7 +4226,7 @@
    },
    "market": {
     "release_id": 27776160,
-    "taken_at": "2026-12-15T03:19:47Z",
+    "taken_at": "2026-12-16T17:50:21Z",
     "want": 3,
     "have": 2,
     "num_for_sale": 0,
@@ -4428,7 +4236,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.928,
    "tier": "watch"
@@ -4479,7 +4287,7 @@
    },
    "market": {
     "release_id": 37424217,
-    "taken_at": "2026-12-15T03:20:02Z",
+    "taken_at": "2026-12-16T17:50:48Z",
     "want": 7,
     "have": 1,
     "num_for_sale": 0,
@@ -4489,9 +4297,72 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.863,
+   "tier": "watch"
+  },
+  {
+   "artist": "Ruff Sqwad",
+   "title": "Functions On The Low (Atmos & XTC Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "49:55",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 32458980,
+    "master_id": 952883,
+    "title": "White Label Classics",
+    "artists": "Ruff Sqwad",
+    "year": 2012,
+    "country": "Worldwide",
+    "labels": "No Hats No Hoods",
+    "formats": "File ALAC Compilation",
+    "styles": "Grime, Instrumental",
+    "genres": "Electronic, Hip Hop",
+    "thumb": "https://i.discogs.com/eGTQOrLiDuVRlru9LrjK4VnlnUbGo78UbHnFnwYOakw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMyNDU4/OTgwLTE3MzMxNjk4/ODQtNDQ5MC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=nnCC-YULV00",
+     "https://www.youtube.com/watch?v=Z0rVLRlCTOs",
+     "https://www.youtube.com/watch?v=A0yxnEnNuLo",
+     "https://www.youtube.com/watch?v=440o7zzbAFk",
+     "https://www.youtube.com/watch?v=9WG3sdmGKJI",
+     "https://www.youtube.com/watch?v=SH44u6Aw9ns",
+     "https://www.youtube.com/watch?v=d-8_rZMXhSc",
+     "https://www.youtube.com/watch?v=Pmtiwb9PRnE",
+     "https://www.youtube.com/watch?v=c8y7Cb88h4U",
+     "https://www.youtube.com/watch?v=6_wEqe6QqBA",
+     "https://www.youtube.com/watch?v=nHLPU66yLFY",
+     "https://www.youtube.com/watch?v=cXKCTPcF9xY"
+    ],
+    "fetched_at": "2026-12-15T03:17:53Z"
+   },
+   "market": {
+    "release_id": 32458980,
+    "taken_at": "2026-12-16T17:50:24Z",
+    "want": 6,
+    "have": 0,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.859,
    "tier": "watch"
   },
   {
@@ -4529,7 +4400,7 @@
    },
    "market": {
     "release_id": 32394792,
-    "taken_at": "2026-12-15T03:19:48Z",
+    "taken_at": "2026-12-16T17:50:23Z",
     "want": 4,
     "have": 5,
     "num_for_sale": 0,
@@ -4539,7 +4410,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.849,
    "tier": "watch"
@@ -4579,7 +4450,7 @@
    },
    "market": {
     "release_id": 5598316,
-    "taken_at": "2026-12-15T03:19:26Z",
+    "taken_at": "2026-12-16T17:49:42Z",
     "want": 4,
     "have": 8,
     "num_for_sale": 0,
@@ -4589,7 +4460,59 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 47
+    "days": 49
+   },
+   "gem_score": 0.808,
+   "tier": "watch"
+  },
+  {
+   "artist": "Dimension",
+   "title": "DJ Turn It Up",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "15:24",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 27127881,
+    "master_id": 0,
+    "title": "DJ Turn It Up",
+    "artists": "Dimension (12)",
+    "year": 2023,
+    "country": "Unknown",
+    "labels": "Dimension (15)",
+    "formats": "File AAC Single",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/XksfZzBJVlcJ-DTVrDqrUufQdVrvPYom-jE0nkHoiX8/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI3MTI3/ODgxLTE2ODQ1MTMx/MzMtNjIwMS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=qj-1nprw12E"
+    ],
+    "fetched_at": "2026-12-15T03:16:52Z"
+   },
+   "market": {
+    "release_id": 27127881,
+    "taken_at": "2026-12-16T17:50:19Z",
+    "want": 4,
+    "have": 9,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 0.808,
    "tier": "watch"
@@ -4629,7 +4552,7 @@
    },
    "market": {
     "release_id": 29313478,
-    "taken_at": "2026-12-15T03:16:47Z",
+    "taken_at": "2026-12-16T17:50:22Z",
     "want": 19,
     "have": 5,
     "num_for_sale": 0,
@@ -4637,7 +4560,115 @@
     "currency": "GBP",
     "yt_views": null
    },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
    "gem_score": 0.792,
+   "tier": "watch"
+  },
+  {
+   "artist": "Sub Focus & Dimension",
+   "title": "Desire (Acapella)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "48:02",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 12531111,
+    "master_id": 1429026,
+    "title": "Desire",
+    "artists": "Sub Focus, Dimension (12)",
+    "year": 2018,
+    "country": "Unknown",
+    "labels": "Virgin EMI Records",
+    "formats": "File MP3 Single",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/jk_GjnDj0YW5aU5CxLIU874SVxN-QPyJtfmnMTv2fVs/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNTMx/MTExLTE1MzcwOTEy/MjEtNjE5NC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=qFI71s_8T1o"
+    ],
+    "fetched_at": "2026-12-15T03:17:46Z"
+   },
+   "market": {
+    "release_id": 12531111,
+    "taken_at": "2026-12-16T17:49:52Z",
+    "want": 5,
+    "have": 8,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.755,
+   "tier": "watch"
+  },
+  {
+   "artist": "Dean Turnley",
+   "title": "Actin' Tough (Sub Focus Remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "57:08",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 37015752,
+    "master_id": 4190046,
+    "title": "Actin' Tough",
+    "artists": "Dean Turnley",
+    "year": 2026,
+    "country": "Worldwide",
+    "labels": "Homegrown (24)",
+    "formats": "File FLAC Single",
+    "styles": "House",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/uHwyiwjRsfWijAfbVK7J7w85wqBRguBUZGGYL-fFKcI/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3MDE1/NzUyLTE3NzU3MTI2/MzMtNjc1OC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=EzxJwbKnVFk"
+    ],
+    "fetched_at": "2026-12-15T03:18:11Z"
+   },
+   "market": {
+    "release_id": 37015752,
+    "taken_at": "2026-12-16T17:50:45Z",
+    "want": 6,
+    "have": 2,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.716,
    "tier": "watch"
   },
   {
@@ -4675,7 +4706,7 @@
    },
    "market": {
     "release_id": 36769201,
-    "taken_at": "2026-12-15T03:18:01Z",
+    "taken_at": "2026-12-16T17:50:44Z",
     "want": 7,
     "have": 8,
     "num_for_sale": 0,
@@ -4725,7 +4756,7 @@
    },
    "market": {
     "release_id": 36769201,
-    "taken_at": "2026-12-15T03:18:01Z",
+    "taken_at": "2026-12-16T17:50:44Z",
     "want": 7,
     "have": 8,
     "num_for_sale": 0,
@@ -4783,7 +4814,7 @@
    },
    "market": {
     "release_id": 12016716,
-    "taken_at": "2026-12-15T03:19:31Z",
+    "taken_at": "2026-12-16T17:49:49Z",
     "want": 17,
     "have": 12,
     "num_for_sale": 0,
@@ -4793,7 +4824,63 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 47
+    "days": 49
+   },
+   "gem_score": 0.683,
+   "tier": "watch"
+  },
+  {
+   "artist": "Sub Focus",
+   "title": "Out The Blue (Andromedik Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "44:42",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 3568063,
+    "master_id": 431647,
+    "title": "Out The Blue (Remixes)",
+    "artists": "Sub Focus, Alice Gold",
+    "year": 2012,
+    "country": "UK",
+    "labels": "RAM Records",
+    "formats": "File MP3 EP",
+    "styles": "Dubstep, Electro, Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/peXMr7pzFrP0mneEIXU_h1qzD6xFbGRgqEptdwTsD48/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Njgw/NjMtMTMzNTYxNjU0/OS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=tQQVgZhGc2M",
+     "https://www.youtube.com/watch?v=NpZq3isFcKU",
+     "https://www.youtube.com/watch?v=SiVpOg42cao",
+     "https://www.youtube.com/watch?v=tBoRe3JTV5E",
+     "https://www.youtube.com/watch?v=kUH6I-VVD2A"
+    ],
+    "fetched_at": "2026-12-15T03:17:38Z"
+   },
+   "market": {
+    "release_id": 3568063,
+    "taken_at": "2026-12-16T17:49:37Z",
+    "want": 14,
+    "have": 27,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 0.683,
    "tier": "watch"
@@ -4842,7 +4929,7 @@
    },
    "market": {
     "release_id": 10651856,
-    "taken_at": "2026-12-15T03:19:30Z",
+    "taken_at": "2026-12-16T17:49:48Z",
     "want": 8,
     "have": 22,
     "num_for_sale": 0,
@@ -4852,7 +4939,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.66,
    "tier": "watch"
@@ -4901,8 +4988,8 @@
    },
    "market": {
     "release_id": 35920804,
-    "taken_at": "2026-12-15T03:19:59Z",
-    "want": 129,
+    "taken_at": "2026-12-16T17:50:40Z",
+    "want": 128,
     "have": 21,
     "num_for_sale": 0,
     "lowest_price": null,
@@ -4910,10 +4997,75 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 21,
-    "days": 47
+    "want_delta": 20,
+    "days": 49
    },
-   "gem_score": 0.643,
+   "gem_score": 0.644,
+   "tier": "watch"
+  },
+  {
+   "artist": "Sub Focus & Dimension",
+   "title": "Strange Places",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "04:11",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 35720488,
+    "master_id": 4043551,
+    "title": "Contact",
+    "artists": "Sub Focus",
+    "year": 2025,
+    "country": "UK",
+    "labels": "EMI, Positiva",
+    "formats": "File WAV Album Stereo, Memory Stick Limited Edition Special Edition",
+    "styles": "Drum n Bass",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/0gFHpBYdy7wl0inI671IlB7VnU62nN-70JklYELoFvg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1NzIw/NDg4LTE3NjM3MDkx/NjItODA5MC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=5pqsQW1ApCI",
+     "https://www.youtube.com/watch?v=H6DJlw0UhGE",
+     "https://www.youtube.com/watch?v=6-cUGj05OAc",
+     "https://www.youtube.com/watch?v=oEc859dsJ_o",
+     "https://www.youtube.com/watch?v=PNBIr-BeDZY",
+     "https://www.youtube.com/watch?v=H_SCr8iOTAo",
+     "https://www.youtube.com/watch?v=5TJM9OU9Zwg",
+     "https://www.youtube.com/watch?v=iFUkhmfuzeI",
+     "https://www.youtube.com/watch?v=fgBj0O3JyJw",
+     "https://www.youtube.com/watch?v=1YMEHvBfzOM",
+     "https://www.youtube.com/watch?v=PK1aLAn2tTY",
+     "https://www.youtube.com/watch?v=yRR9JkaGqFU",
+     "https://www.youtube.com/watch?v=10zs_PZ1OXI",
+     "https://www.youtube.com/watch?v=tVzZVQklJk4"
+    ],
+    "fetched_at": "2026-12-15T03:16:21Z"
+   },
+   "market": {
+    "release_id": 35720488,
+    "taken_at": "2026-12-16T17:50:34Z",
+    "want": 9,
+    "have": 26,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.639,
    "tier": "watch"
   },
   {
@@ -4970,7 +5122,7 @@
    },
    "market": {
     "release_id": 14746402,
-    "taken_at": "2026-12-15T03:19:37Z",
+    "taken_at": "2026-12-16T17:49:59Z",
     "want": 29,
     "have": 14,
     "num_for_sale": 0,
@@ -4980,7 +5132,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.604,
    "tier": "watch"
@@ -5039,7 +5191,7 @@
    },
    "market": {
     "release_id": 14746402,
-    "taken_at": "2026-12-15T03:19:37Z",
+    "taken_at": "2026-12-16T17:49:59Z",
     "want": 29,
     "have": 14,
     "num_for_sale": 0,
@@ -5049,7 +5201,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.604,
    "tier": "watch"
@@ -5089,13 +5241,17 @@
    },
    "market": {
     "release_id": 22305703,
-    "taken_at": "2026-12-15T03:16:25Z",
+    "taken_at": "2026-12-16T17:50:11Z",
     "want": 12,
     "have": 13,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 0.592,
    "tier": "watch"
@@ -5135,13 +5291,17 @@
    },
    "market": {
     "release_id": 36264589,
-    "taken_at": "2026-12-15T03:18:45Z",
+    "taken_at": "2026-12-16T17:50:41Z",
     "want": 13,
     "have": 0,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 0.58,
    "tier": "watch"
@@ -5227,8 +5387,8 @@
    },
    "market": {
     "release_id": 3533809,
-    "taken_at": "2026-12-15T03:19:23Z",
-    "want": 1492,
+    "taken_at": "2026-12-16T17:49:35Z",
+    "want": 1493,
     "have": 95,
     "num_for_sale": 0,
     "lowest_price": null,
@@ -5236,8 +5396,8 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 12,
-    "days": 47
+    "want_delta": 13,
+    "days": 49
    },
    "gem_score": 0.545,
    "tier": "watch"
@@ -5277,7 +5437,7 @@
    },
    "market": {
     "release_id": 4816530,
-    "taken_at": "2026-12-15T03:19:24Z",
+    "taken_at": "2026-12-16T17:49:39Z",
     "want": 20,
     "have": 59,
     "num_for_sale": 0,
@@ -5287,7 +5447,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.521,
    "tier": "watch"
@@ -5329,7 +5489,7 @@
    },
    "market": {
     "release_id": 2253021,
-    "taken_at": "2026-12-15T03:19:20Z",
+    "taken_at": "2026-12-16T17:49:31Z",
     "want": 91,
     "have": 39,
     "num_for_sale": 0,
@@ -5339,7 +5499,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.481,
    "tier": "watch"
@@ -5382,7 +5542,7 @@
    },
    "market": {
     "release_id": 24032066,
-    "taken_at": "2026-12-15T03:19:45Z",
+    "taken_at": "2026-12-16T17:50:14Z",
     "want": 114,
     "have": 95,
     "num_for_sale": 0,
@@ -5392,7 +5552,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 99
+    "days": 101
    },
    "gem_score": 0.459,
    "tier": "watch"
@@ -5432,7 +5592,7 @@
    },
    "market": {
     "release_id": 36553150,
-    "taken_at": "2026-12-15T03:20:01Z",
+    "taken_at": "2026-12-16T17:50:42Z",
     "want": 58,
     "have": 136,
     "num_for_sale": 0,
@@ -5442,7 +5602,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 11
+    "days": 13
    },
    "gem_score": 0.457,
    "tier": "watch"
@@ -5488,7 +5648,7 @@
    },
    "market": {
     "release_id": 168851,
-    "taken_at": "2026-12-15T03:19:06Z",
+    "taken_at": "2026-12-16T17:49:12Z",
     "want": 210,
     "have": 108,
     "num_for_sale": 0,
@@ -5498,7 +5658,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 59
+    "days": 61
    },
    "gem_score": 0.398,
    "tier": "watch"
@@ -5552,7 +5712,7 @@
    },
    "market": {
     "release_id": 21167047,
-    "taken_at": "2026-12-15T03:19:42Z",
+    "taken_at": "2026-12-16T17:50:08Z",
     "want": 384,
     "have": 166,
     "num_for_sale": 0,
@@ -5562,7 +5722,7 @@
    },
    "trend": {
     "want_delta": 4,
-    "days": 47
+    "days": 49
    },
    "gem_score": 0.364,
    "tier": "watch"
