@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:50:52Z",
+ "generated": "2026-12-17T14:00:05Z",
  "currency": "GBP",
  "targets": [
   {
@@ -1274,6 +1274,52 @@
    "tier": "buy"
   },
   {
+   "artist": "Disguised",
+   "title": "Severed",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: \u00dcBERKIKZ | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=m6moCwNHQsE",
+     "position": "25:00",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 39003113,
+    "master_id": 4440079,
+    "title": "Veil Of Echoes III",
+    "artists": "Various",
+    "year": 2026,
+    "country": "Italy",
+    "labels": "Sublunar",
+    "formats": "Vinyl 12\" Compilation",
+    "styles": "Techno",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/fizKy806JYRyrIe06YNO1irIt-nl6pKldvgNTsLy35U/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM5MDAz/MTEzLTE3OTcxNTk1/NTEtOTc5OC5qcGVn.jpeg",
+    "videos": [],
+    "fetched_at": "2026-12-17T13:59:50Z"
+   },
+   "market": {
+    "release_id": 39003113,
+    "taken_at": "2026-12-17T13:59:50Z",
+    "want": 6,
+    "have": 21,
+    "num_for_sale": 7,
+    "lowest_price": 29.5,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "gem_score": 1.074,
+   "tier": "pricey"
+  },
+  {
    "artist": "Dennis Quin",
    "title": "Be There (Bushbaby remix??)",
    "label_hint": null,
@@ -2544,6 +2590,54 @@
    "tier": "pricey"
   },
   {
+   "artist": "GGG",
+   "title": "Good Game Girl",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: \u00dcBERKIKZ | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=m6moCwNHQsE",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 6512284,
+    "master_id": 0,
+    "title": "Centum",
+    "artists": "Various",
+    "year": 2015,
+    "country": "US",
+    "labels": "Auris Apothecary",
+    "formats": "Memory Stick MP3 Compilation",
+    "styles": "Field Recording, Avantgarde, Doom Metal, Post-Modern, Noise, Spoken Word, Trip Hop, Experimental, Drone, Religious, Ambient, Downtempo, Abstract, IDM, Instrumental, Shoegaze, Psychedelic Rock, Thrash, Rock & Roll, Punk, Lo-Fi, Ethereal, Power Electronics, Folk, Country, Technical, Industrial, Dark Ambient, Musique Concr\u00e8te, Rhythmic Noise, Gospel, Rockabilly, Garage Rock, Score, Chiptune, Math Rock, Emo, Black Metal, Sermon, Acoustic, Indian Classical, Death Metal, Psychobilly, Surf, Modern, Grindcore, Political, Heavy Metal, Sludge Metal, Leftfield, Free Improvisation, Gangsta",
+    "genres": "Electronic, Hip Hop, Jazz, Rock, Funk / Soul, Blues, Non-Music, Pop, Classical, Folk, World, & Country, Stage & Screen",
+    "thumb": "https://i.discogs.com/T9HIB-bYrAQfAdbAKxn1qubB6TKCrJbEfO9vhqo3H3k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MTIy/ODQtMTQyMDk0Nzc0/My0yNDk0LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=odjMPN6gMOA"
+    ],
+    "fetched_at": "2026-12-17T14:00:03Z"
+   },
+   "market": {
+    "release_id": 6512284,
+    "taken_at": "2026-12-17T14:00:04Z",
+    "want": 75,
+    "have": 38,
+    "num_for_sale": 1,
+    "lowest_price": 100.0,
+    "currency": "GBP",
+    "yt_views": 383
+   },
+   "gem_score": 0.42,
+   "tier": "pricey"
+  },
+  {
    "artist": "22 Tschabos",
    "title": "Gib Mir Die Bass (Noch Korrekter!!!)",
    "label_hint": null,
@@ -3765,9 +3859,59 @@
    },
    "market": {
     "release_id": 39082458,
-    "taken_at": "2026-12-16T02:49:47Z",
+    "taken_at": "2026-12-17T14:00:05Z",
     "want": 0,
     "have": 0,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 2.109,
+   "tier": "watch"
+  },
+  {
+   "artist": "yeah",
+   "title": "that",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: \u00dcBERKIKZ | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=m6moCwNHQsE",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 11897234,
+    "master_id": 0,
+    "title": "Yeah Probably EP",
+    "artists": "Yeah, Probably",
+    "year": null,
+    "country": "Unknown",
+    "labels": "Not On Label",
+    "formats": "CD EP Stereo",
+    "styles": "Alternative Rock",
+    "genres": "Rock",
+    "thumb": "https://i.discogs.com/JS9j9G2GLmzYNDCX8ublPo1Y3vBWv9COfQqv39DHqNc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExODk3/MjM0LTE1MjQzMzI3/MjgtNTkxMy5qcGVn.jpeg",
+    "videos": [],
+    "fetched_at": "2026-12-17T14:00:00Z"
+   },
+   "market": {
+    "release_id": 11897234,
+    "taken_at": "2026-12-17T14:00:00Z",
+    "want": 0,
+    "have": 1,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
@@ -7269,6 +7413,69 @@
      "source_url": "https://www.youtube.com/watch?v=Iu02OE5arvk",
      "position": "56:58",
      "confidence": 0.7
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "His album on Ostgut this year",
+   "title": "unreal every time",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Planetary Assault Systems (Live) | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=kFOZ1H9qqZg",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "Continuous energy",
+   "title": "filterheadz, Melvin spix",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: \u00dcBERKIKZ | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=m6moCwNHQsE",
+     "position": "48:48",
+     "confidence": 0.65
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "No Gl (Specific Objects Remix)",
+   "title": "Huebl, Telicho",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: \u00dcBERKIKZ | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=m6moCwNHQsE",
+     "position": "53:00",
+     "confidence": 0.65
     }
    ],
    "tier": "unresolved",
