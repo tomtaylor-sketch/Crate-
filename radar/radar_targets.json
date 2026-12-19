@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:42:38Z",
+ "generated": "2026-12-19T12:58:26Z",
  "currency": "GBP",
  "targets": [
   {
@@ -1477,15 +1477,19 @@
    },
    "market": {
     "release_id": 39003113,
-    "taken_at": "2026-12-17T13:59:50Z",
-    "want": 6,
-    "have": 21,
-    "num_for_sale": 7,
+    "taken_at": "2026-12-19T12:58:25Z",
+    "want": 7,
+    "have": 22,
+    "num_for_sale": 8,
     "lowest_price": 29.5,
     "currency": "GBP",
     "yt_views": null
    },
-   "gem_score": 1.074,
+   "trend": {
+    "want_delta": 1,
+    "days": 1
+   },
+   "gem_score": 1.079,
    "tier": "pricey"
   },
   {
@@ -2778,54 +2782,6 @@
    "tier": "pricey"
   },
   {
-   "artist": "GGG",
-   "title": "Good Game Girl",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: \u00dcBERKIKZ | Boiler Room: Amsterdam",
-     "source_url": "https://www.youtube.com/watch?v=m6moCwNHQsE",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 6512284,
-    "master_id": 0,
-    "title": "Centum",
-    "artists": "Various",
-    "year": 2015,
-    "country": "US",
-    "labels": "Auris Apothecary",
-    "formats": "Memory Stick MP3 Compilation",
-    "styles": "Field Recording, Avantgarde, Doom Metal, Post-Modern, Noise, Spoken Word, Trip Hop, Experimental, Drone, Religious, Ambient, Downtempo, Abstract, IDM, Instrumental, Shoegaze, Psychedelic Rock, Thrash, Rock & Roll, Punk, Lo-Fi, Ethereal, Power Electronics, Folk, Country, Technical, Industrial, Dark Ambient, Musique Concr\u00e8te, Rhythmic Noise, Gospel, Rockabilly, Garage Rock, Score, Chiptune, Math Rock, Emo, Black Metal, Sermon, Acoustic, Indian Classical, Death Metal, Psychobilly, Surf, Modern, Grindcore, Political, Heavy Metal, Sludge Metal, Leftfield, Free Improvisation, Gangsta",
-    "genres": "Electronic, Hip Hop, Jazz, Rock, Funk / Soul, Blues, Non-Music, Pop, Classical, Folk, World, & Country, Stage & Screen",
-    "thumb": "https://i.discogs.com/T9HIB-bYrAQfAdbAKxn1qubB6TKCrJbEfO9vhqo3H3k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MTIy/ODQtMTQyMDk0Nzc0/My0yNDk0LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=odjMPN6gMOA"
-    ],
-    "fetched_at": "2026-12-17T14:00:03Z"
-   },
-   "market": {
-    "release_id": 6512284,
-    "taken_at": "2026-12-17T14:00:04Z",
-    "want": 75,
-    "have": 38,
-    "num_for_sale": 1,
-    "lowest_price": 100.0,
-    "currency": "GBP",
-    "yt_views": 383
-   },
-   "gem_score": 0.42,
-   "tier": "pricey"
-  },
-  {
    "artist": "22 Tschabos",
    "title": "Gib Mir Die Bass (Noch Korrekter!!!)",
    "label_hint": null,
@@ -2877,6 +2833,58 @@
     "days": 63
    },
    "gem_score": 0.409,
+   "tier": "pricey"
+  },
+  {
+   "artist": "GGG",
+   "title": "Good Game Girl",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: \u00dcBERKIKZ | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=m6moCwNHQsE",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 6512284,
+    "master_id": 0,
+    "title": "Centum",
+    "artists": "Various",
+    "year": 2015,
+    "country": "US",
+    "labels": "Auris Apothecary",
+    "formats": "Memory Stick MP3 Compilation",
+    "styles": "Field Recording, Avantgarde, Doom Metal, Post-Modern, Noise, Spoken Word, Trip Hop, Experimental, Drone, Religious, Ambient, Downtempo, Abstract, IDM, Instrumental, Shoegaze, Psychedelic Rock, Thrash, Rock & Roll, Punk, Lo-Fi, Ethereal, Power Electronics, Folk, Country, Technical, Industrial, Dark Ambient, Musique Concr\u00e8te, Rhythmic Noise, Gospel, Rockabilly, Garage Rock, Score, Chiptune, Math Rock, Emo, Black Metal, Sermon, Acoustic, Indian Classical, Death Metal, Psychobilly, Surf, Modern, Grindcore, Political, Heavy Metal, Sludge Metal, Leftfield, Free Improvisation, Gangsta",
+    "genres": "Electronic, Hip Hop, Jazz, Rock, Funk / Soul, Blues, Non-Music, Pop, Classical, Folk, World, & Country, Stage & Screen",
+    "thumb": "https://i.discogs.com/T9HIB-bYrAQfAdbAKxn1qubB6TKCrJbEfO9vhqo3H3k/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY1MTIy/ODQtMTQyMDk0Nzc0/My0yNDk0LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=odjMPN6gMOA"
+    ],
+    "fetched_at": "2026-12-17T14:00:03Z"
+   },
+   "market": {
+    "release_id": 6512284,
+    "taken_at": "2026-12-19T12:58:23Z",
+    "want": 75,
+    "have": 38,
+    "num_for_sale": 1,
+    "lowest_price": 100.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
+   },
+   "gem_score": 0.396,
    "tier": "pricey"
   },
   {
@@ -3927,7 +3935,7 @@
    },
    "market": {
     "release_id": 39082458,
-    "taken_at": "2026-12-17T14:00:05Z",
+    "taken_at": "2026-12-19T12:58:26Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -3937,7 +3945,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 1
+    "days": 3
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3977,13 +3985,17 @@
    },
    "market": {
     "release_id": 11897234,
-    "taken_at": "2026-12-17T14:00:00Z",
+    "taken_at": "2026-12-19T12:58:24Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
     "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -7822,6 +7834,27 @@
      "source_url": "https://www.youtube.com/watch?v=IaEyBYj82bM",
      "position": "06:45",
      "confidence": 0.7
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "oh come one, it is Techno but yes",
+   "title": "his own way, his own style - but It is 100% Techno",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Stef Mendesidis (Live) | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=8pkWEmauDx8",
+     "position": null,
+     "confidence": 0.5
     }
    ],
    "tier": "unresolved",
