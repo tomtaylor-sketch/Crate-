@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:43:12Z",
+ "generated": "2026-12-22T14:49:31Z",
  "currency": "GBP",
  "targets": [
   {
@@ -1552,6 +1552,116 @@
     "days": 66
    },
    "gem_score": 0.85,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Fatima Yamaha",
+   "title": "What's A Girl To Do (ID Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "51:17",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 7102377,
+    "master_id": 941521,
+    "title": "What's A Girl To Do?",
+    "artists": "Fatima Yamaha",
+    "year": 2015,
+    "country": "Netherlands",
+    "labels": "Dekmantel",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
+    "styles": "House, Electro, Ambient",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
+     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
+     "https://www.youtube.com/watch?v=92O5yaiGmqE",
+     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
+    ],
+    "fetched_at": "2026-12-22T14:49:26Z"
+   },
+   "market": {
+    "release_id": 7102377,
+    "taken_at": "2026-12-22T14:49:26Z",
+    "want": 5164,
+    "have": 3405,
+    "num_for_sale": 13,
+    "lowest_price": 80.0,
+    "currency": "GBP",
+    "yt_views": 3709337
+   },
+   "trend": {
+    "want_delta": 7,
+    "days": 7
+   },
+   "gem_score": 0.763,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Fatima Yamaha",
+   "title": "What\u2019s a Girl to Do (Flowidus remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "51:18",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 7102377,
+    "master_id": 941521,
+    "title": "What's A Girl To Do?",
+    "artists": "Fatima Yamaha",
+    "year": 2015,
+    "country": "Netherlands",
+    "labels": "Dekmantel",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
+    "styles": "House, Electro, Ambient",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
+     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
+     "https://www.youtube.com/watch?v=92O5yaiGmqE",
+     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
+    ],
+    "fetched_at": "2026-12-22T14:49:26Z"
+   },
+   "market": {
+    "release_id": 7102377,
+    "taken_at": "2026-12-22T14:49:26Z",
+    "want": 5164,
+    "have": 3405,
+    "num_for_sale": 13,
+    "lowest_price": 80.0,
+    "currency": "GBP",
+    "yt_views": 3709337
+   },
+   "trend": {
+    "want_delta": 7,
+    "days": 7
+   },
+   "gem_score": 0.763,
    "tier": "pricey"
   },
   {
@@ -3383,61 +3493,6 @@
     "days": 54
    },
    "gem_score": 0.311,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Fatima Yamaha",
-   "title": "What's A Girl To Do (ID Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "51:17",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 7102377,
-    "master_id": 941521,
-    "title": "What's A Girl To Do?",
-    "artists": "Fatima Yamaha",
-    "year": 2015,
-    "country": "Netherlands",
-    "labels": "Dekmantel",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
-    "styles": "House, Electro, Ambient",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
-     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
-     "https://www.youtube.com/watch?v=92O5yaiGmqE",
-     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
-    ],
-    "fetched_at": "2026-12-15T03:17:57Z"
-   },
-   "market": {
-    "release_id": 7102377,
-    "taken_at": "2026-12-21T16:41:54Z",
-    "want": 5163,
-    "have": 3404,
-    "num_for_sale": 13,
-    "lowest_price": 80.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 6,
-    "days": 6
-   },
-   "gem_score": 0.287,
    "tier": "pricey"
   },
   {
@@ -7879,6 +7934,48 @@
      "source_url": "https://www.youtube.com/watch?v=8pkWEmauDx8",
      "position": null,
      "confidence": 0.5
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "Boys having some fun",
+   "title": "legends love to see that",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "fucking BMTH",
+   "title": "Teardrops",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "38:10",
+     "confidence": 0.7
     }
    ],
    "tier": "unresolved",
