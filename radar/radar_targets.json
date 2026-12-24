@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T14:43:13Z",
+ "generated": "2026-12-24T14:40:49Z",
  "currency": "GBP",
  "targets": [
   {
@@ -1552,116 +1552,6 @@
     "days": 68
    },
    "gem_score": 0.85,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Fatima Yamaha",
-   "title": "What's A Girl To Do (ID Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "51:17",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 7102377,
-    "master_id": 941521,
-    "title": "What's A Girl To Do?",
-    "artists": "Fatima Yamaha",
-    "year": 2015,
-    "country": "Netherlands",
-    "labels": "Dekmantel",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
-    "styles": "House, Electro, Ambient",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
-     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
-     "https://www.youtube.com/watch?v=92O5yaiGmqE",
-     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
-    ],
-    "fetched_at": "2026-12-22T14:49:26Z"
-   },
-   "market": {
-    "release_id": 7102377,
-    "taken_at": "2026-12-22T14:49:26Z",
-    "want": 5164,
-    "have": 3405,
-    "num_for_sale": 13,
-    "lowest_price": 80.0,
-    "currency": "GBP",
-    "yt_views": 3709337
-   },
-   "trend": {
-    "want_delta": 7,
-    "days": 7
-   },
-   "gem_score": 0.763,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Fatima Yamaha",
-   "title": "What\u2019s a Girl to Do (Flowidus remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "51:18",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 7102377,
-    "master_id": 941521,
-    "title": "What's A Girl To Do?",
-    "artists": "Fatima Yamaha",
-    "year": 2015,
-    "country": "Netherlands",
-    "labels": "Dekmantel",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
-    "styles": "House, Electro, Ambient",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
-     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
-     "https://www.youtube.com/watch?v=92O5yaiGmqE",
-     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
-    ],
-    "fetched_at": "2026-12-22T14:49:26Z"
-   },
-   "market": {
-    "release_id": 7102377,
-    "taken_at": "2026-12-22T14:49:26Z",
-    "want": 5164,
-    "have": 3405,
-    "num_for_sale": 13,
-    "lowest_price": 80.0,
-    "currency": "GBP",
-    "yt_views": 3709337
-   },
-   "trend": {
-    "want_delta": 7,
-    "days": 7
-   },
-   "gem_score": 0.763,
    "tier": "pricey"
   },
   {
@@ -3368,6 +3258,116 @@
     "days": 8
    },
    "gem_score": 0.329,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Fatima Yamaha",
+   "title": "What's A Girl To Do (ID Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "51:17",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 7102377,
+    "master_id": 941521,
+    "title": "What's A Girl To Do?",
+    "artists": "Fatima Yamaha",
+    "year": 2015,
+    "country": "Netherlands",
+    "labels": "Dekmantel",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
+    "styles": "House, Electro, Ambient",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
+     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
+     "https://www.youtube.com/watch?v=92O5yaiGmqE",
+     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
+    ],
+    "fetched_at": "2026-12-22T14:49:26Z"
+   },
+   "market": {
+    "release_id": 7102377,
+    "taken_at": "2026-12-24T14:40:49Z",
+    "want": 5166,
+    "have": 3406,
+    "num_for_sale": 12,
+    "lowest_price": 85.85,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 9,
+    "days": 9
+   },
+   "gem_score": 0.32,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Fatima Yamaha",
+   "title": "What\u2019s a Girl to Do (Flowidus remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "51:18",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 7102377,
+    "master_id": 941521,
+    "title": "What's A Girl To Do?",
+    "artists": "Fatima Yamaha",
+    "year": 2015,
+    "country": "Netherlands",
+    "labels": "Dekmantel",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP Remastered",
+    "styles": "House, Electro, Ambient",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/5igC2OKOYfF5Av5HItxpjY2GzoRXLwOW_TjH-frggSw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcxMDIz/NzctMTYxNDM1NTE0/My0yNjQ4LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=Y5vLH5YVZLw",
+     "https://www.youtube.com/watch?v=KY-Mcc0P6do",
+     "https://www.youtube.com/watch?v=92O5yaiGmqE",
+     "https://www.youtube.com/watch?v=g0BsBboR5sQ"
+    ],
+    "fetched_at": "2026-12-22T14:49:26Z"
+   },
+   "market": {
+    "release_id": 7102377,
+    "taken_at": "2026-12-24T14:40:49Z",
+    "want": 5166,
+    "have": 3406,
+    "num_for_sale": 12,
+    "lowest_price": 85.85,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 9,
+    "days": 9
+   },
+   "gem_score": 0.32,
    "tier": "pricey"
   },
   {
@@ -8045,6 +8045,48 @@
      "source_url": "https://www.youtube.com/watch?v=Iu02OE5arvk",
      "position": "19:00",
      "confidence": 0.65
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "Loving the lack of mobile phones",
+   "title": "people are there to rave, not to make 'social media content",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Planetary Assault Systems (Live) | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=kFOZ1H9qqZg",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "tier": "unresolved",
+   "gem_score": 2.109
+  },
+  {
+   "artist": "Sorry this is quite dull",
+   "title": "plenty of mistakes too",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": -1,
+   "match_note": "no Discogs match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Planetary Assault Systems (Live) | Boiler Room: Amsterdam",
+     "source_url": "https://www.youtube.com/watch?v=kFOZ1H9qqZg",
+     "position": null,
+     "confidence": 0.5
     }
    ],
    "tier": "unresolved",
