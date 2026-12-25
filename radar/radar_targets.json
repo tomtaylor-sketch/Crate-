@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:40:49Z",
+ "generated": "2026-12-25T14:35:10Z",
  "currency": "GBP",
  "targets": [
   {
@@ -37,17 +37,17 @@
    },
    "market": {
     "release_id": 2648748,
-    "taken_at": "2026-12-23T14:41:43Z",
+    "taken_at": "2026-12-25T14:33:44Z",
     "want": 2,
     "have": 15,
     "num_for_sale": 2,
-    "lowest_price": 6.04,
+    "lowest_price": 6.08,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.206,
    "tier": "buy"
@@ -98,7 +98,7 @@
    },
    "market": {
     "release_id": 16060788,
-    "taken_at": "2026-12-23T14:42:14Z",
+    "taken_at": "2026-12-25T14:34:14Z",
     "want": 10,
     "have": 6,
     "num_for_sale": 2,
@@ -108,7 +108,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 1.117,
    "tier": "buy"
@@ -150,7 +150,7 @@
    },
    "market": {
     "release_id": 143327,
-    "taken_at": "2026-12-23T14:41:14Z",
+    "taken_at": "2026-12-25T14:33:17Z",
     "want": 15,
     "have": 23,
     "num_for_sale": 12,
@@ -160,7 +160,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.006,
    "tier": "buy"
@@ -209,17 +209,17 @@
    },
    "market": {
     "release_id": 1026494,
-    "taken_at": "2026-12-23T14:41:33Z",
+    "taken_at": "2026-12-25T14:33:34Z",
     "want": 44,
     "have": 164,
-    "num_for_sale": 21,
+    "num_for_sale": 18,
     "lowest_price": 2.99,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 0,
-    "days": 5
+    "days": 7
    },
    "gem_score": 0.942,
    "tier": "buy"
@@ -266,9 +266,9 @@
    },
    "market": {
     "release_id": 1147508,
-    "taken_at": "2026-12-23T14:41:34Z",
+    "taken_at": "2026-12-25T14:33:36Z",
     "want": 48,
-    "have": 511,
+    "have": 510,
     "num_for_sale": 52,
     "lowest_price": 0.93,
     "currency": "GBP",
@@ -276,7 +276,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 108
+    "days": 110
    },
    "gem_score": 0.854,
    "tier": "buy"
@@ -337,7 +337,7 @@
    },
    "market": {
     "release_id": 200097,
-    "taken_at": "2026-12-23T14:41:19Z",
+    "taken_at": "2026-12-25T14:33:21Z",
     "want": 155,
     "have": 295,
     "num_for_sale": 12,
@@ -347,7 +347,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.784,
    "tier": "buy"
@@ -390,19 +390,129 @@
    },
    "market": {
     "release_id": 105706,
-    "taken_at": "2026-12-23T14:41:10Z",
+    "taken_at": "2026-12-25T14:33:13Z",
     "want": 124,
     "have": 240,
     "num_for_sale": 11,
-    "lowest_price": 6.37,
+    "lowest_price": 6.41,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 2,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.716,
+   "tier": "buy"
+  },
+  {
+   "artist": "DJ Ali",
+   "title": "Cocktail (feat. Clair Bay)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 17764483,
+    "master_id": 0,
+    "title": "Hard Dance",
+    "artists": "DJ Ali (10)",
+    "year": 2021,
+    "country": "Germany",
+    "labels": "falling apart",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
+    "styles": "Techno, Trance, Hard Trance",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=KV4iULqxCAM",
+     "https://www.youtube.com/watch?v=RGK31_loW3U",
+     "https://www.youtube.com/watch?v=NILBHTxr8B4",
+     "https://www.youtube.com/watch?v=8so-U-kp9-U"
+    ],
+    "fetched_at": "2026-10-16T12:10:38Z"
+   },
+   "market": {
+    "release_id": 17764483,
+    "taken_at": "2026-12-25T14:34:17Z",
+    "want": 132,
+    "have": 211,
+    "num_for_sale": 10,
+    "lowest_price": 10.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 6,
+    "days": 70
+   },
+   "gem_score": 0.698,
+   "tier": "buy"
+  },
+  {
+   "artist": "Dj Ali",
+   "title": "Cocktail",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "track match",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 17764483,
+    "master_id": 0,
+    "title": "Hard Dance",
+    "artists": "DJ Ali (10)",
+    "year": 2021,
+    "country": "Germany",
+    "labels": "falling apart",
+    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
+    "styles": "Techno, Trance, Hard Trance",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=KV4iULqxCAM",
+     "https://www.youtube.com/watch?v=RGK31_loW3U",
+     "https://www.youtube.com/watch?v=NILBHTxr8B4",
+     "https://www.youtube.com/watch?v=8so-U-kp9-U"
+    ],
+    "fetched_at": "2026-10-16T12:10:38Z"
+   },
+   "market": {
+    "release_id": 17764483,
+    "taken_at": "2026-12-25T14:34:17Z",
+    "want": 132,
+    "have": 211,
+    "num_for_sale": 10,
+    "lowest_price": 10.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 6,
+    "days": 70
+   },
+   "gem_score": 0.698,
    "tier": "buy"
   },
   {
@@ -456,7 +566,7 @@
    },
    "market": {
     "release_id": 98481,
-    "taken_at": "2026-12-23T14:41:09Z",
+    "taken_at": "2026-12-25T14:33:12Z",
     "want": 346,
     "have": 504,
     "num_for_sale": 12,
@@ -466,7 +576,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.693,
    "tier": "buy"
@@ -517,7 +627,7 @@
    },
    "market": {
     "release_id": 3559424,
-    "taken_at": "2026-12-23T14:41:45Z",
+    "taken_at": "2026-12-25T14:33:47Z",
     "want": 14,
     "have": 27,
     "num_for_sale": 15,
@@ -527,119 +637,9 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.683,
-   "tier": "buy"
-  },
-  {
-   "artist": "DJ Ali",
-   "title": "Cocktail (feat. Clair Bay)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 17764483,
-    "master_id": 0,
-    "title": "Hard Dance",
-    "artists": "DJ Ali (10)",
-    "year": 2021,
-    "country": "Germany",
-    "labels": "falling apart",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
-    "styles": "Techno, Trance, Hard Trance",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=KV4iULqxCAM",
-     "https://www.youtube.com/watch?v=RGK31_loW3U",
-     "https://www.youtube.com/watch?v=NILBHTxr8B4",
-     "https://www.youtube.com/watch?v=8so-U-kp9-U"
-    ],
-    "fetched_at": "2026-10-16T12:10:38Z"
-   },
-   "market": {
-    "release_id": 17764483,
-    "taken_at": "2026-12-23T14:42:18Z",
-    "want": 131,
-    "have": 211,
-    "num_for_sale": 10,
-    "lowest_price": 10.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 5,
-    "days": 68
-   },
-   "gem_score": 0.672,
-   "tier": "buy"
-  },
-  {
-   "artist": "Dj Ali",
-   "title": "Cocktail",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.65,
-   "resolved": 1,
-   "match_note": "track match",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.65
-    }
-   ],
-   "release": {
-    "release_id": 17764483,
-    "master_id": 0,
-    "title": "Hard Dance",
-    "artists": "DJ Ali (10)",
-    "year": 2021,
-    "country": "Germany",
-    "labels": "falling apart",
-    "formats": "Vinyl 12\" 33 \u2153 RPM EP",
-    "styles": "Techno, Trance, Hard Trance",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/ETGyQ_O0qgISX1VPVFg-sTnvjhyXIeJ_i0oKceYHjwA/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3NzY0/NDgzLTE2NDg5NDIy/MDktNjkxMC5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=KV4iULqxCAM",
-     "https://www.youtube.com/watch?v=RGK31_loW3U",
-     "https://www.youtube.com/watch?v=NILBHTxr8B4",
-     "https://www.youtube.com/watch?v=8so-U-kp9-U"
-    ],
-    "fetched_at": "2026-10-16T12:10:38Z"
-   },
-   "market": {
-    "release_id": 17764483,
-    "taken_at": "2026-12-23T14:42:18Z",
-    "want": 131,
-    "have": 211,
-    "num_for_sale": 10,
-    "lowest_price": 10.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 5,
-    "days": 68
-   },
-   "gem_score": 0.672,
    "tier": "buy"
   },
   {
@@ -677,7 +677,7 @@
    },
    "market": {
     "release_id": 9741465,
-    "taken_at": "2026-12-23T14:41:55Z",
+    "taken_at": "2026-12-25T14:33:56Z",
     "want": 8,
     "have": 64,
     "num_for_sale": 12,
@@ -687,7 +687,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 108
+    "days": 110
    },
    "gem_score": 0.66,
    "tier": "buy"
@@ -731,7 +731,7 @@
    },
    "market": {
     "release_id": 226979,
-    "taken_at": "2026-12-23T14:41:21Z",
+    "taken_at": "2026-12-25T14:33:24Z",
     "want": 118,
     "have": 359,
     "num_for_sale": 6,
@@ -741,7 +741,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.657,
    "tier": "buy"
@@ -781,7 +781,7 @@
    },
    "market": {
     "release_id": 835523,
-    "taken_at": "2026-12-23T14:41:32Z",
+    "taken_at": "2026-12-25T14:33:33Z",
     "want": 49,
     "have": 233,
     "num_for_sale": 10,
@@ -791,7 +791,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 101
+    "days": 103
    },
    "gem_score": 0.644,
    "tier": "buy"
@@ -844,19 +844,19 @@
    },
    "market": {
     "release_id": 262856,
-    "taken_at": "2026-12-23T14:41:25Z",
-    "want": 240,
-    "have": 493,
+    "taken_at": "2026-12-25T14:33:27Z",
+    "want": 239,
+    "have": 494,
     "num_for_sale": 14,
     "lowest_price": 2.98,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 2,
-    "days": 5
+    "want_delta": 1,
+    "days": 7
    },
-   "gem_score": 0.644,
+   "gem_score": 0.615,
    "tier": "buy"
   },
   {
@@ -898,17 +898,17 @@
    },
    "market": {
     "release_id": 15353,
-    "taken_at": "2026-12-23T14:41:04Z",
-    "want": 1049,
+    "taken_at": "2026-12-25T14:33:07Z",
+    "want": 1050,
     "have": 1020,
-    "num_for_sale": 22,
+    "num_for_sale": 23,
     "lowest_price": 14.95,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 10,
-    "days": 68
+    "want_delta": 11,
+    "days": 70
    },
    "gem_score": 0.596,
    "tier": "buy"
@@ -951,7 +951,7 @@
    },
    "market": {
     "release_id": 166858,
-    "taken_at": "2026-12-23T14:41:16Z",
+    "taken_at": "2026-12-25T14:33:19Z",
     "want": 64,
     "have": 189,
     "num_for_sale": 4,
@@ -961,7 +961,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.538,
    "tier": "buy"
@@ -1001,7 +1001,7 @@
    },
    "market": {
     "release_id": 3919680,
-    "taken_at": "2026-12-23T14:41:48Z",
+    "taken_at": "2026-12-25T14:33:49Z",
     "want": 18,
     "have": 78,
     "num_for_sale": 4,
@@ -1011,7 +1011,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.535,
    "tier": "buy"
@@ -1053,7 +1053,7 @@
    },
    "market": {
     "release_id": 23273822,
-    "taken_at": "2026-12-23T14:42:26Z",
+    "taken_at": "2026-12-25T14:34:24Z",
     "want": 31,
     "have": 114,
     "num_for_sale": 4,
@@ -1063,7 +1063,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.496,
    "tier": "buy"
@@ -1105,7 +1105,7 @@
    },
    "market": {
     "release_id": 44476,
-    "taken_at": "2026-12-23T14:41:06Z",
+    "taken_at": "2026-12-25T14:33:10Z",
     "want": 105,
     "have": 190,
     "num_for_sale": 4,
@@ -1115,7 +1115,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.492,
    "tier": "buy"
@@ -1157,7 +1157,7 @@
    },
    "market": {
     "release_id": 44476,
-    "taken_at": "2026-12-23T14:41:06Z",
+    "taken_at": "2026-12-25T14:33:10Z",
     "want": 105,
     "have": 190,
     "num_for_sale": 4,
@@ -1167,7 +1167,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.492,
    "tier": "buy"
@@ -1210,9 +1210,9 @@
    },
    "market": {
     "release_id": 5562936,
-    "taken_at": "2026-12-23T14:41:50Z",
+    "taken_at": "2026-12-25T14:33:51Z",
     "want": 22,
-    "have": 162,
+    "have": 163,
     "num_for_sale": 16,
     "lowest_price": 1.86,
     "currency": "GBP",
@@ -1220,7 +1220,7 @@
    },
    "trend": {
     "want_delta": -1,
-    "days": 108
+    "days": 110
    },
    "gem_score": 0.484,
    "tier": "buy"
@@ -1263,7 +1263,7 @@
    },
    "market": {
     "release_id": 250375,
-    "taken_at": "2026-12-23T14:41:24Z",
+    "taken_at": "2026-12-25T14:33:26Z",
     "want": 68,
     "have": 81,
     "num_for_sale": 4,
@@ -1273,7 +1273,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.484,
    "tier": "buy"
@@ -1316,7 +1316,7 @@
    },
    "market": {
     "release_id": 229361,
-    "taken_at": "2026-12-23T14:41:23Z",
+    "taken_at": "2026-12-25T14:33:25Z",
     "want": 184,
     "have": 700,
     "num_for_sale": 13,
@@ -1326,7 +1326,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.407,
    "tier": "buy"
@@ -1380,17 +1380,17 @@
    },
    "market": {
     "release_id": 554928,
-    "taken_at": "2026-12-23T14:41:29Z",
+    "taken_at": "2026-12-25T14:33:31Z",
     "want": 802,
     "have": 2203,
-    "num_for_sale": 52,
+    "num_for_sale": 54,
     "lowest_price": 4.63,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.329,
    "tier": "buy"
@@ -1430,7 +1430,7 @@
    },
    "market": {
     "release_id": 39003113,
-    "taken_at": "2026-12-23T14:43:12Z",
+    "taken_at": "2026-12-25T14:35:09Z",
     "want": 8,
     "have": 22,
     "num_for_sale": 7,
@@ -1440,7 +1440,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 6
+    "days": 8
    },
    "gem_score": 1.088,
    "tier": "pricey"
@@ -1489,19 +1489,19 @@
    },
    "market": {
     "release_id": 35301913,
-    "taken_at": "2026-12-23T14:42:45Z",
-    "want": 62,
+    "taken_at": "2026-12-25T14:34:44Z",
+    "want": 63,
     "have": 101,
-    "num_for_sale": 6,
+    "num_for_sale": 4,
     "lowest_price": 17.88,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 9,
-    "days": 68
+    "want_delta": 10,
+    "days": 70
    },
-   "gem_score": 0.892,
+   "gem_score": 0.92,
    "tier": "pricey"
   },
   {
@@ -1539,7 +1539,7 @@
    },
    "market": {
     "release_id": 33602817,
-    "taken_at": "2026-12-23T14:42:42Z",
+    "taken_at": "2026-12-25T14:34:41Z",
     "want": 80,
     "have": 67,
     "num_for_sale": 4,
@@ -1549,7 +1549,7 @@
    },
    "trend": {
     "want_delta": 9,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.85,
    "tier": "pricey"
@@ -1599,7 +1599,7 @@
    },
    "market": {
     "release_id": 25713682,
-    "taken_at": "2026-12-23T14:42:29Z",
+    "taken_at": "2026-12-25T14:34:28Z",
     "want": 47,
     "have": 69,
     "num_for_sale": 6,
@@ -1609,7 +1609,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 108
+    "days": 110
    },
    "gem_score": 0.714,
    "tier": "pricey"
@@ -1653,17 +1653,17 @@
    },
    "market": {
     "release_id": 37544913,
-    "taken_at": "2026-12-23T14:43:04Z",
+    "taken_at": "2026-12-25T14:35:02Z",
     "want": 71,
-    "have": 156,
-    "num_for_sale": 45,
+    "have": 157,
+    "num_for_sale": 50,
     "lowest_price": 24.99,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 3,
-    "days": 5
+    "days": 7
    },
    "gem_score": 0.689,
    "tier": "pricey"
@@ -1707,19 +1707,72 @@
    },
    "market": {
     "release_id": 35915272,
-    "taken_at": "2026-12-23T14:42:52Z",
-    "want": 399,
-    "have": 1939,
-    "num_for_sale": 41,
+    "taken_at": "2026-12-25T14:34:50Z",
+    "want": 401,
+    "have": 1952,
+    "num_for_sale": 40,
     "lowest_price": 29.0,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 58,
-    "days": 68
+    "want_delta": 60,
+    "days": 70
    },
-   "gem_score": 0.679,
+   "gem_score": 0.678,
+   "tier": "pricey"
+  },
+  {
+   "artist": "09 DJ Niel",
+   "title": "Under My Skin",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 350498,
+    "master_id": 260547,
+    "title": "Under My Skin",
+    "artists": "DJ Niel",
+    "year": 2005,
+    "country": "Netherlands",
+    "labels": "Zero Tolerance",
+    "formats": "Vinyl 12\" 45 RPM 33 \u2153 RPM",
+    "styles": "Hardcore, Gabber",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/reu5sx7QleBdRH1wEDOBGld0rhZM_UEdOTD8YwsCHt4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDQ5/OC0xMTI5MjgxODMw/LmpwZWc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=qAbQMM3oRZ0",
+     "https://www.youtube.com/watch?v=qAbQMM3oRZ0"
+    ],
+    "fetched_at": "2026-10-16T12:09:30Z"
+   },
+   "market": {
+    "release_id": 350498,
+    "taken_at": "2026-12-25T14:33:28Z",
+    "want": 117,
+    "have": 452,
+    "num_for_sale": 5,
+    "lowest_price": 20.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 9,
+    "days": 70
+   },
+   "gem_score": 0.636,
    "tier": "pricey"
   },
   {
@@ -1757,8 +1810,8 @@
    },
    "market": {
     "release_id": 653251,
-    "taken_at": "2026-12-23T14:41:30Z",
-    "want": 211,
+    "taken_at": "2026-12-25T14:33:32Z",
+    "want": 210,
     "have": 131,
     "num_for_sale": 1,
     "lowest_price": 50.0,
@@ -1766,10 +1819,67 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 2,
-    "days": 68
+    "want_delta": 1,
+    "days": 70
    },
-   "gem_score": 0.657,
+   "gem_score": 0.628,
+   "tier": "pricey"
+  },
+  {
+   "artist": "The Chemical Brothers",
+   "title": "Block Rockin' Beats (Tantrum Desire Remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "46:53",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 9135,
+    "master_id": 25138,
+    "title": "Block Rockin' Beats",
+    "artists": "The Chemical Brothers",
+    "year": 1997,
+    "country": "US",
+    "labels": "Astralwerks",
+    "formats": "Vinyl 12\" 33 \u2153 RPM Single",
+    "styles": "Breakbeat, Techno, Noise, Big Beat",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/zLqLwlFTDicZSA4E0lUdvZJgZ3vzT2dYzosKiNXuZHU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzUt/MTExMzkwOTkzNy5q/cGc.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=iTxOKsyZ0Lw",
+     "https://www.youtube.com/watch?v=_9Z0RE-ZMv0",
+     "https://www.youtube.com/watch?v=116bZ6tyweo",
+     "https://www.youtube.com/watch?v=IC_Sr9lNL5w",
+     "https://www.youtube.com/watch?v=MaU5qkQJ1e4",
+     "https://www.youtube.com/watch?v=RTyqEzWUavU"
+    ],
+    "fetched_at": "2026-12-15T03:17:42Z"
+   },
+   "market": {
+    "release_id": 9135,
+    "taken_at": "2026-12-25T14:33:06Z",
+    "want": 616,
+    "have": 1332,
+    "num_for_sale": 16,
+    "lowest_price": 15.81,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 4,
+    "days": 10
+   },
+   "gem_score": 0.614,
    "tier": "pricey"
   },
   {
@@ -1816,7 +1926,7 @@
    },
    "market": {
     "release_id": 38625342,
-    "taken_at": "2026-12-23T14:43:09Z",
+    "taken_at": "2026-12-25T14:35:07Z",
     "want": 9,
     "have": 27,
     "num_for_sale": 1,
@@ -1826,7 +1936,7 @@
    },
    "trend": {
     "want_delta": -1,
-    "days": 5
+    "days": 7
    },
    "gem_score": 0.607,
    "tier": "pricey"
@@ -1871,72 +1981,19 @@
    },
    "market": {
     "release_id": 1809852,
-    "taken_at": "2026-12-23T14:41:38Z",
+    "taken_at": "2026-12-25T14:33:40Z",
     "want": 24,
     "have": 16,
-    "num_for_sale": 3,
+    "num_for_sale": 2,
     "lowest_price": 24.95,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.6,
-   "tier": "pricey"
-  },
-  {
-   "artist": "09 DJ Niel",
-   "title": "Under My Skin",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 350498,
-    "master_id": 260547,
-    "title": "Under My Skin",
-    "artists": "DJ Niel",
-    "year": 2005,
-    "country": "Netherlands",
-    "labels": "Zero Tolerance",
-    "formats": "Vinyl 12\" 45 RPM 33 \u2153 RPM",
-    "styles": "Hardcore, Gabber",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/reu5sx7QleBdRH1wEDOBGld0rhZM_UEdOTD8YwsCHt4/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1MDQ5/OC0xMTI5MjgxODMw/LmpwZWc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=qAbQMM3oRZ0",
-     "https://www.youtube.com/watch?v=qAbQMM3oRZ0"
-    ],
-    "fetched_at": "2026-10-16T12:09:30Z"
-   },
-   "market": {
-    "release_id": 350498,
-    "taken_at": "2026-12-23T14:41:26Z",
-    "want": 115,
-    "have": 452,
-    "num_for_sale": 5,
-    "lowest_price": 20.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 7,
-    "days": 68
-   },
-   "gem_score": 0.594,
    "tier": "pricey"
   },
   {
@@ -2009,7 +2066,7 @@
    },
    "market": {
     "release_id": 2210001,
-    "taken_at": "2026-12-23T14:41:39Z",
+    "taken_at": "2026-12-25T14:33:41Z",
     "want": 804,
     "have": 101,
     "num_for_sale": 3,
@@ -2019,66 +2076,9 @@
    },
    "trend": {
     "want_delta": 3,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.568,
-   "tier": "pricey"
-  },
-  {
-   "artist": "The Chemical Brothers",
-   "title": "Block Rockin' Beats (Tantrum Desire Remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "46:53",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 9135,
-    "master_id": 25138,
-    "title": "Block Rockin' Beats",
-    "artists": "The Chemical Brothers",
-    "year": 1997,
-    "country": "US",
-    "labels": "Astralwerks",
-    "formats": "Vinyl 12\" 33 \u2153 RPM Single",
-    "styles": "Breakbeat, Techno, Noise, Big Beat",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/zLqLwlFTDicZSA4E0lUdvZJgZ3vzT2dYzosKiNXuZHU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTkxMzUt/MTExMzkwOTkzNy5q/cGc.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=iTxOKsyZ0Lw",
-     "https://www.youtube.com/watch?v=_9Z0RE-ZMv0",
-     "https://www.youtube.com/watch?v=116bZ6tyweo",
-     "https://www.youtube.com/watch?v=IC_Sr9lNL5w",
-     "https://www.youtube.com/watch?v=MaU5qkQJ1e4",
-     "https://www.youtube.com/watch?v=RTyqEzWUavU"
-    ],
-    "fetched_at": "2026-12-15T03:17:42Z"
-   },
-   "market": {
-    "release_id": 9135,
-    "taken_at": "2026-12-23T14:41:02Z",
-    "want": 614,
-    "have": 1331,
-    "num_for_sale": 16,
-    "lowest_price": 15.81,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 2,
-    "days": 8
-   },
-   "gem_score": 0.563,
    "tier": "pricey"
   },
   {
@@ -2120,8 +2120,8 @@
    },
    "market": {
     "release_id": 122837,
-    "taken_at": "2026-12-23T14:41:13Z",
-    "want": 388,
+    "taken_at": "2026-12-25T14:33:15Z",
+    "want": 389,
     "have": 700,
     "num_for_sale": 7,
     "lowest_price": 17.5,
@@ -2129,10 +2129,63 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 12,
-    "days": 68
+    "want_delta": 13,
+    "days": 70
    },
    "gem_score": 0.545,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Underworld",
+   "title": "Born slippy is the original",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.65,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "27:00",
+     "confidence": 0.65
+    }
+   ],
+   "release": {
+    "release_id": 203979,
+    "master_id": 47234,
+    "title": "1992-2002",
+    "artists": "Underworld",
+    "year": 2003,
+    "country": "UK",
+    "labels": "JBO, Junior Boy's Own, V2",
+    "formats": "Box Set Compilation, Vinyl LP",
+    "styles": "Progressive House, House, Techno",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/zuaSqL0LhN8SexW_V01N7dcJB-2-K7j5ERW-6R6drUw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk3/OS0wMDEuanBn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=sHK9usHwxSs",
+     "https://www.youtube.com/watch?v=c3LYTVAulp8"
+    ],
+    "fetched_at": "2026-12-15T03:18:54Z"
+   },
+   "market": {
+    "release_id": 203979,
+    "taken_at": "2026-12-25T14:33:23Z",
+    "want": 1131,
+    "have": 1029,
+    "num_for_sale": 7,
+    "lowest_price": 149.99,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 3,
+    "days": 10
+   },
+   "gem_score": 0.544,
    "tier": "pricey"
   },
   {
@@ -2175,70 +2228,17 @@
    },
    "market": {
     "release_id": 36028819,
-    "taken_at": "2026-12-23T14:42:55Z",
-    "want": 547,
-    "have": 376,
+    "taken_at": "2026-12-25T14:34:53Z",
+    "want": 546,
+    "have": 377,
     "num_for_sale": 23,
     "lowest_price": 18.21,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 5,
-    "days": 5
-   },
-   "gem_score": 0.541,
-   "tier": "pricey"
-  },
-  {
-   "artist": "Underworld",
-   "title": "Born slippy is the original",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.65,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "27:00",
-     "confidence": 0.65
-    }
-   ],
-   "release": {
-    "release_id": 203979,
-    "master_id": 47234,
-    "title": "1992-2002",
-    "artists": "Underworld",
-    "year": 2003,
-    "country": "UK",
-    "labels": "JBO, Junior Boy's Own, V2",
-    "formats": "Box Set Compilation, Vinyl LP",
-    "styles": "Progressive House, House, Techno",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/zuaSqL0LhN8SexW_V01N7dcJB-2-K7j5ERW-6R6drUw/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIwMzk3/OS0wMDEuanBn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=sHK9usHwxSs",
-     "https://www.youtube.com/watch?v=c3LYTVAulp8"
-    ],
-    "fetched_at": "2026-12-15T03:18:54Z"
-   },
-   "market": {
-    "release_id": 203979,
-    "taken_at": "2026-12-23T14:41:20Z",
-    "want": 1130,
-    "have": 1028,
-    "num_for_sale": 7,
-    "lowest_price": 149.99,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 2,
-    "days": 8
+    "want_delta": 4,
+    "days": 7
    },
    "gem_score": 0.52,
    "tier": "pricey"
@@ -2283,7 +2283,7 @@
    },
    "market": {
     "release_id": 376202,
-    "taken_at": "2026-12-23T14:41:28Z",
+    "taken_at": "2026-12-25T14:33:30Z",
     "want": 249,
     "have": 408,
     "num_for_sale": 9,
@@ -2293,7 +2293,7 @@
    },
    "trend": {
     "want_delta": 6,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.505,
    "tier": "pricey"
@@ -2338,7 +2338,7 @@
    },
    "market": {
     "release_id": 376202,
-    "taken_at": "2026-12-23T14:41:28Z",
+    "taken_at": "2026-12-25T14:33:30Z",
     "want": 249,
     "have": 408,
     "num_for_sale": 9,
@@ -2348,7 +2348,7 @@
    },
    "trend": {
     "want_delta": 6,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.505,
    "tier": "pricey"
@@ -2391,7 +2391,7 @@
    },
    "market": {
     "release_id": 12677359,
-    "taken_at": "2026-12-23T14:42:04Z",
+    "taken_at": "2026-12-25T14:34:04Z",
     "want": 71,
     "have": 15,
     "num_for_sale": 3,
@@ -2401,7 +2401,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.504,
    "tier": "pricey"
@@ -2441,7 +2441,7 @@
    },
    "market": {
     "release_id": 12382635,
-    "taken_at": "2026-12-23T14:42:02Z",
+    "taken_at": "2026-12-25T14:34:02Z",
     "want": 24,
     "have": 18,
     "num_for_sale": 1,
@@ -2451,7 +2451,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.5,
    "tier": "pricey"
@@ -2494,8 +2494,8 @@
    },
    "market": {
     "release_id": 12749503,
-    "taken_at": "2026-12-23T14:42:05Z",
-    "want": 225,
+    "taken_at": "2026-12-25T14:34:06Z",
+    "want": 226,
     "have": 248,
     "num_for_sale": 1,
     "lowest_price": 26.0,
@@ -2503,10 +2503,10 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 10,
-    "days": 68
+    "want_delta": 11,
+    "days": 70
    },
-   "gem_score": 0.493,
+   "gem_score": 0.492,
    "tier": "pricey"
   },
   {
@@ -2549,19 +2549,76 @@
    },
    "market": {
     "release_id": 1396749,
-    "taken_at": "2026-12-23T14:41:37Z",
-    "want": 892,
-    "have": 906,
-    "num_for_sale": 6,
+    "taken_at": "2026-12-25T14:33:38Z",
+    "want": 890,
+    "have": 907,
+    "num_for_sale": 7,
     "lowest_price": 65.0,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 15,
-    "days": 68
+    "want_delta": 13,
+    "days": 70
    },
    "gem_score": 0.487,
+   "tier": "pricey"
+  },
+  {
+   "artist": "13 E-Man",
+   "title": "Bass Machine (Acardipane Remix)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 24382,
+    "master_id": 499351,
+    "title": "Bass Machine",
+    "artists": "E-Man (2)",
+    "year": 1999,
+    "country": "Germany",
+    "labels": "Acardipane Records",
+    "formats": "Vinyl 12\" 45 RPM Special Cut",
+    "styles": "Hardcore, Gabber, Doomcore",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/M0wfOIQPUWo0GyeKNomIWVVL8dQFpGBH2C8EVqUAxXU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzgy/LTE1NDM4NTM3NDct/MTE2NS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=nyZOqufUKFk",
+     "https://www.youtube.com/watch?v=85OG8HGRuHc",
+     "https://www.youtube.com/watch?v=0_T6RXM0r3I",
+     "https://www.youtube.com/watch?v=nyZOqufUKFk",
+     "https://www.youtube.com/watch?v=85OG8HGRuHc",
+     "https://www.youtube.com/watch?v=0_T6RXM0r3I"
+    ],
+    "fetched_at": "2026-10-16T12:09:46Z"
+   },
+   "market": {
+    "release_id": 24382,
+    "taken_at": "2026-12-25T14:33:08Z",
+    "want": 746,
+    "have": 844,
+    "num_for_sale": 5,
+    "lowest_price": 65.0,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 8,
+    "days": 70
+   },
+   "gem_score": 0.465,
    "tier": "pricey"
   },
   {
@@ -2601,7 +2658,7 @@
    },
    "market": {
     "release_id": 1196026,
-    "taken_at": "2026-12-23T14:41:35Z",
+    "taken_at": "2026-12-25T14:33:37Z",
     "want": 92,
     "have": 117,
     "num_for_sale": 10,
@@ -2611,7 +2668,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 108
+    "days": 110
    },
    "gem_score": 0.457,
    "tier": "pricey"
@@ -2674,7 +2731,7 @@
    },
    "market": {
     "release_id": 165850,
-    "taken_at": "2026-12-23T14:41:15Z",
+    "taken_at": "2026-12-25T14:33:18Z",
     "want": 1088,
     "have": 431,
     "num_for_sale": 8,
@@ -2684,121 +2741,9 @@
    },
    "trend": {
     "want_delta": -1,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.451,
-   "tier": "pricey"
-  },
-  {
-   "artist": "13 E-Man",
-   "title": "Bass Machine (Acardipane Remix)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 24382,
-    "master_id": 499351,
-    "title": "Bass Machine",
-    "artists": "E-Man (2)",
-    "year": 1999,
-    "country": "Germany",
-    "labels": "Acardipane Records",
-    "formats": "Vinyl 12\" 45 RPM Special Cut",
-    "styles": "Hardcore, Gabber, Doomcore",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/M0wfOIQPUWo0GyeKNomIWVVL8dQFpGBH2C8EVqUAxXU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0Mzgy/LTE1NDM4NTM3NDct/MTE2NS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=nyZOqufUKFk",
-     "https://www.youtube.com/watch?v=85OG8HGRuHc",
-     "https://www.youtube.com/watch?v=0_T6RXM0r3I",
-     "https://www.youtube.com/watch?v=nyZOqufUKFk",
-     "https://www.youtube.com/watch?v=85OG8HGRuHc",
-     "https://www.youtube.com/watch?v=0_T6RXM0r3I"
-    ],
-    "fetched_at": "2026-10-16T12:09:46Z"
-   },
-   "market": {
-    "release_id": 24382,
-    "taken_at": "2026-12-23T14:41:05Z",
-    "want": 745,
-    "have": 843,
-    "num_for_sale": 5,
-    "lowest_price": 65.0,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 7,
-    "days": 68
-   },
-   "gem_score": 0.449,
-   "tier": "pricey"
-  },
-  {
-   "artist": "12 Darrien Kelly & The Unknown MC",
-   "title": "The People Want More",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.5,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
-     "position": null,
-     "confidence": 0.5
-    }
-   ],
-   "release": {
-    "release_id": 114985,
-    "master_id": 2458,
-    "title": "The People Want More",
-    "artists": "Darrien Kelly, The Unknown MC (2)",
-    "year": 1998,
-    "country": "Netherlands",
-    "labels": "Hollow Point",
-    "formats": "Vinyl 12\"",
-    "styles": "Hardcore",
-    "genres": "Electronic",
-    "thumb": "https://i.discogs.com/RAE_kHKFLIuElcjEi4jFR9odn-yPdw0HKSdbDNp7NGU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDk4/NS0xNjc2NzM0Mjk2/LTM0ODEuanBlZw.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=DoIxu25-4Qw",
-     "https://www.youtube.com/watch?v=1pHwVMKAn90",
-     "https://www.youtube.com/watch?v=QEtkZixDz0A",
-     "https://www.youtube.com/watch?v=2ztcX5x961M"
-    ],
-    "fetched_at": "2026-10-16T12:09:42Z"
-   },
-   "market": {
-    "release_id": 114985,
-    "taken_at": "2026-12-23T14:41:11Z",
-    "want": 345,
-    "have": 626,
-    "num_for_sale": 7,
-    "lowest_price": 49.95,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 3,
-    "days": 68
-   },
-   "gem_score": 0.425,
    "tier": "pricey"
   },
   {
@@ -2851,17 +2796,17 @@
    },
    "market": {
     "release_id": 35721997,
-    "taken_at": "2026-12-23T14:42:48Z",
+    "taken_at": "2026-12-25T14:34:47Z",
     "want": 115,
-    "have": 373,
-    "num_for_sale": 7,
+    "have": 374,
+    "num_for_sale": 8,
     "lowest_price": 41.66,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 2,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.403,
    "tier": "pricey"
@@ -2903,7 +2848,7 @@
    },
    "market": {
     "release_id": 6512284,
-    "taken_at": "2026-12-23T14:41:53Z",
+    "taken_at": "2026-12-25T14:33:54Z",
     "want": 75,
     "have": 38,
     "num_for_sale": 2,
@@ -2913,7 +2858,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 6
+    "days": 8
    },
    "gem_score": 0.396,
    "tier": "pricey"
@@ -2957,7 +2902,7 @@
    },
    "market": {
     "release_id": 60296,
-    "taken_at": "2026-12-23T14:41:07Z",
+    "taken_at": "2026-12-25T14:33:11Z",
     "want": 242,
     "have": 1056,
     "num_for_sale": 7,
@@ -2967,7 +2912,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.39,
    "tier": "pricey"
@@ -3011,19 +2956,74 @@
    },
    "market": {
     "release_id": 27066726,
-    "taken_at": "2026-12-23T14:42:30Z",
+    "taken_at": "2026-12-25T14:34:29Z",
     "want": 246,
-    "have": 489,
+    "have": 491,
     "num_for_sale": 3,
-    "lowest_price": 69.5,
+    "lowest_price": 69.88,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
     "want_delta": 4,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.389,
+   "tier": "pricey"
+  },
+  {
+   "artist": "12 Darrien Kelly & The Unknown MC",
+   "title": "The People Want More",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.5,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Marc Acardipane | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=mPprMA21M6k",
+     "position": null,
+     "confidence": 0.5
+    }
+   ],
+   "release": {
+    "release_id": 114985,
+    "master_id": 2458,
+    "title": "The People Want More",
+    "artists": "Darrien Kelly, The Unknown MC (2)",
+    "year": 1998,
+    "country": "Netherlands",
+    "labels": "Hollow Point",
+    "formats": "Vinyl 12\"",
+    "styles": "Hardcore",
+    "genres": "Electronic",
+    "thumb": "https://i.discogs.com/RAE_kHKFLIuElcjEi4jFR9odn-yPdw0HKSdbDNp7NGU/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExNDk4/NS0xNjc2NzM0Mjk2/LTM0ODEuanBlZw.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=DoIxu25-4Qw",
+     "https://www.youtube.com/watch?v=1pHwVMKAn90",
+     "https://www.youtube.com/watch?v=QEtkZixDz0A",
+     "https://www.youtube.com/watch?v=2ztcX5x961M"
+    ],
+    "fetched_at": "2026-10-16T12:09:42Z"
+   },
+   "market": {
+    "release_id": 114985,
+    "taken_at": "2026-12-25T14:33:14Z",
+    "want": 343,
+    "have": 627,
+    "num_for_sale": 7,
+    "lowest_price": 49.95,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 1,
+    "days": 70
+   },
+   "gem_score": 0.388,
    "tier": "pricey"
   },
   {
@@ -3074,17 +3074,17 @@
    },
    "market": {
     "release_id": 22460704,
-    "taken_at": "2026-12-23T14:42:24Z",
-    "want": 1976,
+    "taken_at": "2026-12-25T14:34:23Z",
+    "want": 1974,
     "have": 2697,
-    "num_for_sale": 17,
+    "num_for_sale": 16,
     "lowest_price": 59.52,
     "currency": "GBP",
     "yt_views": null
    },
    "trend": {
-    "want_delta": 28,
-    "days": 56
+    "want_delta": 26,
+    "days": 58
    },
    "gem_score": 0.368,
    "tier": "pricey"
@@ -3127,7 +3127,7 @@
    },
    "market": {
     "release_id": 13488299,
-    "taken_at": "2026-12-23T14:42:07Z",
+    "taken_at": "2026-12-25T14:34:07Z",
     "want": 158,
     "have": 194,
     "num_for_sale": 1,
@@ -3137,9 +3137,68 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.348,
+   "tier": "pricey"
+  },
+  {
+   "artist": "Bring Me The Horizon",
+   "title": "Teardrops (Metrik & Grafix Bootleg)",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "matched base title (remix/version may differ)",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
+     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
+     "position": "37:34",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 17204263,
+    "master_id": 1833288,
+    "title": "Post Human: Survival Horror",
+    "artists": "Bring Me The Horizon",
+    "year": 2021,
+    "country": "UK & Europe",
+    "labels": "RCA, Sony Music",
+    "formats": "Vinyl 12\" EP",
+    "styles": "Deathcore, Metalcore, Nu Metal, Industrial, Experimental, Pop Rock",
+    "genres": "Electronic, Rock",
+    "thumb": "https://i.discogs.com/ct2BkQR4B3FWM1Y7Njn3C269kIiqYuX8LR9Q6h2JYcc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjA0/MjYzLTE3MTM2NDE4/MTgtNzQ0MS5qcGVn.jpeg",
+    "videos": [
+     "https://www.youtube.com/watch?v=KU74aPaS5F4",
+     "https://www.youtube.com/watch?v=racmy7Y9P4M",
+     "https://www.youtube.com/watch?v=-fZKiTXLPtA",
+     "https://www.youtube.com/watch?v=L5uV3gmOH9g",
+     "https://www.youtube.com/watch?v=AolstL1_MhE",
+     "https://www.youtube.com/watch?v=fKyXvNkGQKc",
+     "https://www.youtube.com/watch?v=dcGKVnEbi8E",
+     "https://www.youtube.com/watch?v=jN0aELsVQFA"
+    ],
+    "fetched_at": "2026-12-15T03:17:32Z"
+   },
+   "market": {
+    "release_id": 17204263,
+    "taken_at": "2026-12-25T14:34:15Z",
+    "want": 1086,
+    "have": 7763,
+    "num_for_sale": 52,
+    "lowest_price": 19.9,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 6,
+    "days": 10
+   },
+   "gem_score": 0.343,
    "tier": "pricey"
   },
   {
@@ -3195,7 +3254,7 @@
    },
    "market": {
     "release_id": 17697181,
-    "taken_at": "2026-12-23T14:42:16Z",
+    "taken_at": "2026-12-25T14:34:16Z",
     "want": 249,
     "have": 567,
     "num_for_sale": 2,
@@ -3205,7 +3264,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.34,
    "tier": "pricey"
@@ -3245,7 +3304,7 @@
    },
    "market": {
     "release_id": 19111147,
-    "taken_at": "2026-12-23T14:42:19Z",
+    "taken_at": "2026-12-25T14:34:19Z",
     "want": 310,
     "have": 390,
     "num_for_sale": 2,
@@ -3255,7 +3314,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.329,
    "tier": "pricey"
@@ -3371,65 +3430,6 @@
    "tier": "pricey"
   },
   {
-   "artist": "Bring Me The Horizon",
-   "title": "Teardrops (Metrik & Grafix Bootleg)",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "matched base title (remix/version may differ)",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: WORSHIP | Boiler Room Budapest: WORSHIP",
-     "source_url": "https://www.youtube.com/watch?v=ivKjqPeryi4",
-     "position": "37:34",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 17204263,
-    "master_id": 1833288,
-    "title": "Post Human: Survival Horror",
-    "artists": "Bring Me The Horizon",
-    "year": 2021,
-    "country": "UK & Europe",
-    "labels": "RCA, Sony Music",
-    "formats": "Vinyl 12\" EP",
-    "styles": "Deathcore, Metalcore, Nu Metal, Industrial, Experimental, Pop Rock",
-    "genres": "Electronic, Rock",
-    "thumb": "https://i.discogs.com/ct2BkQR4B3FWM1Y7Njn3C269kIiqYuX8LR9Q6h2JYcc/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE3MjA0/MjYzLTE3MTM2NDE4/MTgtNzQ0MS5qcGVn.jpeg",
-    "videos": [
-     "https://www.youtube.com/watch?v=KU74aPaS5F4",
-     "https://www.youtube.com/watch?v=racmy7Y9P4M",
-     "https://www.youtube.com/watch?v=-fZKiTXLPtA",
-     "https://www.youtube.com/watch?v=L5uV3gmOH9g",
-     "https://www.youtube.com/watch?v=AolstL1_MhE",
-     "https://www.youtube.com/watch?v=fKyXvNkGQKc",
-     "https://www.youtube.com/watch?v=dcGKVnEbi8E",
-     "https://www.youtube.com/watch?v=jN0aELsVQFA"
-    ],
-    "fetched_at": "2026-12-15T03:17:32Z"
-   },
-   "market": {
-    "release_id": 17204263,
-    "taken_at": "2026-12-23T14:42:15Z",
-    "want": 1084,
-    "have": 7756,
-    "num_for_sale": 52,
-    "lowest_price": 19.9,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": 4,
-    "days": 8
-   },
-   "gem_score": 0.317,
-   "tier": "pricey"
-  },
-  {
    "artist": "crystal castles",
    "title": "kerosene",
    "label_hint": null,
@@ -3480,7 +3480,7 @@
    },
    "market": {
     "release_id": 13743351,
-    "taken_at": "2026-12-23T14:42:08Z",
+    "taken_at": "2026-12-25T14:34:08Z",
     "want": 457,
     "have": 123,
     "num_for_sale": 1,
@@ -3490,7 +3490,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.311,
    "tier": "pricey"
@@ -3536,7 +3536,7 @@
    },
    "market": {
     "release_id": 38171343,
-    "taken_at": "2026-12-23T14:43:06Z",
+    "taken_at": "2026-12-25T14:35:03Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -3546,7 +3546,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 3.164,
    "tier": "watch"
@@ -3591,7 +3591,7 @@
    },
    "market": {
     "release_id": 33445883,
-    "taken_at": "2026-12-23T14:42:39Z",
+    "taken_at": "2026-12-25T14:34:39Z",
     "want": 0,
     "have": 13,
     "num_for_sale": 0,
@@ -3601,7 +3601,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3646,7 +3646,7 @@
    },
    "market": {
     "release_id": 35809126,
-    "taken_at": "2026-12-23T14:42:50Z",
+    "taken_at": "2026-12-25T14:34:49Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -3656,7 +3656,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3696,7 +3696,7 @@
    },
    "market": {
     "release_id": 33509897,
-    "taken_at": "2026-12-23T14:42:40Z",
+    "taken_at": "2026-12-25T14:34:40Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -3706,7 +3706,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 56
+    "days": 58
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3749,7 +3749,7 @@
    },
    "market": {
     "release_id": 34147819,
-    "taken_at": "2026-12-23T14:42:43Z",
+    "taken_at": "2026-12-25T14:34:42Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -3759,7 +3759,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 56
+    "days": 58
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3803,7 +3803,7 @@
    },
    "market": {
     "release_id": 37398180,
-    "taken_at": "2026-12-23T14:43:02Z",
+    "taken_at": "2026-12-25T14:35:00Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -3813,7 +3813,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3853,7 +3853,7 @@
    },
    "market": {
     "release_id": 14007672,
-    "taken_at": "2026-12-23T14:42:09Z",
+    "taken_at": "2026-12-25T14:34:09Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -3863,7 +3863,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3910,7 +3910,7 @@
    },
    "market": {
     "release_id": 38358855,
-    "taken_at": "2026-12-23T14:43:08Z",
+    "taken_at": "2026-12-25T14:35:05Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -3920,7 +3920,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -3960,7 +3960,7 @@
    },
    "market": {
     "release_id": 35731552,
-    "taken_at": "2026-12-23T14:42:49Z",
+    "taken_at": "2026-12-25T14:34:48Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -3970,7 +3970,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -4010,7 +4010,7 @@
    },
    "market": {
     "release_id": 39082458,
-    "taken_at": "2026-12-23T14:43:13Z",
+    "taken_at": "2026-12-25T14:35:10Z",
     "want": 0,
     "have": 0,
     "num_for_sale": 0,
@@ -4020,7 +4020,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 7
+    "days": 9
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -4060,7 +4060,7 @@
    },
    "market": {
     "release_id": 11897234,
-    "taken_at": "2026-12-23T14:41:59Z",
+    "taken_at": "2026-12-25T14:34:00Z",
     "want": 0,
     "have": 1,
     "num_for_sale": 0,
@@ -4070,7 +4070,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 6
+    "days": 8
    },
    "gem_score": 2.109,
    "tier": "watch"
@@ -4119,7 +4119,7 @@
    },
    "market": {
     "release_id": 38732190,
-    "taken_at": "2026-12-23T14:43:11Z",
+    "taken_at": "2026-12-25T14:35:08Z",
     "want": 1,
     "have": 0,
     "num_for_sale": 0,
@@ -4129,7 +4129,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.559,
    "tier": "watch"
@@ -4178,7 +4178,7 @@
    },
    "market": {
     "release_id": 38286903,
-    "taken_at": "2026-12-23T14:43:07Z",
+    "taken_at": "2026-12-25T14:35:04Z",
     "want": 2,
     "have": 0,
     "num_for_sale": 0,
@@ -4188,7 +4188,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 5
+    "days": 7
    },
    "gem_score": 1.507,
    "tier": "watch"
@@ -4230,7 +4230,7 @@
    },
    "market": {
     "release_id": 32888304,
-    "taken_at": "2026-12-23T14:42:38Z",
+    "taken_at": "2026-12-25T14:34:37Z",
     "want": 1,
     "have": 0,
     "num_for_sale": 0,
@@ -4240,7 +4240,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 56
+    "days": 58
    },
    "gem_score": 1.495,
    "tier": "watch"
@@ -4280,7 +4280,7 @@
    },
    "market": {
     "release_id": 15080548,
-    "taken_at": "2026-12-23T14:42:11Z",
+    "taken_at": "2026-12-25T14:34:12Z",
     "want": 1,
     "have": 2,
     "num_for_sale": 0,
@@ -4290,7 +4290,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 56
+    "days": 58
    },
    "gem_score": 1.246,
    "tier": "watch"
@@ -4335,7 +4335,7 @@
    },
    "market": {
     "release_id": 24832487,
-    "taken_at": "2026-12-23T14:42:28Z",
+    "taken_at": "2026-12-25T14:34:27Z",
     "want": 1,
     "have": 3,
     "num_for_sale": 0,
@@ -4345,7 +4345,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.246,
    "tier": "watch"
@@ -4385,7 +4385,7 @@
    },
    "market": {
     "release_id": 22128817,
-    "taken_at": "2026-12-23T14:42:21Z",
+    "taken_at": "2026-12-25T14:34:21Z",
     "want": 1,
     "have": 0,
     "num_for_sale": 0,
@@ -4395,59 +4395,9 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.246,
-   "tier": "watch"
-  },
-  {
-   "artist": "Gentleman's Club",
-   "title": "Work Dub",
-   "label_hint": null,
-   "mentions": 1,
-   "sources": 1,
-   "confidence": 0.7,
-   "resolved": 1,
-   "match_note": "loose text match \u2014 check it",
-   "sightings": [
-    {
-     "source_type": "yt_comment",
-     "source_name": "Boiler Room: Diffrent | Boiler Room: Rotterdam",
-     "source_url": "https://www.youtube.com/watch?v=l-VHXfda5J0",
-     "position": "52:23",
-     "confidence": 0.7
-    }
-   ],
-   "release": {
-    "release_id": 8612286,
-    "master_id": 0,
-    "title": "The 4 Box Volume 8 2001",
-    "artists": "Various",
-    "year": 2001,
-    "country": "Netherlands",
-    "labels": "PPP",
-    "formats": "CD Compilation Unofficial Release",
-    "styles": "Eurodance, Europop, Pop Rap, Pop Rock, RnB/Swing",
-    "genres": "Electronic, Hip Hop, Rock, Funk / Soul, Pop",
-    "thumb": "https://i.discogs.com/pFdJTgPnhf5DWdyFb2cjkVLMiiT2dWOGcIgjp9JD_tg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTIy/ODYtMTQ2NTEzMzc0/MC03Nzk4LmpwZWc.jpeg",
-    "videos": [],
-    "fetched_at": "2026-10-16T12:08:43Z"
-   },
-   "market": {
-    "release_id": 8612286,
-    "taken_at": "2026-12-23T14:41:54Z",
-    "want": 3,
-    "have": 11,
-    "num_for_sale": 0,
-    "lowest_price": null,
-    "currency": "GBP",
-    "yt_views": null
-   },
-   "trend": {
-    "want_delta": -1,
-    "days": 68
-   },
-   "gem_score": 1.008,
    "tier": "watch"
   },
   {
@@ -4487,7 +4437,7 @@
    },
    "market": {
     "release_id": 34477357,
-    "taken_at": "2026-12-23T14:42:44Z",
+    "taken_at": "2026-12-25T14:34:43Z",
     "want": 2,
     "have": 2,
     "num_for_sale": 0,
@@ -4497,7 +4447,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.005,
    "tier": "watch"
@@ -4543,7 +4493,7 @@
    },
    "market": {
     "release_id": 37350912,
-    "taken_at": "2026-12-23T14:43:01Z",
+    "taken_at": "2026-12-25T14:34:58Z",
     "want": 2,
     "have": 2,
     "num_for_sale": 0,
@@ -4553,7 +4503,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.005,
    "tier": "watch"
@@ -4593,7 +4543,7 @@
    },
    "market": {
     "release_id": 9853054,
-    "taken_at": "2026-12-23T14:41:57Z",
+    "taken_at": "2026-12-25T14:33:57Z",
     "want": 2,
     "have": 8,
     "num_for_sale": 0,
@@ -4603,7 +4553,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 1.005,
    "tier": "watch"
@@ -4645,15 +4595,69 @@
    },
    "market": {
     "release_id": 29382799,
-    "taken_at": "2026-12-23T14:40:59Z",
+    "taken_at": "2026-12-25T14:34:34Z",
     "want": 2,
     "have": 2,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
-    "yt_views": 0
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 1
    },
    "gem_score": 1.005,
+   "tier": "watch"
+  },
+  {
+   "artist": "Gentleman's Club",
+   "title": "Work Dub",
+   "label_hint": null,
+   "mentions": 1,
+   "sources": 1,
+   "confidence": 0.7,
+   "resolved": 1,
+   "match_note": "loose text match \u2014 check it",
+   "sightings": [
+    {
+     "source_type": "yt_comment",
+     "source_name": "Boiler Room: Diffrent | Boiler Room: Rotterdam",
+     "source_url": "https://www.youtube.com/watch?v=l-VHXfda5J0",
+     "position": "52:23",
+     "confidence": 0.7
+    }
+   ],
+   "release": {
+    "release_id": 8612286,
+    "master_id": 0,
+    "title": "The 4 Box Volume 8 2001",
+    "artists": "Various",
+    "year": 2001,
+    "country": "Netherlands",
+    "labels": "PPP",
+    "formats": "CD Compilation Unofficial Release",
+    "styles": "Eurodance, Europop, Pop Rap, Pop Rock, RnB/Swing",
+    "genres": "Electronic, Hip Hop, Rock, Funk / Soul, Pop",
+    "thumb": "https://i.discogs.com/pFdJTgPnhf5DWdyFb2cjkVLMiiT2dWOGcIgjp9JD_tg/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTg2MTIy/ODYtMTQ2NTEzMzc0/MC03Nzk4LmpwZWc.jpeg",
+    "videos": [],
+    "fetched_at": "2026-10-16T12:08:43Z"
+   },
+   "market": {
+    "release_id": 8612286,
+    "taken_at": "2026-12-25T14:33:55Z",
+    "want": 4,
+    "have": 11,
+    "num_for_sale": 0,
+    "lowest_price": null,
+    "currency": "GBP",
+    "yt_views": null
+   },
+   "trend": {
+    "want_delta": 0,
+    "days": 70
+   },
+   "gem_score": 0.97,
    "tier": "watch"
   },
   {
@@ -4691,7 +4695,7 @@
    },
    "market": {
     "release_id": 27776160,
-    "taken_at": "2026-12-23T14:42:33Z",
+    "taken_at": "2026-12-25T14:34:31Z",
     "want": 3,
     "have": 2,
     "num_for_sale": 0,
@@ -4701,7 +4705,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.928,
    "tier": "watch"
@@ -4752,7 +4756,7 @@
    },
    "market": {
     "release_id": 37424217,
-    "taken_at": "2026-12-23T14:43:03Z",
+    "taken_at": "2026-12-25T14:35:01Z",
     "want": 7,
     "have": 1,
     "num_for_sale": 0,
@@ -4762,7 +4766,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.863,
    "tier": "watch"
@@ -4815,9 +4819,9 @@
    },
    "market": {
     "release_id": 32458980,
-    "taken_at": "2026-12-23T14:42:37Z",
+    "taken_at": "2026-12-25T14:34:36Z",
     "want": 6,
-    "have": 0,
+    "have": 1,
     "num_for_sale": 0,
     "lowest_price": null,
     "currency": "GBP",
@@ -4825,7 +4829,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.859,
    "tier": "watch"
@@ -4865,7 +4869,7 @@
    },
    "market": {
     "release_id": 32394792,
-    "taken_at": "2026-12-23T14:42:35Z",
+    "taken_at": "2026-12-25T14:34:35Z",
     "want": 4,
     "have": 5,
     "num_for_sale": 0,
@@ -4875,7 +4879,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.849,
    "tier": "watch"
@@ -4915,7 +4919,7 @@
    },
    "market": {
     "release_id": 5598316,
-    "taken_at": "2026-12-23T14:41:51Z",
+    "taken_at": "2026-12-25T14:33:52Z",
     "want": 4,
     "have": 8,
     "num_for_sale": 0,
@@ -4925,7 +4929,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.808,
    "tier": "watch"
@@ -4967,7 +4971,7 @@
    },
    "market": {
     "release_id": 27127881,
-    "taken_at": "2026-12-23T14:42:32Z",
+    "taken_at": "2026-12-25T14:34:30Z",
     "want": 4,
     "have": 9,
     "num_for_sale": 0,
@@ -4977,7 +4981,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.808,
    "tier": "watch"
@@ -5017,7 +5021,7 @@
    },
    "market": {
     "release_id": 29313478,
-    "taken_at": "2026-12-23T14:42:34Z",
+    "taken_at": "2026-12-25T14:34:33Z",
     "want": 19,
     "have": 5,
     "num_for_sale": 0,
@@ -5027,7 +5031,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.792,
    "tier": "watch"
@@ -5069,7 +5073,7 @@
    },
    "market": {
     "release_id": 12531111,
-    "taken_at": "2026-12-23T14:42:03Z",
+    "taken_at": "2026-12-25T14:34:03Z",
     "want": 5,
     "have": 8,
     "num_for_sale": 0,
@@ -5079,7 +5083,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.755,
    "tier": "watch"
@@ -5121,7 +5125,7 @@
    },
    "market": {
     "release_id": 37015752,
-    "taken_at": "2026-12-23T14:42:59Z",
+    "taken_at": "2026-12-25T14:34:57Z",
     "want": 6,
     "have": 2,
     "num_for_sale": 0,
@@ -5131,7 +5135,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.716,
    "tier": "watch"
@@ -5171,7 +5175,7 @@
    },
    "market": {
     "release_id": 36769201,
-    "taken_at": "2026-12-23T14:42:58Z",
+    "taken_at": "2026-12-25T14:34:56Z",
     "want": 7,
     "have": 8,
     "num_for_sale": 0,
@@ -5181,7 +5185,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.685,
    "tier": "watch"
@@ -5221,7 +5225,7 @@
    },
    "market": {
     "release_id": 36769201,
-    "taken_at": "2026-12-23T14:42:58Z",
+    "taken_at": "2026-12-25T14:34:56Z",
     "want": 7,
     "have": 8,
     "num_for_sale": 0,
@@ -5231,7 +5235,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.685,
    "tier": "watch"
@@ -5279,7 +5283,7 @@
    },
    "market": {
     "release_id": 12016716,
-    "taken_at": "2026-12-23T14:42:00Z",
+    "taken_at": "2026-12-25T14:34:01Z",
     "want": 17,
     "have": 12,
     "num_for_sale": 0,
@@ -5289,7 +5293,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.683,
    "tier": "watch"
@@ -5335,7 +5339,7 @@
    },
    "market": {
     "release_id": 3568063,
-    "taken_at": "2026-12-23T14:41:47Z",
+    "taken_at": "2026-12-25T14:33:48Z",
     "want": 14,
     "have": 27,
     "num_for_sale": 0,
@@ -5345,7 +5349,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.683,
    "tier": "watch"
@@ -5394,7 +5398,7 @@
    },
    "market": {
     "release_id": 10651856,
-    "taken_at": "2026-12-23T14:41:58Z",
+    "taken_at": "2026-12-25T14:33:59Z",
     "want": 8,
     "have": 22,
     "num_for_sale": 0,
@@ -5404,7 +5408,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.66,
    "tier": "watch"
@@ -5453,7 +5457,7 @@
    },
    "market": {
     "release_id": 35920804,
-    "taken_at": "2026-12-23T14:42:53Z",
+    "taken_at": "2026-12-25T14:34:51Z",
     "want": 130,
     "have": 21,
     "num_for_sale": 0,
@@ -5463,7 +5467,7 @@
    },
    "trend": {
     "want_delta": 22,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.642,
    "tier": "watch"
@@ -5518,7 +5522,7 @@
    },
    "market": {
     "release_id": 35720488,
-    "taken_at": "2026-12-23T14:42:47Z",
+    "taken_at": "2026-12-25T14:34:46Z",
     "want": 9,
     "have": 26,
     "num_for_sale": 0,
@@ -5528,7 +5532,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.639,
    "tier": "watch"
@@ -5587,7 +5591,7 @@
    },
    "market": {
     "release_id": 14746402,
-    "taken_at": "2026-12-23T14:42:10Z",
+    "taken_at": "2026-12-25T14:34:10Z",
     "want": 29,
     "have": 14,
     "num_for_sale": 0,
@@ -5597,7 +5601,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.604,
    "tier": "watch"
@@ -5656,7 +5660,7 @@
    },
    "market": {
     "release_id": 14746402,
-    "taken_at": "2026-12-23T14:42:10Z",
+    "taken_at": "2026-12-25T14:34:10Z",
     "want": 29,
     "have": 14,
     "num_for_sale": 0,
@@ -5666,7 +5670,7 @@
    },
    "trend": {
     "want_delta": 1,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.604,
    "tier": "watch"
@@ -5706,7 +5710,7 @@
    },
    "market": {
     "release_id": 22305703,
-    "taken_at": "2026-12-23T14:42:23Z",
+    "taken_at": "2026-12-25T14:34:22Z",
     "want": 12,
     "have": 13,
     "num_for_sale": 0,
@@ -5716,7 +5720,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.592,
    "tier": "watch"
@@ -5756,7 +5760,7 @@
    },
    "market": {
     "release_id": 36264589,
-    "taken_at": "2026-12-23T14:42:56Z",
+    "taken_at": "2026-12-25T14:34:54Z",
     "want": 13,
     "have": 0,
     "num_for_sale": 0,
@@ -5766,7 +5770,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.58,
    "tier": "watch"
@@ -5852,7 +5856,7 @@
    },
    "market": {
     "release_id": 3533809,
-    "taken_at": "2026-12-23T14:41:44Z",
+    "taken_at": "2026-12-25T14:33:45Z",
     "want": 1497,
     "have": 95,
     "num_for_sale": 0,
@@ -5862,7 +5866,7 @@
    },
    "trend": {
     "want_delta": 17,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.545,
    "tier": "watch"
@@ -5902,7 +5906,7 @@
    },
    "market": {
     "release_id": 4816530,
-    "taken_at": "2026-12-23T14:41:49Z",
+    "taken_at": "2026-12-25T14:33:50Z",
     "want": 20,
     "have": 59,
     "num_for_sale": 0,
@@ -5912,7 +5916,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.521,
    "tier": "watch"
@@ -5954,7 +5958,7 @@
    },
    "market": {
     "release_id": 2253021,
-    "taken_at": "2026-12-23T14:41:40Z",
+    "taken_at": "2026-12-25T14:33:42Z",
     "want": 92,
     "have": 39,
     "num_for_sale": 0,
@@ -5964,7 +5968,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.503,
    "tier": "watch"
@@ -6036,8 +6040,8 @@
    },
    "market": {
     "release_id": 2510436,
-    "taken_at": "2026-12-23T14:41:42Z",
-    "want": 1395,
+    "taken_at": "2026-12-25T14:33:43Z",
+    "want": 1396,
     "have": 1550,
     "num_for_sale": 0,
     "lowest_price": null,
@@ -6045,8 +6049,8 @@
     "yt_views": null
    },
    "trend": {
-    "want_delta": 21,
-    "days": 56
+    "want_delta": 22,
+    "days": 58
    },
    "gem_score": 0.461,
    "tier": "watch"
@@ -6089,7 +6093,7 @@
    },
    "market": {
     "release_id": 24032066,
-    "taken_at": "2026-12-23T14:42:27Z",
+    "taken_at": "2026-12-25T14:34:26Z",
     "want": 114,
     "have": 95,
     "num_for_sale": 0,
@@ -6099,7 +6103,7 @@
    },
    "trend": {
     "want_delta": 5,
-    "days": 108
+    "days": 110
    },
    "gem_score": 0.459,
    "tier": "watch"
@@ -6139,7 +6143,7 @@
    },
    "market": {
     "release_id": 36553150,
-    "taken_at": "2026-12-23T14:42:57Z",
+    "taken_at": "2026-12-25T14:34:55Z",
     "want": 58,
     "have": 138,
     "num_for_sale": 0,
@@ -6149,7 +6153,7 @@
    },
    "trend": {
     "want_delta": 2,
-    "days": 20
+    "days": 22
    },
    "gem_score": 0.457,
    "tier": "watch"
@@ -6195,7 +6199,7 @@
    },
    "market": {
     "release_id": 168851,
-    "taken_at": "2026-12-23T14:41:18Z",
+    "taken_at": "2026-12-25T14:33:20Z",
     "want": 210,
     "have": 108,
     "num_for_sale": 0,
@@ -6205,7 +6209,7 @@
    },
    "trend": {
     "want_delta": 0,
-    "days": 68
+    "days": 70
    },
    "gem_score": 0.398,
    "tier": "watch"
@@ -6259,7 +6263,7 @@
    },
    "market": {
     "release_id": 21167047,
-    "taken_at": "2026-12-23T14:42:20Z",
+    "taken_at": "2026-12-25T14:34:20Z",
     "want": 384,
     "have": 166,
     "num_for_sale": 0,
@@ -6269,7 +6273,7 @@
    },
    "trend": {
     "want_delta": 4,
-    "days": 56
+    "days": 58
    },
    "gem_score": 0.364,
    "tier": "watch"
@@ -6320,7 +6324,7 @@
    },
    "market": {
     "release_id": 16052233,
-    "taken_at": "2026-12-23T14:42:13Z",
+    "taken_at": "2026-12-25T14:34:13Z",
     "want": 622,
     "have": 522,
     "num_for_sale": 0,
@@ -6330,7 +6334,7 @@
    },
    "trend": {
     "want_delta": 3,
-    "days": 8
+    "days": 10
    },
    "gem_score": 0.326,
    "tier": "watch"
