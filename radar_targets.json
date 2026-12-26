@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:35:10Z",
+ "generated": "2026-12-26T13:58:39Z",
  "currency": "GBP",
  "targets": [
   {
@@ -3359,9 +3359,9 @@
    },
    "market": {
     "release_id": 7102377,
-    "taken_at": "2026-12-24T14:40:49Z",
+    "taken_at": "2026-12-26T13:58:39Z",
     "want": 5166,
-    "have": 3406,
+    "have": 3407,
     "num_for_sale": 12,
     "lowest_price": 85.85,
     "currency": "GBP",
@@ -3369,7 +3369,7 @@
    },
    "trend": {
     "want_delta": 9,
-    "days": 9
+    "days": 11
    },
    "gem_score": 0.32,
    "tier": "pricey"
@@ -3414,9 +3414,9 @@
    },
    "market": {
     "release_id": 7102377,
-    "taken_at": "2026-12-24T14:40:49Z",
+    "taken_at": "2026-12-26T13:58:39Z",
     "want": 5166,
-    "have": 3406,
+    "have": 3407,
     "num_for_sale": 12,
     "lowest_price": 85.85,
     "currency": "GBP",
@@ -3424,7 +3424,7 @@
    },
    "trend": {
     "want_delta": 9,
-    "days": 9
+    "days": 11
    },
    "gem_score": 0.32,
    "tier": "pricey"
